@@ -1,8 +1,19 @@
+- Device
+  - device_name     | ESP_{chipID}
+  - device_username | admin
+  - device_password |admin
+- WiFi
+  - wifi | on | on/off
+  - wifi_ssid
+  - wifi_password
+  - wifi_dhcp
+  - 
+
 |section	|subsection	 |id	         |name	         |default	 |description|
 |:---	        |:---            |:---           |:---           |:---           |:---       |
 |Device		|                |device_name	 |device_name	 |ESP_{chipID}   |           |
 |	        |                |device_username|device_username|admin	         |           |
-|	        |device_password |device_password|admin	         |               |           |
+|	        ||device_password |device_password|admin	         |               |           |
 |WiFi		|                |wifi	         |wifi	         |on	         |on|off     |
 |	        |                |wifi_ssid	 |wifi_ssid	 |               |           |
 |               |	         |wifi_password  |wifi_password	 |               |           |

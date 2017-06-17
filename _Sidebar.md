@@ -1,7 +1,7 @@
 [HOME](https://github.com/Pfannex/BasicTemplate/wiki)   
 
 - **WiFi**
-  - [SUB1]()
+  - [WiFi](https://github.com/Pfannex/BasicTemplate/wiki/WiFi)
 - **LAN**
   - [SUB1]()
 - **UI**

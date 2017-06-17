@@ -1,6 +1,12 @@
 [HOME](https://github.com/Pfannex/BasicTemplate/wiki)   
 
-- **MENÜ1**
+- **WiFi**
+  - [SUB1]()
+- **LAN**
+  - [SUB1]()
+- **UI**
+  - [SUB1]()
+- **API**
   - [SUB1]()
 
 ***

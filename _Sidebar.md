@@ -5,7 +5,7 @@
 - **LAN**
   - [SUB1]()
 - **UI**
-  - [SUB1]()
+  - [Readings]()
 - **API**
   - [SUB1]()
 

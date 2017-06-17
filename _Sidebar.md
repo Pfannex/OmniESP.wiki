@@ -3,9 +3,8 @@
 - **WiFi**
   - [WiFi](https://github.com/Pfannex/BasicTemplate/wiki/WiFi)
 - **LAN**
-  - [SUB1]()
 - **UI**
-  - [Readings]()
+  - [Readings](https://github.com/Pfannex/ADE7953-PowerSocket/wiki/UI_Readings)
 - **API**
   - [SUB1]()
 

@@ -4,14 +4,16 @@ In diesem Template stehen alle Grundfunktionen zum Erstellen eigenener Applikati
 Unterstütz werden bislang folgende Funktionen:
 
 - ESP8266 WiFi-Verbindung
-- SPIFSS Unterstüzung
+- SPIFFS Unterstüzung
 - Webinterface (UI) zur vollständigen Konfiguration der Anbindungen inkl. Authentifizierung
 - ApplicationInterface (API) zur besseren Erweiterbarkeit
 - Logging-/ Debugging-Funktionalitäten 
+- Timer über NTP-Synchronisierung 
 - OTA mit Fileupload
 - OTA über WebServer (automatisiert)
 - MQTT Anbindung
 - I2C
+  - SD1603 LCD 128x64 
 - 1-Wire
 
 

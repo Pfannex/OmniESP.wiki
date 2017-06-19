@@ -4,6 +4,7 @@ In diesem Template stehen alle Grundfunktionen zum Erstellen eigenener Applikati
 Unterstütz werden bislang folgende Funktionen:
 
 - ESP8266 WiFi-Verbindung
+- _LAN-Anbindung über WizNet W5200_
 - SPIFFS Unterstüzung
 - Webinterface (UI) zur vollständigen Konfiguration der Anbindungen inkl. Authentifizierung
 - ApplicationInterface (API) zur besseren Erweiterbarkeit

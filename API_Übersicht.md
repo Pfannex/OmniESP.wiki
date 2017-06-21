@@ -1,24 +1,28 @@
-API_Übersicht
+Nehmen wir mal an, wir wollen die IP des MQTT-Brokers ändern.
+Hierzu muss die neue IP in das FFS geschrieben werden und im Anschluss der MQTT-Client neu verbunden werden.
 
-Some ideas on the API:
+### Variante A:
+Die API schreibt eigenständig die neue IP in das FFS und startet im Anschluss den MQTT-Client neu.
+Einfach und effektiv, hat aber eine umfangreiche API zur Folge.
 
-We should be able to call the API via posting the arguments to http://thedevice/api.html and get the result back. This is great for testing from the desktop. 
+`API.set(Topic)  -> FSS&MQTT`
 
-Caller sends JSON
+## Variante B:
+Die MQTT-Class hat eine Funktion die die Änderungen der IP durchführt 
+und eigenständig in das FFS schreibt und sich neu verbindet.
+Jede Klasse könnte dann eine eigene interne API-Schnittstelle erhalten.
+So bleibt das API schlank und die Funktionen werden dort geregelt wo sie hingehören.
 
-{
-  function: "version";
-  args: {
-          foo: "bar";
-        }
-}
+`API.set(Topic)  -> MQTT.set(Topic) -> FFS`
 
-and gets back JSON
+## Variante C:
+Die API gibt den Befehl an die MQTT-Klasse, die MQTT-Klasse führt die Änderungen im FFS über das API durch.
+Damit wird die API zu einer Art Eventhändler.
 
-{
-  function: "version"; 
-  result: "0.507alpha";
-}
+`API.set(Topic)  -> MQTT.set(Topic) -> API.set(Topic) -> FFS.set(Topic)`
+
+
+Bei den Varianten Class.set(Topic) wird das enpfangene und vorgefilterte Topic an die entsprechende Class zur Bearbeitung durchgereicht.
 
 
 

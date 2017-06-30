@@ -10,7 +10,7 @@
   - wifi_netmask
   - wifi_gateway
 - ***LAN***
-  - lan | off | on/dhcp/manual
+  - lan | off | off/dhcp/manual
   - lan_ip
   - lan_netmask
   - lan_gateway

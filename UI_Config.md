@@ -22,7 +22,6 @@
     - update_localpath
   - Remote Update
     - update_auto | off | on/off
-    - update_ip
     - update_remoteurl |URL with JSON data on available version
 - ***MQTT***
   - mqtt | off | on/off

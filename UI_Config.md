@@ -1,18 +1,16 @@
 - ***Device***
   - device_name     | ESP_{chipID}
   - device_username | admin
-  - device_password |admin
+  - device_password | admin
 - ***WiFi***
-  - wifi | on | on/off
+  - wifi | dhcp | off/dhcp/manual
   - wifi_ssid
   - wifi_password
-  - wifi_dhcp
   - wifi_ip
   - wifi_netmask
   - wifi_gateway
 - ***LAN***
-  - lan | off | on/off
-  - lan_dhcp
+  - lan | off | on/dhcp/manual
   - lan_ip
   - lan_netmask
   - lan_gateway

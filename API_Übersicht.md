@@ -1,3 +1,15 @@
+### Beispiel A
+Im WebIF werden Änderungen vorgenommen, auch mehrere Felder auf einmal.
+Mit "APPLY" werden die Configdaten in die Umgebungsvariable UND in das FFS übernommen.
+Zur Aktivierung der neuen Konfiguration ist ein "RESTART" erforderlich.
+
+Die Konfigurationdaten können über den kompletten JSON-File-String übertragen werden (optional).
+
+
+
+***
+
+
 Nehmen wir mal an, wir wollen die IP des MQTT-Brokers ändern.
 Hierzu muss die neue IP in das FFS geschrieben werden und im Anschluss der MQTT-Client neu verbunden werden.
 

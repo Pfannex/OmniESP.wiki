@@ -9,6 +9,10 @@
   - wifi_ip
   - wifi_netmask
   - wifi_gateway
+- ***ACCESSPOINT***
+  - ap | off | off/auto/manual
+  - ap_ssid     | ESP_{chipID}
+  - ap_password | admin
 - ***LAN***
   - lan | off | off/dhcp/manual
   - lan_ip

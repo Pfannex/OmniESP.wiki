@@ -1,21 +1,27 @@
-# ESP8266 BasicTemplate 
+# **OmniESP** 
+_Universelles Template für ESP-Devices mit MQTT-Anbindung_
+***
+
 
 In diesem Template stehen alle Grundfunktionen zum Erstellen eigenener Applikationen zur Verfügung.
 Unterstütz werden bislang folgende Funktionen:
 
 - ESP8266 WiFi-Verbindung
-- _LAN-Anbindung über WizNet W5200_
+- ~_LAN-Anbindung über WizNet W5200_~
 - SPIFFS Unterstüzung
-- Webinterface (UI) zur vollständigen Konfiguration der Anbindungen inkl. Authentifizierung
-- ApplicationInterface (API) zur besseren Erweiterbarkeit
+- Webinterface (UI) 
+  - Konfiguration
+  - Authentifizierung
+  - readings
+  - logs
+  - ~IO~
+- ApplicationInterface (API)
 - Logging-/ Debugging-Funktionalitäten 
 - Timer über NTP-Synchronisierung 
 - OTA mit Fileupload
 - OTA über WebServer (automatisiert)
-- MQTT Anbindung
-- I2C
-  - SD1603 LCD 128x64 
-- 1-Wire
+- MQTT Anbindung  
+- Modularer Aufbau 
 
 [CodeStruktur](https://pfannex.github.io/ESP8266_template/html/index.html)
 

@@ -1,10 +1,10 @@
 [HOME](wiki)   
 
-1. [Über OmniESP](https://github.com/Pfannex/OmniESP/wiki/1_aboutOmniESP/aboutOmniESP)
-2. [User Manual](./2_userManual/userManual)
-3. [Device Developer Documentation](./3_deviceDoc/deviceDoc)
-4. [Module Documentation](./4_moduleDoc/moduleDoc)
-5. [Core Developer Documentation](./5_developerDoc/developerDoc)
+1. [Über OmniESP](aboutOmniESP)
+2. [User Manual](userManual)
+3. [Device Developer Documentation](deviceDoc)
+4. [Module Documentation](moduleDoc)
+5. [Core Developer Documentation](developerDoc)
 
 ***
 

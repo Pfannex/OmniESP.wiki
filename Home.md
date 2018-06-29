@@ -1,6 +1,7 @@
 # **OmniESP**
 _Universelles Template für ESP-Devices mit MQTT-Anbindung_
 ***
+<img src="./pics/Wemos_D1_mini.jpg" width="50" height="50" />
 ![](./pics/Wemos_D1_mini.jpg)
 ![](./pics/Wemos_D1_mini.jpg =50x50)
 

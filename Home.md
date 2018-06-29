@@ -27,7 +27,7 @@ Unterstütz werden bislang folgende Funktionen:
   - Voller zugriff auf alle internen Funktionen über:
     - MQTT-Topics
     - HTML-Set/Get
-- ~_LAN-Anbindung über WizNet W5x00_~
+- ~~_LAN-Anbindung über WizNet W5x00_~~
 - SPIFFS Unterstüzung
   - vollständiges Handling der Configurations-Files
   - Unterstützung des JSON-File-Formates

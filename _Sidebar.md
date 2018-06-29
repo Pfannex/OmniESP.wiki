@@ -1,8 +1,8 @@
 [HOME](wiki)   
 
-[[1_aboutOmniESP/aboutOmniESP]]
-[[2_userManual/userManual]]
-1. [Über OmniESP](aboutOmniESP)
+[[aboutOmniESP/aboutOmniESP]]
+[[userManual/userManual]]
+1. [fÜber OmniESP](aboutOmniESP)
 2. [User Manual](userManual)
 3. [Device Developer Documentation](deviceDoc)
 4. [Module Documentation](moduleDoc)

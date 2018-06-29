@@ -1,6 +1,6 @@
 [HOME](wiki)   
 
-1. [Über OmniESP](folder/file)
+1. [Über OmniESP](/wiki/folder/file)
 2. [User Manual](userManual)
 3. [Device Developer Documentation](deviceDoc)
 4. [Module Documentation](moduleDoc)

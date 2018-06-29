@@ -2,9 +2,9 @@
 
 1. [Über OmniESP](aboutOmniESP)
 2. [User Manual](userManual)
-3. [Device Developer Documentation](deviceDoc)
-4. [Module Documentation](moduleDoc)
-5. [Core Developer Documentation](developerDoc)
+3. [Device development](deviceDoc)
+4. [Module development](moduleDoc)
+5. [Core development](developerDoc)
 
 ***
 

@@ -1,4 +1,4 @@
-[HOME](wiki)   
+[HOME](home)   
 
 1. [Über OmniESP](aboutOmniESP)
 2. [User Manual](userManual)

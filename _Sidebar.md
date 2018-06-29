@@ -3,7 +3,7 @@
 - **WiFi**
 - **LAN**
 - **UI**
-  - [Config](UI_Config.md)
+  - [Config](UI_Config)
   - [Readings](https://github.com/Pfannex/ADE7953-PowerSocket/wiki/UI_Readings)
 - **API**
   - [Übersicht](https://github.com/Pfannex/ADE7953-PowerSocket/wiki/API_%C3%9Cbersicht)

@@ -1,12 +1,12 @@
-[HOME](https://github.com/Pfannex/BasicTemplate/wiki)   
+[HOME](wiki)   
 
 - **WiFi**
 - **LAN**
 - **UI**
-  - [Config](UI_Config.md)
-  - [Readings](https://github.com/Pfannex/ADE7953-PowerSocket/wiki/UI_Readings)
+  - [Config](UI_Config)
+  - [Readings](UI_Readings)
 - **API**
-  - [Übersicht](https://github.com/Pfannex/ADE7953-PowerSocket/wiki/API_%C3%9Cbersicht)
+  - [Übersicht](api)
 
 [CodeStruktur](https://omniesp.4nv.eu/index.html)
 

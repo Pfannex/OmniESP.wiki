@@ -1,7 +1,8 @@
 # **OmniESP**
 _Universelles Template für ESP-Devices mit MQTT-Anbindung_
 ***
-[CodeStruktur](pics/Wemos_D1_mini.jpg)
+![](../pics/Wemos_D1_mini.jpg)
+![](../pics/Wemos_D1_mini.jpg)
 
 In diesem Template stehen alle Grundfunktionen zum Erstellen eigenener Applikationen zur Verfügung.
 Unterstütz werden bislang folgende Funktionen:

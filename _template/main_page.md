@@ -64,3 +64,5 @@ sub _pics mit "./" [sichtbar NUR in WiKi]
 mit "../" [sichtbar in ATOM, nur zum editieren nutzen]  
 <img src="./_template/_pics/Hamburg.jpg" width="10%"/>
 <img src="./_template/folder/_pics/Hamburg.jpg" width="10%"/>
+
+![](_pics/Hamburg.jpg)

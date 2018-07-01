@@ -10,7 +10,7 @@
 ![](_pics/Hamburg.jpg)  
 
 /template/_pics  
-![](../_pics/Hamburg.jpg)
+![](template/_pics/Hamburg.jpg)
 
 _pics  
 ![](../../_pics/Hamburg.jpg)

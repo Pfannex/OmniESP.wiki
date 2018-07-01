@@ -1,4 +1,4 @@
-[HOME](wiki_index)   
+[HOME](home)   
 
 1. [Über OmniESP](aboutOmniESP)  
    1.1 [QuickStart](quickStart)

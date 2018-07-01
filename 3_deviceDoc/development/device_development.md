@@ -1,3 +1,3 @@
-# **Entwichlung von eigenen Devices**
+# **Entwicklung von eigenen Devices**
 Überblick
 ***

@@ -66,3 +66,5 @@ mit "../" [sichtbar in ATOM, nur zum editieren nutzen]
 <img src="./_template/folder/_pics/Hamburg.jpg" width="10%"/>
 
 ![](_pics/Hamburg.jpg)
+![](../_template/_pics/Hamburg.jpg)
+![](../_template/folder/_pics/Hamburg.jpg)

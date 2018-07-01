@@ -1,11 +1,13 @@
-[HOME](home)   
+[HOME](wiki_index)   
 
-1. [Über OmniESP](aboutOmniESP)
-   1.1 [QuickStart](main_page)
+1. [Über OmniESP](aboutOmniESP)  
+   1.1 [QuickStart](quickStart)
 2. [User Manual](userManual)
 3. [Device development](deviceDoc)
 4. [Module development](moduleDoc)
-5. [Core development](developerDoc)
+5. [Core development](developerDoc)  
+
+6. [template](main_page)
 
 ***
 

@@ -32,4 +32,28 @@ Der Pagename kann OHNE Pfadangabe angegeben werden
 
 ***
 
-<img src="../_template/_pics/6.png" width="10%"/>
+```c++
+public:
+  GPIOinput(string name, LOGGING &logging, TopicQueue &topicQueue, int GPIOinputPin);
+  int pin;
+
+  void start();
+  void handle();
+  String getVersion();
+```
+
+***
+
+```c++
+ffs  
+  └─fileObject  
+      ├─loadFile  
+      ├─saveFile  
+      ├─root          [jsonString]    RW  
+      └─item  
+          └─itemName  [value]         RW  
+```
+
+***
+
+<img src="/_template/_pics/0.png" width="10%"/>

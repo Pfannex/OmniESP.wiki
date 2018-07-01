@@ -1,0 +1,34 @@
+# **Hauptpunkt (linkable)**
+## **Unterpunkt (linkable)**
+## Aufzählung in Unterpunkt (linkable)
+
+***
+
+[link to sub_Page](sub_page)
+
+***
+
+| Gain | Full-Scale | RMS Input | RMS-Register | Skale-Level|
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | +/-500mV | 353,55mV | 9.032.007 | 100% |
+| 2 | +/-250mV | 176,78mV | 9.032.007 | 100% |
+| 4 | +/-125mV | 88,39mV | 9.032.007 | 100% |
+| 8 | +/-62,5mV | 44,19,55mV | 9.032.007 | 100% |
+| 16 | +/-31,25mV | 22,10mV | 9.032.007 | 100% |
+| 22 | +/-22,7mV | 16,05mV | 9.032.007 | 100% |
+
+***
+
+- [x] Finish my changes
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request
+
+***
+
+> Zitat  
+> Zeile1  
+> Zeile2  
+
+***
+
+<img src="0.png" width="10%"/>

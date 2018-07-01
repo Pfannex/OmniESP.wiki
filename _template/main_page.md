@@ -32,4 +32,4 @@ Der Pagename kann OHNE Pfadangabe angegeben werden
 
 ***
 
-<img src="/_template/_pics/0.png" width="10%"/>
+<img src="../_template/_pics/6.png" width="10%"/>

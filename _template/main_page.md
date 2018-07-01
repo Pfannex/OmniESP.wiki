@@ -4,7 +4,8 @@
 
 ***
 
-[link to sub_Page](sub_page)
+[link to sub_Page](sub_page)  
+Der Pagename kann OHNE Pfadangabe angegeben werden
 
 ***
 
@@ -31,4 +32,4 @@
 
 ***
 
-<img src="0.png" width="10%"/>
+<img src="./_pics/0.png" width="10%"/>

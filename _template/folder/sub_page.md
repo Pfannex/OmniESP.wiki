@@ -2,4 +2,4 @@
 
 ***
 
-<img src="0.png" width="10%"/>
+<img src="./_pics/0.png" width="10%"/>

@@ -68,3 +68,5 @@ mit "../" [sichtbar in ATOM, nur zum editieren nutzen]
 ![](_pics/Hamburg.jpg)
 ![](../_template/_pics/Hamburg.jpg)
 ![](../_template/folder/_pics/Hamburg.jpg)
+
+[TOP](_edit#hauptpunkt-linkable)

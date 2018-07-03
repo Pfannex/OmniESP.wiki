@@ -48,4 +48,4 @@ Unterstütz werden bislang folgende Funktionen:
 
 ***
 
-[TOP](wiki#omniesp)
+[TOP](../../wiki#omniesp)

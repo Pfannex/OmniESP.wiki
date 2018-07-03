@@ -48,4 +48,5 @@ Unterstütz werden bislang folgende Funktionen:
 
 ***
 
-[TOP](../../wiki#omniesp)
+[TOP](../home/_edit#omniesp)  
+https://github.com/Pfannex/OmniESP/wiki/home/_edit#omniesp

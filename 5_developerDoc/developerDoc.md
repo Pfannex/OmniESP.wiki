@@ -1,5 +1,5 @@
 # **Entwickler Dokumentation**
-Weiterentwickeln des OmniESP-Frameworks
+OmniESP Innenleben, wie läuft es intern.
 ***
 
 [TOP](developerDoc#entwickler-dokumentation)

@@ -1,5 +1,5 @@
 # **user Manual**
-Funktionen und Klassen
+Bedienung, Funktionen und Klassen
 ***
 
 [TOP](userManual#user-manual)

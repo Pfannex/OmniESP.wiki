@@ -1,1 +1,1 @@
-**© by Pf@nne/Boris Neubert/2017**
+#### **© by Pf@nne/Neubert '2017**

@@ -48,4 +48,4 @@ Unterstütz werden bislang folgende Funktionen:
 
 ***
 
-[TOP](_edit#omniesp)
+[TOP](wiki#omniesp)

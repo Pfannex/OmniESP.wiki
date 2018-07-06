@@ -1,3 +1,5 @@
+hybrid=true
+
 # **QuickStart**
 Der schnelle Weg zum Erfolg....
 ***

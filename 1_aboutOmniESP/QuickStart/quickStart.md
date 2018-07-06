@@ -24,9 +24,9 @@ Der schnelle Weg zum Erfolg....
 Das OmniESP-Framework wurde in der ATOM/platformIO-IDE entwickelt.  
 Prinzipell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/platformIO-IDE. Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewährt. Mit ihm wird das Handling der branches und repositories deutlich übersichtlicher.
 
-<img src="/1_aboutOmniESP/QuickStart/_pics/Atom.JPG" width="10%"/> &nbsp;&nbsp;
-<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/> &nbsp;&nbsp;
-<img src="/1_aboutOmniESP/QuickStart/_pics/GitKraken.JPG" width="11%"/>  
+<img src="./1_aboutOmniESP/QuickStart/_pics/Atom.JPG" width="10%"/> &nbsp;&nbsp;
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/> &nbsp;&nbsp;
+<img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken.JPG" width="11%"/>  
 
 Download und Installation der notwendigen Softwarepakete.
 
@@ -50,11 +50,11 @@ Im GitKraken kann jetzt unter File/Clone Repo das OmniESP-Repositorie auf einen 
 
 URL: https://github.com/Pfannex/OmniESP
 
-<img src="/1_aboutOmniESP/QuickStart/\_pics/GitKraken_Clone.PNG" width="80%"/>  
+<img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG" width="80%"/>  
 
 Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
 
-<img src="/1_aboutOmniESP/QuickStart/\_pics/GitKraken_Übersicht.PNG" width="80%"/>  
+<img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Übersicht.PNG" width="80%"/>  
 
 
 [TOP](quickStart#quickstart)

@@ -26,7 +26,7 @@ Prinzipell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten 
 
 Die Installation der ATOM/platformIO-IDE ist hier recht gut beschrieben.
 
-<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/>
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/>  
   - [Installation ATOM/PlatformIO](http://www.s6z.de/cms/index.php/homeautomation-homecontrol/hardwareplattformen/esp8266/140-platformio-installation)  
   - [PlatformIO Home](http://docs.platformio.org/en/latest/home/index.html)
   - [PlatformIO IDE](http://docs.platformio.org/en/latest/ide/pioide.html#pioide)

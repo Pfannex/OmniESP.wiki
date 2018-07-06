@@ -52,7 +52,7 @@ URL: https://github.com/Pfannex/OmniESP
 
 <img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG" width="80%"/>  
 
-<a href="../html-link.htm"><img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG" width="80%"/></a>
+<a href="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG"><img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG" width="80%"/></a>
 
 
 

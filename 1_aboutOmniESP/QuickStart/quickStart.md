@@ -7,14 +7,14 @@ Der schnelle Weg zum Erfolg....
 3. [Vorbereitung des Devices](quickStart#3-vorbereitung-des-devices)  
 4. [OmniESP Setup (omniESP.json)](quickStart#4-omniesp-setup-omniespjson)  
 5. [Device Setup (deviceCFG.json)](quickStart#5-device-setup-devicecfgjson)  
-6. [Projekt kompilieren](quickStart#6-Projekt kompilieren)
-7. [Flashen des ESP8266 (.bin & SPIFFS)](quickStart#7-Flashen des ESP8266 (.bin & SPIFFS))   
-8. [Serial-Debug](quickStart#8-Serial-Debug)
-9. [Web-Interface](quickStart#9-Web-Interface)
-10. [MQTT](quickStart#10-MQTT)
-11. [Einrichten des FHEM-Devices](quickStart#11-Einrichten des FHEM-Devices)
-12. [Update der Firmware über das Web-Interface](quickStart#12-Update der Firmware über das Web-Interface)
-13. [geschafft....](quickStart#13-geschafft....)  
+6. [Projekt kompilieren](quickStart#6-projekt-kompilieren)
+7. [Flashen des ESP8266 (.bin & SPIFFS)](quickStart#7-flashen-des-esp8266-bin-spiffs))   
+8. [Serial-Debug](quickStart#8-serial-debug)
+9. [Web-Interface](quickStart#9-web-interface)
+10. [MQTT](quickStart#10-mqtt)
+11. [Einrichten des FHEM-Devices](quickStart#11-einrichten-desfhem-devices)
+12. [Update der Firmware über das Web-Interface](quickStart#12-update-der-firmware-über das-web-interface)
+13. [geschafft....](quickStart#13-geschafft)  
 
 ***
 

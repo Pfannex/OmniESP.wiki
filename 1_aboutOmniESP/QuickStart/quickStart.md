@@ -26,7 +26,10 @@ Prinzipell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten 
 
 Die Installation der ATOM/platformIO-IDE ist hier recht gut beschrieben.
 
-<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/>
+[path]: ./1_aboutOmniESP/QuickStart/_pics/
+
+<img src=[path]"PlatformIO.JPG" width="10%"/>  
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/>  
 ![](_pics/PlatformIO.JPG)
 
 

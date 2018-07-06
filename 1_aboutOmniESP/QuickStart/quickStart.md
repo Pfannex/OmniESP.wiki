@@ -12,8 +12,8 @@ Der schnelle Weg zum Erfolg....
 8. [Serial-Debug](quickStart#8-serial-debug)
 9. [Web-Interface](quickStart#9-web-interface)
 10. [MQTT](quickStart#10-mqtt)
-11. [Einrichten des FHEM-Devices](quickStart#11-einrichten-desfhem-devices)
-12. [Update der Firmware über das Web-Interface](quickStart#12-update-der-firmware-über das-web-interface)
+11. [Einrichten des FHEM-Devices](quickStart#11-einrichten-des-fhem-devices)
+12. [Update der Firmware über das Web-Interface](quickStart#12-update-der-firmware-über-das-web-interface)
 13. [geschafft....](quickStart#13-geschafft)  
 
 ***

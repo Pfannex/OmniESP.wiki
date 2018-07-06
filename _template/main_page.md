@@ -1,5 +1,12 @@
+[link to Hauptpunkt][1]  
+[link to Unterpunkt][2]  
+
+***
+
 # **Hauptpunkt (linkable)**
+[1]: #hauptpunkt-linkable
 ## **Unterpunkt (linkable)**
+[2]: #unterpunkt-linkable
 ## Aufzählung in Unterpunkt (linkable)
 
 ***

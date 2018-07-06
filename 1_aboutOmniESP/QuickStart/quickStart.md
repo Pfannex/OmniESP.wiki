@@ -2,7 +2,7 @@
 Der schnelle Weg zum Erfolg....
 ***
 
-1. [Installation von ATOM und PlatformIO](quickStart#Installation-von-ATOM-und-PlatformIO)
+1. [Installation von ATOM und PlatformIO](quickStart#installation-von-atom-und-platformio)
 2. [Clonen des OmniESP GitHub reposetorys]()  
 3. [Vorbereitung des Devices]()  
 4. [OmniESP Setup (omniESP.json)]()  

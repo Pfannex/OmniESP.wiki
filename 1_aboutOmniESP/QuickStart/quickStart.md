@@ -6,7 +6,7 @@ Der schnelle Weg zum Erfolg....
 2. [Clonen des OmniESP GitHub reposetorys](quickStart#2-clonen-des-omniesp-github-reposetorys)  
 3. [Vorbereitung des Devices](quickStart#3-vorbereitung-des-devices)  
 4. [OmniESP Setup (omniESP.json)](quickStart#4-omniesp-setup-omniespjson)  
-5. [Device Setup (deviceCFG.json)](quickStart#5-Device-Setup-deviceCFGjson)  
+5. [Device Setup (deviceCFG.json)](quickStart#5-device-setup-devicecfgjson)  
 6. [Projekt kompilieren](quickStart#6-Projekt kompilieren)
 7. [Flashen des ESP8266 (.bin & SPIFFS)](quickStart#7-Flashen des ESP8266 (.bin & SPIFFS))   
 8. [Serial-Debug](quickStart#8-Serial-Debug)

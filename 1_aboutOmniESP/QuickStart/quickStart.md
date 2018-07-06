@@ -21,6 +21,22 @@ Der schnelle Weg zum Erfolg....
 ## **1. Installation von ATOM und PlatformIO**
 [1]: #1-installation-von-atom-und-platformio
 
+Das OmniESP-Framework wurde in der ATOM/platformIO-IDE entwickelt.  
+Prinzipell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/platformIO-IDE.
+
+Die Installation der ATOM/platformIO-IDE ist hier recht gut beschrieben.
+
+<img src="../1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/>
+![](../1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG)
+
+
+  - [Installation ATOM/PlatformIO](http://www.s6z.de/cms/index.php/homeautomation-homecontrol/hardwareplattformen/esp8266/140-platformio-installation)  
+  - [PlatformIO Home](http://docs.platformio.org/en/latest/home/index.html)
+  - [PlatformIO IDE](http://docs.platformio.org/en/latest/ide/pioide.html#pioide)
+
+
+
+
 [TOP](quickStart#quickstart)
 
 ***

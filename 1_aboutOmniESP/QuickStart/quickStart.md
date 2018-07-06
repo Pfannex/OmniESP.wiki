@@ -46,7 +46,7 @@ Zusätzliche Informationen und Hinweise:
 ## **2. Clonen des OmniESP GitHub repositories**
 [2]: #2-clonen-des-omniesp-github-repositories
 
-Im GitKraken kann jetzt unter File/Clone Repo das OmniESP-Repositorie auf einen Lokalen Speicherplatz geklont werden.
+Im GitKraken kann jetzt unter `File/Clone` Repo das OmniESP-Repositorie auf einen Lokalen Speicherplatz geklont werden.
 
 URL: https://github.com/Pfannex/OmniESP
 
@@ -63,6 +63,9 @@ Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
 
 ## **3. Vorbereitung des Devices**
 [3]: #3-vorbereitung-des-devices
+
+
+
 
 [TOP](quickStart#quickstart)
 

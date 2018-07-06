@@ -50,6 +50,8 @@ Im GitKraken kann jetzt unter `File/Clone` Repo das OmniESP-Repositorie auf eine
 
 URL: https://github.com/Pfannex/OmniESP
 
+[pic]: ./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG
+<img src= $[pic] width="80%"/>  
 <img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG" width="80%"/>  
 
 <a href="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG"><img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Clone.PNG" width="80%"/></a>

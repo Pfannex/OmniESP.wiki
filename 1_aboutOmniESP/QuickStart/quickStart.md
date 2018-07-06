@@ -1,5 +1,3 @@
-hybrid=true
-
 # **QuickStart**
 Der schnelle Weg zum Erfolg....
 ***
@@ -32,7 +30,7 @@ Die Installation der ATOM/platformIO-IDE ist hier recht gut beschrieben.
 
 <img src=[path] "PlatformIO.JPG" width="10%"/>  
 <img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/>  
-![](_pics/PlatformIO.JPG)
+![]([path] PlatformIO.JPG)
 
 
   - [Installation ATOM/PlatformIO](http://www.s6z.de/cms/index.php/homeautomation-homecontrol/hardwareplattformen/esp8266/140-platformio-installation)  

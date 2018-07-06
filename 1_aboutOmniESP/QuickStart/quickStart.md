@@ -19,7 +19,7 @@ Der schnelle Weg zum Erfolg....
 ***
 
 ## **1. Installation von ATOM und PlatformIO**
-[1]: #1-installation-von-atom-und-platformio
+[1]: quickStart##1-installation-von-atom-und-platformio
 
 [TOP](quickStart#quickstart)
 

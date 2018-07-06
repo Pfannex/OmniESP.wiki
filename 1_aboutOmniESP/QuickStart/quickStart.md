@@ -18,29 +18,44 @@ Der schnelle Weg zum Erfolg....
 
 ***
 
-## **1. Installation von ATOM und PlatformIO**
-[1]: #1-installation-von-atom-und-platformio
+## **1. Installation von ATOM, PlatformIO und GitKraken**
+[1]: #1-installation-von-atom-platformio_und_gitkraken
 
 Das OmniESP-Framework wurde in der ATOM/platformIO-IDE entwickelt.  
-Prinzipell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/platformIO-IDE.
+Prinzipell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/platformIO-IDE. Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewährt. Mit ihm wird das Handling der branches und repositories deutlich übersichtlicher.
 
-Die Installation der ATOM/platformIO-IDE ist hier recht gut beschrieben.
+<img src="/1_aboutOmniESP/QuickStart/\_pics/Atom.JPG" width="10%"/> &nbsp;&nbsp;
+<img src="/1_aboutOmniESP/QuickStart/\_pics/PlatformIO.JPG" width="10%"/> &nbsp;&nbsp;
+<img src="/1_aboutOmniESP/QuickStart/\_pics/GitKraken.JPG" width="11%"/>  
 
-<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/>  
+Download und Installation der notwendigen Softwarepakete.
 
-  - [Installation ATOM/PlatformIO](http://www.s6z.de/cms/index.php/homeautomation-homecontrol/hardwareplattformen/esp8266/140-platformio-installation)  
+  - [Install ATOM / PlatformIO](http://docs.platformio.org/en/latest/ide/atom.html#installation)
+  - [Download GitKraken](https://www.gitkraken.com/download)
+
+Zusätzliche Informationen und Hinweise:
   - [PlatformIO Home](http://docs.platformio.org/en/latest/home/index.html)
   - [PlatformIO IDE](http://docs.platformio.org/en/latest/ide/pioide.html#pioide)
-
-
+  - [Installationshinweise](http://www.s6z.de/cms/index.php/homeautomation-homecontrol/hardwareplattformen/esp8266/140-platformio-installation)  
 
 
 [TOP](quickStart#quickstart)
 
 ***
 
-## **2. Clonen des OmniESP GitHub reposetorys**
-[2]: #2-clonen-des-omniesp-github-reposetorys
+## **2. Clonen des OmniESP GitHub repositories**
+[2]: #2-clonen-des-omniesp-github-repositories
+
+Im GitKraken kann jetzt unter File/Clone Repo das OmniESP-Repositorie auf einen Lokalen Speicherplatz geklont werden.
+
+URL: https://github.com/Pfannex/OmniESP
+
+<img src="/1_aboutOmniESP/QuickStart/\_pics/GitKraken_Clone.PNG" width="80%"/>  
+
+Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
+
+<img src="/1_aboutOmniESP/QuickStart/\_pics/GitKraken_Übersicht.PNG" width="80%"/>  
+
 
 [TOP](quickStart#quickstart)
 

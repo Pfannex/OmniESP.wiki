@@ -25,6 +25,11 @@ Der Pagename kann OHNE Pfadangabe angegeben werden
 | 16 | +/-31,25mV | 22,10mV | 9.032.007 | 100% |
 | 22 | +/-22,7mV | 16,05mV | 9.032.007 | 100% |
 
+First Header  | Second Header
+------------- | -------------
+Content Cell  | Content Cell
+Content Cell  | Content Cell
+
 ***
 
 - [x] Finish my changes
@@ -68,7 +73,7 @@ root _pics mit "./"  [sichtbar in ATOM & in WiKi]
 
 ## Bug? ##  
 sub _pics mit "./" [sichtbar NUR in WiKi]  
-mit "../" [sichtbar in ATOM, nur zum editieren nutzen]  
+mit "/" [sichtbar in ATOM, nur zum editieren nutzen]  
 <img src="./_template/_pics/Hamburg.jpg" width="10%"/>
 <img src="./_template/folder/_pics/Hamburg.jpg" width="10%"/>
 

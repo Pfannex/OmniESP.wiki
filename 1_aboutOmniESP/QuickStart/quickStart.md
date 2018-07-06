@@ -54,7 +54,7 @@ URL: https://github.com/Pfannex/OmniESP
 
 Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
 
-<img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Übersicht.PNG" width="80%"/>  
+<img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Uebersicht.PNG" width="80%"/>  
 
 
 [TOP](quickStart#quickstart)

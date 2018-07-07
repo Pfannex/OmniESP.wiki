@@ -90,7 +90,7 @@ OmniESP\_customDevice\\_DeviceName_\\**data**\customDevice\*.* | OmniESP\\**data
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice1.PNG">&nbsp;&nbsp;
 <img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice1.PNG" width="20%"/></a>
 
-Im Ordner `\doc` befinden sich ggf. weiterführende Dokumentation.  
+Im Ordner `\doc` befindet sich ggf. weiterführende Dokumentation.  
 
 Alle notwenigen Files befinden sich jetzt im Projekt und könne genutzt werden.  
 

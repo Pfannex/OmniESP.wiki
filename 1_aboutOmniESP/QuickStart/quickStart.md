@@ -81,8 +81,8 @@ brauchen nur in die entsprechenden Ordner kopiert (Plug-In) werden.
 
 Quelle | Ziel  
 -- | --  
-OmniESP\_customDevice\\_DeviceName_\\**src\customDevice\**\*.* | OmniESP\\**src\customDevice**  
-OmniESP\_customDevice\\_DeviceName_\\**data\customDevice\**\*.* | OmniESP\\**data\customDevice**
+OmniESP\\_customDevice\\_DeviceName_\\**src\customDevice\**\*.* | OmniESP\\**src\customDevice**  
+OmniESP\\_customDevice\\_DeviceName_\\**data\customDevice\**\*.* | OmniESP\\**data\customDevice**
 
 
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice.PNG">

@@ -3,7 +3,7 @@ Der schnelle Weg zum Erfolg....
 ***
 
 1. [Installation von ATOM und PlatformIO][1]  
-2. [Clonen des OmniESP GitHub reposetorys][2]    
+2. [Clonen des OmniESP GitHub Repositories][2]    
 3. [Vorbereitung des Devices][3]  
 4. [OmniESP Setup (omniESP.json)][4]  
 5. [Device Setup (deviceCFG.json)][5]  
@@ -21,8 +21,8 @@ Der schnelle Weg zum Erfolg....
 ## **1. Installation von ATOM, PlatformIO und GitKraken**
 [1]: #1-installation-von-atom-platformio_und_gitkraken
 
-Das OmniESP-Framework wurde in der ATOM/platformIO-IDE entwickelt.  
-Prinzipell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/platformIO-IDE. Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewährt. Mit ihm wird das Handling der branches und repositories deutlich übersichtlicher.
+Das OmniESP-Framework wurde in der ATOM/PlatformIO-IDE entwickelt.  
+Prinzipiell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/PlatformIO-IDE. Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewährt. Mit ihm wird das Handling der Branches und Repositories deutlich übersichtlicher.
 
 <img src="./1_aboutOmniESP/QuickStart/_pics/Atom.JPG" width="10%"/> &nbsp;&nbsp;
 <img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO.JPG" width="10%"/> &nbsp;&nbsp;
@@ -43,10 +43,10 @@ Zusätzliche Informationen und Hinweise:
 
 ***
 
-## **2. Clonen des OmniESP GitHub repositories**
+## **2. Clonen des OmniESP GitHub Repositories**
 [2]: #2-clonen-des-omniesp-github-repositories
 
-Im GitKraken kann jetzt unter `File/Clone` Repo das OmniESP-Repositorie auf einen Lokalen Speicherplatz geklont werden.
+Im GitKraken kann jetzt unter `File/Clone` Repo das OmniESP-Repositorie auf einen lokalen Speicherplatz geklont werden.
 
 URL: https://github.com/Pfannex/OmniESP
 
@@ -66,8 +66,35 @@ Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
 ## **3. Vorbereitung des Devices**
 [3]: #3-vorbereitung-des-devices
 
+Nach dem Clonen des OmniESP-Repositories kann das Verzeichnis in ATOM geöffnet werden.  
+Mit `File/Open Folder..` kann das geklonte OmniESP-Repositorie geöffnet werden.  
+
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_repo.PNG">
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_repo.PNG" width="10%"/></a>
+
+OmniESP wurde für die modulare Nutzung von unterschiedlichen Devices konzipiert.
+Im Auslieferungszustand befindet sich noch kein Device im Source-Ordner (src)  
+und muss daher erst einmal "eingesteckt" werden.
+
+Die Dateien des fertigen Devices befinden sich im Ordner `_customDevices` und  
+brauchen nur in die entsprechenden Ordner kopiert (Plug-In) werden.
+
+Quelle | Ziel  
+-- | --  
+OmniESP\_customDevice\\_DeviceName_\\**src**\customDevice\*.* | OmniESP\\**src**\customDevice  
+OmniESP\_customDevice\\_DeviceName_\\**data**\customDevice\*.* | OmniESP\\**data**\customDevice
 
 
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice.PNG">
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice.PNG" width="10%"/></a>
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice1.PNG">&nbsp;&nbsp;
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice1.PNG" width="10%"/></a>
+
+Im Ordner `\doc` befinden sich ggf. weiterführende Dokumentation.  
+
+Alle notwenigen Files befinden sich jetzt im Projekt und könne genutzt werden.  
+
+**The Device is plugged in!**
 
 [TOP](quickStart#quickstart)
 

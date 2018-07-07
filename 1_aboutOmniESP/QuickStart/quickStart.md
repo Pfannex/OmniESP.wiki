@@ -70,7 +70,7 @@ Nach dem Clonen des OmniESP-Repositories kann das Verzeichnis in ATOM geöffnet 
 Mit `File/Open Folder..` kann das geklonte OmniESP-Repositorie geöffnet werden.  
 
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_repo.PNG">
-<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_repo.PNG" width="10%"/></a>
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_repo.PNG" width="20%"/></a>
 
 OmniESP wurde für die modulare Nutzung von unterschiedlichen Devices konzipiert.
 Im Auslieferungszustand befindet sich noch kein Device im Source-Ordner (src)  
@@ -86,9 +86,9 @@ OmniESP\_customDevice\\_DeviceName_\\**data**\customDevice\*.* | OmniESP\\**data
 
 
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice.PNG">
-<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice.PNG" width="10%"/></a>
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice.PNG" width="20%"/></a>
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice1.PNG">&nbsp;&nbsp;
-<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice1.PNG" width="10%"/></a>
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_customDevice1.PNG" width="20%"/></a>
 
 Im Ordner `\doc` befinden sich ggf. weiterführende Dokumentation.  
 

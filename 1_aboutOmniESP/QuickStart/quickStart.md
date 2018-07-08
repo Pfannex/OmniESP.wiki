@@ -58,6 +58,7 @@ Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
 <a href="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Uebersicht.PNG">
 <img src="./1_aboutOmniESP/QuickStart/_pics/GitKraken_Uebersicht.PNG" width="80%"/></a>
 
+Im GitKraken kann jetzt der entsprechende tag oder der aktuelle branch ausgewählt werden. Hier empfiehlt es sich einen versionierten tag zu nutzen.
 
 [TOP](quickStart#quickstart)
 
@@ -242,8 +243,8 @@ Der Upload der Firmware erfolgt über den Befehl `Alt+Cmd+U`.
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_fw1.PNG">&nbsp;&nbsp;
 <img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_fw1.PNG" width="80%"/></a>
 
-**Das SPIFFS ist und die Firmware sind fertig geladen!**  
-**Glückwunsch, das Device (SimpleSwitch) ist jetzt voll einsatzbereit!**  
+**Das SPIFFS und die Firmware sind fertig geladen!**  
+**Glückwunsch, das Device SimpleSwitch ist jetzt voll einsatzbereit!**  
 
 [TOP](quickStart#quickstart)
 

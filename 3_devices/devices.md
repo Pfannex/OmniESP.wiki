@@ -14,4 +14,4 @@ bei _customDevices einfügen und pull request starten
 
 ***
 
-[TOP](deviceDoc#device-dokumentation)
+[TOP](devices#device-dokumentation)

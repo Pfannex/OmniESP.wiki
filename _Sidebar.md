@@ -6,8 +6,9 @@
 3. [Device development](deviceDoc)
 4. [Module development](moduleDoc)
 5. [Core development](developerDoc)  
+6. [Devices](devices)  
 
-6. [template](main_page)
+7. [template](main_page)
 
 ***
 

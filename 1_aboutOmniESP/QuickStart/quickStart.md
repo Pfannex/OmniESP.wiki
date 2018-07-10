@@ -46,7 +46,7 @@ Zusätzliche Informationen und Hinweise:
 ## **2. Clonen des OmniESP GitHub Repositories**
 [2]: #2-clonen-des-omniesp-github-repositories
 
-Im GitKraken kann jetzt unter `File/Clone` Repo das OmniESP-Repositorie auf einen lokalen Speicherplatz geklont werden.
+Im GitKraken kann jetzt unter `File/Clone Repo` das OmniESP-Repositorie auf einen lokalen Speicherplatz geklont werden.
 
 URL: https://github.com/Pfannex/OmniESP
 
@@ -246,12 +246,49 @@ Der Upload der Firmware erfolgt über den Befehl `Alt+Cmd+U`.
 **Das SPIFFS und die Firmware sind fertig geladen!**  
 **Glückwunsch, das Device SimpleSwitch ist jetzt voll einsatzbereit!**  
 
+**Nicht vergessen das Device nach dem seriellen Flaschen einmal von Spannung zu nehmen bzw. eine Reset durchzuführen, das beugt lästiger Fehlersuche vor!**
+
 [TOP](quickStart#quickstart)
 
 ***
 
 ## **8. Serial-Debug**
 [8]: #8-serial-debug
+
+In PlatformIO ist ein Serial-Monitor integriert. Der serielle Monitor wird mit dem Befehl `SHIFT+CMD+M` gestartet. Bei angeschlossenem USB/RS232-Adapter oder eines WEMOS-D1-mini sollte der serielle Monitor den seriellen COM-Port anzeigen.
+
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor.PNG">&nbsp;&nbsp;
+<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor.PNG" width="10%"/></a>
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor1.PNG">&nbsp;&nbsp;
+<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor1.PNG" width="80%"/></a>
+
+Um den vollständigen Startvorgang zu sehen muss das Device durch ein Reset neu gestartet werden.
+
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor2.PNG">&nbsp;&nbsp;
+<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor2.PNG" width="80%"/></a>
+
+Zum Debuggen kann in der `src\Setup.h` noch der Compilerschalter DEBUG auf 1 gesetzt werden. Danach plaudert das OmniESP munter vor sich hin.
+
+```c++
+//###############################################################################
+// Debugging
+//###############################################################################
+
+#define DEBUG 1
+#ifdef DEBUG
+//  #define DEBUG_UPDATER Serial
+//  #define NO_AUTH 1
+  #define NO_AUTH 0
+#else
+  #define NO_AUTH 0
+#endif
+```
+
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor3.PNG">&nbsp;&nbsp;
+<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor3.PNG" width="80%"/></a>  
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor4.PNG">&nbsp;&nbsp;
+<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor4.PNG" width="80%"/></a>
+
 
 [TOP](quickStart#quickstart)
 

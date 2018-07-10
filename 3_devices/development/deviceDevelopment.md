@@ -2,4 +2,4 @@
 Wie entwickelt man einen eigenen Device?
 ***
 
-[TOP](device_development#entwicklung-von-eigenen-devices)
+[TOP](devicedevelopment#entwicklung-von-eigenen-devices)

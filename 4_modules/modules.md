@@ -6,4 +6,4 @@ Was sind Module?
 
 ***
 
-[TOP](moduleDoc#module-dokumentation)
+[TOP](moduleDoc#modules#module-dokumentation)

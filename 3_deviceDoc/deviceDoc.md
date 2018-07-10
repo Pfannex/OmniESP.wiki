@@ -1,11 +1,14 @@
 # **Device-Dokumentation**
-Arbeiten mit Devices, erstellen von eigenen Devices
+
 ***
-
-was sind Devices
-
-[Verwendung der bestehenden Devices](device_use)  
-[Entwicklung von eigenen Devices](device_development)
+# Bestandteile der Software
+Firmware: Core, Modules, Devices, FFS; Layout des Projekts (src, html, data, platform.io, gulpfile)
+# Zusätzlich benötigte Tools
+node.js
+# Entwicklung eines Devices
+Template, welche Klassen wie zu füllen sind, Programmlogik, Dashboard, device.json
+# Ein neues Device beitragen
+bei _customDevices einfügen und pull request starten
 
 ***
 

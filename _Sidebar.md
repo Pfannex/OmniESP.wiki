@@ -8,7 +8,7 @@
 
    1.3 [QuickStart](quickStart)
 
-2. [User Manual](User Manual)
+2. [User Manual](userManual)
 3. [Device development](deviceDoc)
 4. [Module development](moduleDoc)
 5. [Core development](developerDoc)  

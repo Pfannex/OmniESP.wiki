@@ -7,7 +7,9 @@ Firmware: Core, Modules, Devices, FFS; Layout des Projekts (src, html, data, pla
 node.js
 # Entwicklung eines Devices
 Template, welche Klassen wie zu füllen sind, Programmlogik, Dashboard, device.json
-# Ein neues Device beitragen
+# Update
+wie wird es gebaut (tarball), benannt, benutzt
+# Ein neues Device zu OmniESP beitragen
 bei _customDevices einfügen und pull request starten
 
 ***

@@ -1,7 +1,9 @@
 [HOME](home)   
 
-1. [Über OmniESP](aboutOmniESP)  
-   1.1 [QuickStart](quickStart)
+1. Übersicht und Einleitung
+   1.1 [Über OmniESP](aboutOmniESP)  
+   1.2 [Über diese Doku](aboutDoc)
+   1.3 [QuickStart](quickStart)
 2. [User Manual](userManual)
 3. [Device development](deviceDoc)
 4. [Module development](moduleDoc)

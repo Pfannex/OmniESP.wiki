@@ -8,7 +8,7 @@
 2. [User Manual](userManual)  
 
 3. [Devices](devices)  
-   3.1 [Übersicht der Devices](devicesOverview)  
+   3.1 [Übersicht der Devices](deviceOverview)  
    3.2 [Device development](deviceDevelopment)  
 
 4. [Modules](modules)  

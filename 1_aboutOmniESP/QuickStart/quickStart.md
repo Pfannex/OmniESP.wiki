@@ -258,14 +258,14 @@ Der Upload der Firmware erfolgt über den Befehl `Alt+Cmd+U`.
 In PlatformIO ist ein Serial-Monitor integriert. Der serielle Monitor wird mit dem Befehl `SHIFT+CMD+M` gestartet. Bei angeschlossenem USB/RS232-Adapter oder eines WEMOS-D1-mini sollte der serielle Monitor den seriellen COM-Port anzeigen.
 
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor.PNG">&nbsp;&nbsp;
-<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor.PNG" width="10%"/></a>
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor.PNG" width="10%"/></a>
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor1.PNG">&nbsp;&nbsp;
-<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor1.PNG" width="80%"/></a>
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor1.PNG" width="80%"/></a>
 
 Um den vollständigen Startvorgang zu sehen muss das Device durch ein Reset neu gestartet werden.
 
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor2.PNG">&nbsp;&nbsp;
-<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor2.PNG" width="80%"/></a>
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor2.PNG" width="80%"/></a>
 
 Zum Debuggen kann in der `src\Setup.h` noch der Compilerschalter DEBUG auf 1 gesetzt werden. Danach plaudert das OmniESP munter vor sich hin.
 
@@ -285,9 +285,9 @@ Zum Debuggen kann in der `src\Setup.h` noch der Compilerschalter DEBUG auf 1 ges
 ```
 
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor3.PNG">&nbsp;&nbsp;
-<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor3.PNG" width="80%"/></a>  
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor3.PNG" width="80%"/></a>  
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor4.PNG">&nbsp;&nbsp;
-<img src="/1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor4.PNG" width="80%"/></a>
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_monitor4.PNG" width="80%"/></a>
 
 
 [TOP](quickStart#quickstart)

@@ -452,7 +452,7 @@ Das Dashboard kann im File `data\customDevice\dashboard.json` frei Konfiguriert 
 ## **10. MQTT**
 [10]: #10-mqtt
 
-Alle devicespezifischen Funktionen und Events stehen als MQTT-Topics zur Verfügung.
+Alle devicespezifischen Funktionen und Events stehen als MQTT-Topics zur Verfügung.  
 MQTT ist die Standardschnittstelle zur Außenwelt.
 
 Screenshots MQTT-Spy:  

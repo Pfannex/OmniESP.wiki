@@ -309,12 +309,12 @@ Der Reiter **Log** liefert Informationen über die den Status der Device-Reading
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif2.PNG">&nbsp;&nbsp;
 <img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif2.PNG" width="60%"/></a>  
 
-Im **Dashboard** können API-Calls abgesetzt werden und devicespezifische Funktionen Dargestellt und gesteuert werden. Das Dashboard kann im File `data\customDevice\dashboard.json` frei Konfiguriert werden!
-
+Im **Dashboard** können API-Calls abgesetzt werden und devicespezifische Funktionen Dargestellt und gesteuert werden.
 
 <a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif.PNG">&nbsp;&nbsp;
 <img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif.PNG" width="60%"/></a>  
 
+Das Dashboard kann im File `data\customDevice\dashboard.json` frei Konfiguriert werden!  
 
 ```c++
 [

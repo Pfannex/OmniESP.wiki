@@ -297,12 +297,168 @@ Zum Debuggen kann in der `src\Setup.h` noch der Compilerschalter DEBUG auf 1 ges
 ## **9. Web-Interface**
 [9]: #9-web-interface
 
+Das Web-Interface ist sehr vielseitig.  
+
+Unter dem Reiter **Configuration** Konfigurationsmöglichkeit können die notwendigen Grundeinstellungen des Devices vorgenommen werden.  
+
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif1.PNG">&nbsp;&nbsp;
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif1.PNG" width="60%"/></a>  
+
+Der Reiter **Log** liefert Informationen über die den Status der Device-Readings, zusätzlich werden die Events und das Device-Log angezeigt.
+
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif2.PNG">&nbsp;&nbsp;
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif2.PNG" width="60%"/></a>  
+
+Im **Dashboard** können API-Calls abgesetzt werden und devicespezifische Funktionen Dargestellt und gesteuert werden. Das Dashboard kann im File `data\customDevice\dashboard.json` frei Konfiguriert werden!
+
+
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif.PNG">&nbsp;&nbsp;
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_webif.PNG" width="60%"/></a>  
+
+
+```c++
+[
+
+  {
+    "type": "group",
+    "name": "group1",
+    "caption": "Simple Switch Leitstand",
+    "data": [
+      {
+        "type": "text",
+        "name": "clock",
+        "caption": "Time",
+        "readonly": 1,
+        "event": "~/event/clock/time",
+        "inputtype": "datetime"
+      },
+      {
+        "type": "checkbox",
+        "name": "led",
+        "readonly": 1,
+        "caption": "LED",
+        "event": "~/event/device/led"
+      },
+      {
+        "type": "group",
+        "name": "subgroup",
+        "caption": "Power Control",
+        "data": [
+          {
+            "type": "controlgroup",
+            "name": "power",
+            "caption": "Power",
+            "action": "~/set/device/power",
+            "event": "~/event/device/power",
+            "data": [{
+                "label": "Off",
+                "value": 0
+              },
+              {
+                "label": "On",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "type": "button",
+            "name": "toggle",
+            "caption": "Toggle",
+            "action": "~/set/device/toggle"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "name": "group3",
+        "caption": "Group in a Group",
+        "data": [
+              {
+                "type": "grid",
+                "name": "grid1",
+                "data": [
+                  [
+                    { "type": "text", "name":"g11", "readonly": 1, "event": "~/event/device/power", "prefix":"Voltage A: ", "suffix":" V" },
+                    { "type": "text", "name":"g12", "readonly": 1, "event": "~/event/device/led" },
+                    { "type": "text", "name":"g13", "readonly": 1, "event": "~/event/device/relay" }
+                  ],
+                  [
+                    { "type": "text", "name":"g21", "readonly": 1, "event": "~/event/device/button/idle", "prefix":"idle is " },
+                    { "type": "text", "name":"g22", "readonly": 1, "suffix":" V"  },
+                    { "type": "text", "name":"g23", "readonly": 1, "event": "~/event/device/button/state", "suffix":" is the state" }
+                  ]
+                ]
+              }
+        ]
+      }
+    ]
+  },
+{
+  "type": "group",
+  "name": "group2",
+  "caption": "Non-functional demos",
+  "data": [
+    {
+      "type": "controlgroup",
+      "name": "controlgroup1",
+      "caption": "vertical controlgroup",
+      "direction": "vertical",
+      "action": "~/set/device/radio",
+      "event": "~/event/device/radio",
+      "data": [{
+          "label": "element 1",
+          "value": 1
+        },
+        {
+          "label": "element 2",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "text1",
+      "caption": "number input/output",
+      "action": "~/set/device/number1",
+      "event": "~/event/device/number1",
+      "inputtype": "number"
+    },
+    {
+      "type": "slider",
+      "name": "slider1",
+      "caption": "slider",
+      "min": 0,
+      "max": 99,
+      "action": "~/set/device/brightness",
+      "event": "~/event/device/brightness"
+    },
+    {
+      "type": "checkbox",
+      "name": "cb1",
+      "caption": "checkbox",
+      "action": "~/set/device/checker",
+      "event": "~/event/device/checker"
+    }
+  ]
+}
+
+]
+```  
+
 [TOP](quickStart#quickstart)
 
 ***
 
 ## **10. MQTT**
 [10]: #10-mqtt
+
+Alle devicespezifischen Funktionen und Events stehen als MQTT-Topics zur Verfügung.
+MQTT ist die Standardschnittstelle zur Außenwelt.
+
+Screenshots MQTT-Spy:  
+
+<a href="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_mqtt.PNG">&nbsp;&nbsp;
+<img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_mqtt.PNG" width="80%"/></a>  
 
 [TOP](quickStart#quickstart)
 

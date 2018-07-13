@@ -12,7 +12,7 @@
    3.2 [Device development](deviceDevelopment)  
 
 4. [Modules](modules)  
-   4.1 [Übersicht der Module](modulesOverview)  
+   4.1 [Übersicht der Module](moduleOverview)  
    4.2 [Module development](moduleDevelopment)  
    
 5. [Core development](developerDoc)  

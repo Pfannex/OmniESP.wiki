@@ -6,33 +6,37 @@ Wer nicht selber in die Programmierung einsteigen möchte, kann auch ohne Progra
 
 1. [Download des Flashtools][1]  
 2. [Auswahl der Firmwarefiles][2]
-3. [Auswahl der Firmwarefiles][3]
+3. [Flashen der Firmwarefiles][3]
 4. [erster Kontakt][4]
 
 ***
 
 ## **1. Download des Flashtools**
-[1]: #1-download_des_flashtools
+[1]: #1-download-des-flashtools
 
 Zu einspielen der bereits kompilierten Firmware gibt es diverse ESP-Flashtools, hier wird das original Tool von ESPRESSIF genutzt.  
 
 Das ESP-Flashtool steht unter folgender URL zum Download breit:  
 &nbsp;&nbsp;https://www.espressif.com/en/support/download/other-tools
 
+[TOP](OutOfTheBox#out-of-the-box)
+
 ***
 
 ## **2. Auswahl der Firmwarefiles**
-[2]: #2-auswahl_der_firmwarefiles
+[2]: #2-auswahl-der-firmwarefiles
 
 Jedes im OmniESP-Repository vorhandene Device wird auch in kompilierter bereitgestellt. Hierzu gehören die Firmware `fimware.bin` und das Flash-File-System `spiffs.bin`.  
 Die fertigen Files sind unter `_customDevice\DeviceXY\Firmware` abgelegt.
 
 Diese Files können von dort aus mit dem Flashtool "out of the Box" in den ESP8266 übertragen werden.
 
+[TOP](OutOfTheBox#out-of-the-box)
+
 ***
 
 ## **3. Flashen der Firmwarefiles**
-[3]: #2-flashen_der_firmwarefiles
+[3]: #2-flashen-der-firmwarefiles
 
 Das Tool braucht nach dem Download nicht installiert zu werden, das starten der `ESPFlashDownloadTool_v3.6.4.exe` reicht aus.
 Im folgenden Dialog ist das `ESP8266 DownloadTool` auszuwählen.
@@ -41,14 +45,16 @@ Danach sind im sind im Flashtool die folgenden Einstellungen zu übernehmen und 
 <a href="./1_aboutOmniESP/OutOfTheBox/_pics/FlashTool.PNG">
 <img src="/1_aboutOmniESP/OutOfTheBox/_pics/FlashTool.PNG" width="70%"/></a>
 
-[TOP]()
+[TOP](OutOfTheBox#out-of-the-box)
 
 ***
 
 ## **4. erster Kontakt**
-[4]: #4-erster_kontakt
+[4]: #4-erster-kontakt
 
 Da nach dem ersten Flashen keine gültige WLAN-SSID vorhanden ist öffnet das Device automatisch einen Accesspoint.  
 Der Accesspoint ist unter der IP-Adresse `192.168.1.4` zu erreichen.
 
 Weitere Informationen können dem Kapitel [Quick Start](quickStart#quickstart) entnommen werden.  
+
+[TOP](OutOfTheBox#out-of-the-box)

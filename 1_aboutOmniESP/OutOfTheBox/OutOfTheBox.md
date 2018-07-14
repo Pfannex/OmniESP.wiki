@@ -36,7 +36,7 @@ Diese Files können von dort aus mit dem Flashtool "out of the Box" in den ESP82
 ***
 
 ## **3. Flashen der Firmwarefiles**
-[3]: #2-flashen-der-firmwarefiles
+[3]: #3-flashen-der-firmwarefiles
 
 Das Tool braucht nach dem Download nicht installiert zu werden, das starten der `ESPFlashDownloadTool_v3.6.4.exe` reicht aus.
 Im folgenden Dialog ist das `ESP8266 DownloadTool` auszuwählen.

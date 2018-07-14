@@ -74,7 +74,7 @@ Mit `File/Open Folder..` kann das geklonte OmniESP-Repositorie geöffnet werden.
 <img src="./1_aboutOmniESP/QuickStart/_pics/PlatformIO_repo.PNG" width="20%"/></a>
 
 OmniESP wurde für die modulare Nutzung von unterschiedlichen Devices konzipiert.
-Im Auslieferungszustand befindet sich noch kein Device im Source-Ordner (src)  
+Im Auslieferungszustand befindet sich noch kein Device im Source-Ordner (src) 
 und muss daher erst einmal "eingesteckt" werden.
 
 Die Dateien des fertigen Devices befinden sich im Ordner `_customDevices` und  

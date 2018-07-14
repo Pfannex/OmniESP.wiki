@@ -4,6 +4,7 @@
    1.1 [Über OmniESP](aboutOmniESP)  
    1.2 [Über diese Doku](aboutDoc)  
    1.3 [QuickStart](quickStart)  
+   1.4 [Out of the Box](outOfTheBox)  
 
 2. [User Manual](userManual)  
 
@@ -14,13 +15,12 @@
 4. [Modules](modules)  
    4.1 [Übersicht der Module](moduleOverview)  
    4.2 [Module development](moduleDevelopment)  
-   
+
 5. [Core development](developerDoc)  
 
 x. [template](main_page)
 
 ***
-
 
 
 

@@ -16,7 +16,7 @@ Wer nicht selber in die Programmierung einsteigen möchte, kann auch ohne Progra
 
 Zu einspielen der bereits kompilierten Firmware gibt es diverse ESP-Flashtools, hier wird das original Tool von ESPRESSIF genutzt.  
 
-Das ESP-Flashtool steht unter folgender URL zum Download breit:
+Das ESP-Flashtool steht unter folgender URL zum Download breit:  
 &nbsp;&nbsp;https://www.espressif.com/en/support/download/other-tools
 
 ***

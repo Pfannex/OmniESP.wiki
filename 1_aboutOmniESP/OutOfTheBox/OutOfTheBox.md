@@ -16,7 +16,9 @@ Wer nicht selber in die Programmierung einsteigen möchte, kann auch ohne Progra
 
 Zu einspielen der bereits kompilierten Firmware gibt es diverse ESP-Flashtools, hier wird das original Tool von ESPRESSIF genutzt.  
 
-Das ESP-Flashtool kann direkt bei [ESPRESSIF](https://www.espressif.com/en/support/download/other-tools) heruntergeladen werden.  
+Das ESP-Flashtool (WIN) kann direkt bei [ESPRESSIF](https://www.espressif.com/en/support/download/other-tools) heruntergeladen werden.  
+Es gibt noch diverse andere Flashtools, die alle ihren Zweck erfüllen.  
+Ein [Python basiertes Tool](https://github.com/espressif/esptool) kann bei Git Hub herruntergeladen werden.
 
 [TOP](OutOfTheBox#out-of-the-box)
 

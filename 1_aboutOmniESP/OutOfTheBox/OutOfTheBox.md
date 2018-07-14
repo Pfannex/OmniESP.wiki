@@ -17,10 +17,10 @@ Wer nicht selber in die Programmierung einsteigen möchte, kann auch ohne Progra
 Zu einspielen der bereits kompilierten Firmware gibt es diverse ESP-Flashtools, hier wird das original Tool von ESPRESSIF genutzt.  
 
 Das ESP-Flashtool kann direkt bei ESPRESSIF heruntergeladen werden.  
-  
-<a href="https://www.espressif.com/en/support/download/other-tools">
-<img src="./1_aboutOmniESP/OutOfTheBox/_pics/ESPlogo.PNG" width="30%"/></a>
 
+<a href="./1_aboutOmniESP/OutOfTheBox/_pics/ESPlogo.PNG">
+<img src="./1_aboutOmniESP/OutOfTheBox/_pics/ESPlogo.PNG" width="30%"/></a>
+https://www.espressif.com/en/support/download/other-tools
 [TOP](OutOfTheBox#out-of-the-box)
 
 ***

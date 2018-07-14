@@ -19,7 +19,7 @@ Zu einspielen der bereits kompilierten Firmware gibt es diverse ESP-Flashtools, 
 Das ESP-Flashtool kann direkt bei ESPRESSIF heruntergeladen werden.  
   
 <a href="https://www.espressif.com/en/support/download/other-tools">
-<img src="/1_aboutOmniESP/OutOfTheBox/_pics/ESPlogo.PNG" width="30%"/></a>
+<img src="./1_aboutOmniESP/OutOfTheBox/_pics/ESPlogo.PNG" width="30%"/></a>
 
 [TOP](OutOfTheBox#out-of-the-box)
 

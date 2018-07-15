@@ -28,7 +28,7 @@ Ein [Python basiertes Tool](https://github.com/espressif/esptool) kann bei Git H
 [2]: #2-auswahl-der-firmwarefiles
 
 Jedes im OmniESP-Repository vorhandene Device wird auch in kompilierter bereitgestellt. Hierzu gehören die Firmware `fimware.bin` und das Flash-File-System `spiffs.bin`.  
-Die fertigen Files sind unter `_customDevice\DeviceXY\Firmware` abgelegt.
+Die fertigen Files sind unter `_customDevice\DeviceName\firmware` abgelegt.
 
 Diese Files können von dort aus mit dem Flashtool "out of the Box" in den ESP8266 übertragen werden.
 

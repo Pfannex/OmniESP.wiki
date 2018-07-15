@@ -37,7 +37,7 @@ Template, welche Klassen wie zu füllen sind, Programmlogik, Dashboard, device.j
 
 ***
 
-# Update
+# 4. Update
 [4]: #4-update
 
 wie wird es gebaut (tarball), benannt, benutzt

@@ -40,7 +40,6 @@ Zusätzliche Informationen und Hinweise:
   - [ESPRESSIF getting started ](https://www.espressif.com/sites/default/files/documentation/2a-esp8266-sdk_getting_started_guide_en.pdf)
 
 
-
 [TOP](quickStart#quickstart)
 
 ***

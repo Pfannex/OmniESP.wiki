@@ -37,8 +37,6 @@ Zusätzliche Informationen und Hinweise:
   - [PlatformIO Home](http://docs.platformio.org/en/latest/home/index.html)
   - [PlatformIO IDE](http://docs.platformio.org/en/latest/ide/pioide.html#pioide)
   - [Installationshinweise](http://www.s6z.de/cms/index.php/homeautomation-homecontrol/hardwareplattformen/esp8266/140-platformio-installation)  
-  - [ESPRESSIF getting started ](https://www.espressif.com/sites/default/files/documentation/2a-esp8266-sdk_getting_started_guide_en.pdf)
-
 
 [TOP](quickStart#quickstart)
 

@@ -1,16 +1,26 @@
 [HOME](home)   
 
-1. [Über OmniESP](aboutOmniESP)  
-   1.1 [QuickStart](quickStart)
-2. [User Manual](userManual)
-3. [Device development](deviceDoc)
-4. [Module development](moduleDoc)
-5. [Core development](developerDoc)  
+0. [Über OmniESP](aboutOmniESP)  
 
-6. [template](main_page)
+1. [Übersicht und Einleitung](overview)  
+   1.1 [Out of the Box](outOfTheBox)  
+   1.2 [QuickStart](quickStart)  
+
+2. [User Manual](userManual)  
+
+3. [Devices](devices)  
+   3.1 [Übersicht der Devices](deviceOverview)  
+   3.2 [Device-Entwicklung](deviceDevelopment)  
+
+4. [Modules](modules)  
+   4.1 [Übersicht der Module](moduleOverview)  
+   4.2 [Module-Entwicklung](moduleDevelopment)  
+
+5. [Core-Entwicklung](developer)  
+
+x. [template](main_page)
 
 ***
-
 
 
 

@@ -36,10 +36,17 @@
 - **Devices**
   - SimpleSwitch (auf Stand bringen)
   - DEMOS
-    - DEMO_GPIO  (auf Stand bringen)
-    - DEMO_I2C_OW  (auf Stand bringen)
+  - DEMO_GPIO  (auf Stand bringen)
+  - DEMO_I2C_OW  (auf Stand bringen)
 
 
 - **Modules**
+  - GPIO
+  - I2C
+    - Sensoren in eigene Klassen
+  - LCD
+  - oneWire
+  - QRE1113
+  - WS2812
   - MCP23017
     - IRQ not working

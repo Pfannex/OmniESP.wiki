@@ -54,7 +54,7 @@ Danach sind im sind im Flashtool die folgenden Einstellungen zu übernehmen und 
 [4]: #4-erster-kontakt
 
 Da nach dem ersten Flashen keine gültige WLAN-SSID vorhanden ist öffnet das Device automatisch einen Accesspoint.  
-Der Accesspoint ist unter der IP-Adresse `192.168.1.4` zu erreichen.
+Der Accesspoint ist unter der IP-Adresse `192.168.4.1` zu erreichen.
 
 Weitere Informationen können dem Kapitel [Quick Start](quickStart#quickstart) entnommen werden.  
 

@@ -92,7 +92,7 @@ Apply reicht nicht, Reset notwendig
 ***
 
 ### 2.3 Web-API
-[2.3]: #23-Web-API
+[2.3]: #23-web-api
 
 [TOP](userManual#user-manual)
 

@@ -43,8 +43,8 @@ Das Tool braucht nach dem Download nicht installiert zu werden, das starten der 
 Im folgenden Dialog ist das `ESP8266 DownloadTool` auszuwählen.
 Danach sind im sind im Flashtool die folgenden Einstellungen zu übernehmen und der Speicherort der beiden Firmwarefiles anzugeben. Die Einstellungen gelten für einen ESP8266 mit 4MB-Flashspeicher z.B. einem WEMOS D1 mini.
 
-<a href="./1_aboutOmniESP/OutOfTheBox/_pics/FlashTool.PNG">
-<img src="./1_aboutOmniESP/OutOfTheBox/_pics/FlashTool.PNG" width="70%"/></a>
+<a href="./1_overview/OutOfTheBox/_pics/FlashTool.PNG">
+<img src="./1_overview/OutOfTheBox/_pics/FlashTool.PNG" width="70%"/></a>
 
 [TOP](OutOfTheBox#out-of-the-box)
 

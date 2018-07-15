@@ -1,54 +1,17 @@
 # **Device-Dokumentation**
-Arbeiten mit Devices, erstellen von eigenen Devices
-***
 
-1. [Bestandteile der Software][1]  
-2. [Zusätzlich benötigte Tools][2]
-3. [Entwicklung eines Devices][3]
-4. [Update][4]
-5. [Ein neues Device zu OmniESP beitragen][5]
+OmniESP stellt ein Framework für die Entwicklung der Firmware von verschiedenen
+Geräten dar. Der Core von OmniESP braucht dabei nicht verändert zu werden.
 
-***
+Es muss lediglich im Ordner src/customDevice für das Gerät die von der
+allgemeinen Geräteklasse Device abgeleitete Klasse customDevice auf den
+speziellen Gerätetyp angepasst werden. Für einige Gerätetypen sind im Ordner
+_customDevices bereits vorgefertige Klassen abgelegt.
 
-# 1. Bestandteile der Software
-[1]: #1-bestandteile-der-software
-
-Firmware: Core, Modules, Devices, FFS; Layout des Projekts (src, html, data, platform.io, gulpfile)
-
-[TOP](devices#device-dokumentation)
-
-***
-
-# 2. Zusätzlich benötigte Tools
-[2]: #2-zusätzlich-benötigte-tools
-
-node.js
-
-[TOP](devices#device-dokumentation)
-
-***
-
-# 3. Entwicklung eines Devices
-[3]: #3-entwicklung-eines-devices
-
-Template, welche Klassen wie zu füllen sind, Programmlogik, Dashboard, device.json
-
-[TOP](devices#device-dokumentation)
-
-***
-
-# 4. Update
-[4]: #4-update
-
-wie wird es gebaut (tarball), benannt, benutzt
-
-[TOP](devices#device-dokumentation)
-
-***
-
-# 5. Ein neues Device zu OmniESP beitragen
-[5]: #5-ein-neues-device-zu-omniesp-beitragen
-
-bei _customDevices einfügen und pull request starten
+Da häufig verschiedene Gerätetypen auf dieselben Hardwarekomponenten zugreifen,
+z.B. digitale Eingänge und Ausgänge, Temperatur- und Drucksensoren, sind diese
+als Klassen in separaten Modulen gekapselt. Eine Fülle von Modulen ist im
+Ordner src/modules zur unmittelbaren Verwendung aus einer customDevice-Klasse
+heraus hinterlegt.
 
 [TOP](devices#device-dokumentation)

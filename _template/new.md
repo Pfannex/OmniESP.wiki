@@ -1,4 +1,4 @@
-# **OmniESP**
+# <img src="./_pics/OmniESP.png" width="60%"/>  
 Überblick
 ***
 

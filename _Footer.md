@@ -1,1 +1,1 @@
-### **© by Pf@nne/Neubert '2017**<img src="./_pics/OmniESP.png" width="60%"/>
+### **© by Pf@nne/Neubert '2017**<img src="./_pics/OmniESP.png" width="30%"/>

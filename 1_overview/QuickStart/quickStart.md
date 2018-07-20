@@ -7,7 +7,7 @@
 <br />
 <br />
 
-# **QuickStart** <img
+# **QuickStart** 
 Der schnelle Weg zum Erfolg....
 ***
 

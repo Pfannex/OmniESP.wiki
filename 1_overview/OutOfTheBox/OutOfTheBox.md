@@ -7,7 +7,7 @@
 <br />
 <br />
 
-# **Out of the Box** <img
+# **Out of the Box**  
 Flashen einer kompilierten Firmware
 ***
 

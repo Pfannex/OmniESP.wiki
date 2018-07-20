@@ -1,4 +1,5 @@
-# <img src="./_pics/OmniESP.png" width="60%" align="right"/>
+# <img src="./_pics/OmniESP.png" width="60%" align="right" align="top"/>  
+***
 _Universelles framework für ESP-Devices mit MQTT-Anbindung_
 ***
 

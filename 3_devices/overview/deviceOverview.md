@@ -1,4 +1,4 @@
-# **Übersicht der fertigen Devices**
+# **Übersicht der fertigen Devices** <img src="./././_pics/OmniESP.png" width="60%"/>
 
 ***
 

@@ -1,4 +1,4 @@
-# **Device-Dokumentation**
+# **Device-Dokumentation** <img src="././_pics/OmniESP.png" width="60%"/>
 
 OmniESP stellt ein Framework für die Entwicklung der Firmware von verschiedenen
 Geräten dar. Der Core von OmniESP braucht dabei nicht verändert zu werden.

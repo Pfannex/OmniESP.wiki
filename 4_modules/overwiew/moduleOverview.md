@@ -1,4 +1,4 @@
-# **Übersicht der bestehenden Module**
+# **Übersicht der bestehenden Module** <img src="./././_pics/OmniESP.png" width="60%"/>
 
 ***
 

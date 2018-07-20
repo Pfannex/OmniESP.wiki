@@ -1,3 +1,4 @@
+<img src="./_pics/OmniESP.png" width="60%"/>
 [HOME](home)   
 
 0. [Über OmniESP](aboutOmniESP)  

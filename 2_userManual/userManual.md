@@ -1,4 +1,4 @@
-# **user Manual**
+# **user Manual** <img src="././_pics/OmniESP.png" width="60%"/>
 Bedienung, Web, Web-API, MQTT, event-Topics, set/get-topics
 
 ***

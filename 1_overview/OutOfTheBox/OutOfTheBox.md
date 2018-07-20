@@ -1,4 +1,4 @@
-# **Out of the Box**
+# **Out of the Box** <img src="./././_pics/OmniESP.png" width="60%"/>
 Flashen einer kompilierten Firmware
 ***
 

@@ -1,4 +1,11 @@
-# **QuickStart** <img src="./././_pics/OmniESP.png" width="60%"/>
+<img src="./././_pics/OmniESP.png" width="60%" align="right"/>  
+<br />
+<br />
+<br />
+<br />
+<br />
+
+# **QuickStart** <img
 Der schnelle Weg zum Erfolg....
 ***
 

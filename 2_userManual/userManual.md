@@ -1,4 +1,11 @@
-# **user Manual** <img src="././_pics/OmniESP.png" width="60%"/>
+<img src="././_pics/OmniESP.png" width="60%" align="right"/>  
+<br />
+<br />
+<br />
+<br />
+<br />
+
+# **user Manual** <img
 Bedienung, Web, Web-API, MQTT, event-Topics, set/get-topics
 
 ***

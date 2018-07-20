@@ -1,4 +1,11 @@
-# **Entwicklung von eigenen Modulen** <img src="./././_pics/OmniESP.png" width="60%"/>
+<img src="./././_pics/OmniESP.png" width="60%" align="right"/>  
+<br />
+<br />
+<br />
+<br />
+<br />
+
+# **Entwicklung von eigenen Modulen**
 Wie entwickelt man ein eigenes Modul?
 ***
 

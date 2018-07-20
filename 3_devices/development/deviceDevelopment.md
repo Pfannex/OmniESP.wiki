@@ -1,4 +1,11 @@
-# **Entwicklung von eigenen Devices** <img src="./././_pics/OmniESP.png" width="60%"/>
+<img src="./././_pics/OmniESP.png" width="60%" align="right"/>  
+<br />
+<br />
+<br />
+<br />
+<br />
+
+# **Entwicklung von eigenen Devices**
 
 1. [Bestandteile der Software][1]  
 2. [Zusätzlich benötigte Tools][2]

@@ -1,4 +1,4 @@
-# **OmniESP**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./_pics/Wemos_D1_mini.jpg" width="20%"/>
+# **OmniESP**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./_pics/OmniESP.png" width="60%"/>
 _Universelles framework für ESP-Devices mit MQTT-Anbindung_
 ***
 

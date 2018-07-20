@@ -1,4 +1,4 @@
-# **Über diese Doku**  <img src="../_pics/OmniESP.png" width="60%"/>
+# **Über diese Doku**  <img src="././_pics/OmniESP.png" width="60%"/>
 Dieses Kapitel beschreibt, wie diese Dokumentation aufgebaut ist.
 ***
 Der Abschnitt **[Übersicht und Einleitung](overview)** beschreibt, was OmniESP

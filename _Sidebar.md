@@ -6,7 +6,7 @@
 
 [HOME](home)   
 
-0. [Über OmniESP](aboutOmniESP)  
+0. [Über diese Dokumentation](aboutDoc)  
 
 1. [Übersicht und Einleitung](overview)  
    1.1 [Out of the Box](outOfTheBox)  

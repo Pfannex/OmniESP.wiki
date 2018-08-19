@@ -64,8 +64,10 @@ Flag | Bedeutung
 
 ***
 
-# 4. Update
+# 4. Erstinstallation und Update
 [4]: #4-update
+
+## Firmware erzeugen
 
 Um die Firmware in Binärform zu erhalten, müssen zunächst die Firmware und das SPIFFS erzeugt werden. Dazu wird das PlatformIO-Terminal geöffnet, um die folgenden Befehle darin einzugeben.
 
@@ -89,10 +91,20 @@ Datei | Beschreibung
 ```firmware.bin``` | Firmware (Programm)
 ```spiffs.bin``` | Flash-Filesystem
 
+## OmniESP auf das Gerät bringen
 
-Benutzung
+Man kann die Bordmittel von PlatformIO benutzen, um eine Firmware erstmalig auf ein Gerät zu bringen, oder die Dateien `firmware.bin` und `spiffs.bin` aus dem Ordner `update` mit einem Programmiertool der eigenen Wahl schreiben.
 
-Wann geht OTA nicht (Speicherbedingungen erläutern)
+Wenn eine OmniESP-Firmware erst einmal auf einem Gerät läuft, geht das Update über das Webinterface (OTA-Update). In der Lasche _Configuration_ wird bei _OTA Update_ der Tarball im Ordner `update` ausgewählt und durch Klick auf den Knopf _Update_ hochgeladen.
+
+Beim OTA-Update wird der Tarball im SPIFFS des Geräts abgelegt. Dann werden die Dateien im SPIFFS ausgepackt und überschreiben oder ergänzen die dort bestehenden Dateien bis auf die Firmware, die nicht ausgepackt sondern in den Programmspeicher geschrieben wird. Damit dies funktioniert, müssen folgende Bedingungen erfüllt sein:
+1. Das SPIFFS hat noch ausreichend Platz für den Tarball.
+2. Die alte und die neue Firmware passen beide zusammen in den Programmspeicher (die neue Firmware wird ans obere Ende des Programmspeichers geschrieben und vom Bootloader beim nächsten Start des Geräts an Stelle der alten Firmware geschrieben, bevor die Firmware gestartet wird).
+
+Bei Geräten mit nur 1 MB Speicherplatz sind diese Bedingungen i.d.R. nicht erfüllt. Entsprechende Firmware sollte daher mit dem Define `NO_OTA` kompiliert werden, um ein OTA-Update zu verhindern.
+
+
+
 
 [TOP](devicedevelopment#device-dokumentation)
 

@@ -5,7 +5,7 @@
 1. [Bestandteile der Software][1]  
 2. [Zusätzlich benötigte Tools][2]
 3. [Entwicklung eines Devices][3]
-4. [Update][4]
+4. [Erstinstallation und Update][4]
 5. [Ein neues Device zu OmniESP beitragen][5]
 
 ***
@@ -18,7 +18,7 @@ Wer die Firmware für ein Gerät entwickeln will, ist ein Device-Entwickler. Dev
 Der OmniESP-Projektordner hat folgendes Layout, das danach strukturiert ist, ob ein Device, ein Modul oder der Core von OmniESP weiterentwickelt werden soll. Device-Entwickler brauchen lediglich eine Geräteklasse im Ordner `src/customDevice` zu entwickeln.
 
 Ordner/Dateien | Inhalt | Entwickler-Level
--- | -- | -- 
+-- | -- | --
 `data/` | Finale Ordnerstruktur im SPIFFS, wird automatisch erzeugt. | nicht verändern
 `data/customDevice/config.json`, `data/customDevice/dashboard.json`  | Gerätespezifische Dateien für das Webinterface | Device-Entwickler
 `doc/` | Dokumentation zu OmniESP | Core-Entwickler
@@ -72,20 +72,31 @@ Die folgenden Methoden müssen ausprogrammiert werden:
 Methode | Beschreibung
 -- | --
 `customDevice(LOGGING &logging, TopicQueue &topicQueue, FFS &ffs);`| Konstruktor, dem die globalen Objekte zum Logging, zum Einstellen von Topics und für den Zugriff auf das Flash-Filesystem übergeben werden.
-`void start();`|
-`void handle();`|
-`String set(Topic &topic);`|
-`String get(Topic &topic);`|
-`void on_events(Topic &topic);`|
+`void start();`| Diese Methode wird beim Start des Geräts aufgerufen. Gerätespezifische Initialisierungen können hier vorgenommen werden.
+`void handle();`| Diese Methode wird zyklisch im Wechsel mit anderen Routinen im Framework so häufig wie irgendmöglich aufgerufen. In dieser Methode können Module gepollt und periodisch anfallende Arbeiten ausgeführt werden.
+`String set(Topic &topic);`|In dieser Methode landen alle Topics der Form `<device_name>/set/device/...`. Rückgabewert ist ein String oder TOPIC_NO.
+`String get(Topic &topic);`|In dieser Methode landen alle Topics der Form `<device_name>/get/device/...`. Rückgabewert ist ein String oder TOPIC_NO.
+`void on_events(Topic &topic);`|In dieser Methode landen alle Topics der Form `<device_name>/events/...`. In dieser Methode kann auf irgendwelche Events aus dem Framework reagiert werden.
+
+Ein Beispiel ist in `_customDevices/SWA1/src/customDevice/`.
 
 ## Gerätekonfiguration
 
-`data/customDevice/config.json`
+Die Gerätekonfiguration kann in dieser Datei vorbelegt werden:
+`data/customDevice/config.json`. Man kann über `ffs.deviceCFG` auf die Inhalte zugreifen.
+
+Doxygen:
+https://omniesp.4nv.eu/classFFS.html
+
 
 ## Dashboard
 
-`data/customDevice/dashboard.json`
+Das Dashboard im Webinterface wird über diese JSON-Datei konfiguriert:
+`data/customDevice/dashboard.json`. Diese enthält ein Array von Widget-Objekten.
 
+Ein Beispiel ist in `_customDevices/SWA1/data/customDevice/dashboard.json`.
+
+`_customDevices/simpleSwitch/data/customDevice/dashboard.json` enthält so ziehmlich alle Widgets zum Nachschlagen.
 
 ## Einstellungen in platformio.ini
 
@@ -144,7 +155,7 @@ Man kann die Bordmittel von PlatformIO benutzen, um eine Firmware erstmalig auf 
 
 Wenn eine OmniESP-Firmware erst einmal auf einem Gerät läuft, geht das Update über das Webinterface (OTA-Update). In der Lasche _Configuration_ wird bei _OTA Update_ der Tarball im Ordner `update` ausgewählt und durch Klick auf den Knopf _Update_ hochgeladen.
 
-<img src="OTA-update.png" width="60%" align="right"/>  
+<img src="3_devices/development/OTA-update.png" width="60%" align="right"/>  
 
 Beim OTA-Update wird der Tarball im SPIFFS des Geräts abgelegt. Dann werden die Dateien im SPIFFS ausgepackt und überschreiben oder ergänzen die dort bestehenden Dateien bis auf die Firmware, die nicht ausgepackt sondern in den Programmspeicher geschrieben wird. Damit dies funktioniert, müssen folgende Bedingungen erfüllt sein:
 1. Das SPIFFS hat noch ausreichend Platz für den Tarball.
@@ -164,6 +175,10 @@ Flash-Größe, also wenn das Flash-Layout in der platformio.ini nicht mit der ta
 # 5. Ein neues Device zu OmniESP beitragen
 [5]: #5-ein-neues-device-zu-omniesp-beitragen
 
-bei _customDevices einfügen und pull request starten
+Am besten arbeitet man in einem eigenen Fork von OmniESP auf github.
+
+Die fertigen Dateien werden in die Ordner unterhalb von `_customDevices` eingefügt. Für eine Geräteklasse Foobar sind die Ordner dann entsprechend `_customDevices/Foobar/data/customDevice`, `_customDevices/Foobar/doc` und `_customDevices/Foobar/src/customDevice` analog zu ihrer Lage im Layout des Projektverzeichnisses. Die entsprechenden Ordner `data/customDevice` und `src/customDevice` werden dank `.gitignore` nicht übertragen, damit sich verschiedene Device-Entwickler nicht in die Quere kommen.
+
+Der Device-Entwickler startet dann einen Pull-Request zum Original-Repository von OmniESP: https://github.com/Pfannex/OmniESP/pulls
 
 [TOP](devicedevelopment#entwicklung-von-eigenen-devices)

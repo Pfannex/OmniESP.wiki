@@ -18,7 +18,7 @@ Wer die Firmware für ein Gerät entwickeln will, ist ein Device-Entwickler. Dev
 Der OmniESP-Projektordner hat folgendes Layout, das danach strukturiert ist, ob ein Device, ein Modul oder der Core von OmniESP weiterentwickelt werden soll. Device-Entwickler brauchen lediglich eine Geräteklasse im Ordner `src/customDevice` zu entwickeln.
 
 Ordner/Dateien | Inhalt | Entwickler-Level
--- | --
+-- | -- | -- 
 `data/` | Finale Ordnerstruktur im SPIFFS, wird automatisch erzeugt. | nicht verändern
 `data/customDevice/config.json`, `data/customDevice/dashboard.json`  | Gerätespezifische Dateien für das Webinterface | Device-Entwickler
 `doc/` | Dokumentation zu OmniESP | Core-Entwickler

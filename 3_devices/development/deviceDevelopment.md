@@ -67,7 +67,21 @@ Flag | Bedeutung
 # 4. Update
 [4]: #4-update
 
-Um die Firmware in Binärform zu erhalten, muss aus dem Wurzelverzeichnis des Projekts heraus der Befehl ```gulp tarball``` aufgerufen werden. Dies erzeugt im Ordner update drei Dateien:
+Um die Firmware in Binärform zu erhalten, müssen zunächst die Firmware und das SPIFFS erzeugt werden. Dazu wird das PlatformIO-Terminal geöffnet, um die folgenden Befehle darin einzugeben.
+
+Um einen sauberen Build zu erhalten, kann ein
+
+`pio run -t clean`
+
+vorausgeschickt werden. Dann werden die Firmware und das SPIFFS gebaut:
+
+`pio run`
+
+`pio run -t buildfs`
+
+Im Ergebnis haben wir in `.pioenvs/d1_mini/` die Firmware und das SPIFFs liegen.
+
+Anschließend wird aus dem Wurzelverzeichnis des Projekts heraus der Befehl ```gulp tarball``` aufgerufen. Dies erzeugt im Ordner `update` drei Dateien:
 
 Datei | Beschreibung
 -- | --

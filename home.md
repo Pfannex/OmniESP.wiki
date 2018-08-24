@@ -1,4 +1,4 @@
-# <img src="./_pics/OmniESP.png" width="60%" align="right" align="top"/>
+# <img src="././_pics/OmniESP.png" width="60%" align="right" align="top"/>
 <br />
 <br />
 <br />

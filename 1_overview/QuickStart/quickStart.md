@@ -1,4 +1,4 @@
-<img src="./././_pics/OmniESP.png" width="60%" align="right"/>  
+<img src="./././pics/OmniESP.png" width="60%" align="right"/>  
 <br />
 <br />
 <br />
@@ -7,7 +7,7 @@
 <br />
 <br />
 
-# **QuickStart** 
+# **QuickStart**
 Der schnelle Weg zum Erfolg....
 ***
 
@@ -33,9 +33,9 @@ Der schnelle Weg zum Erfolg....
 Das OmniESP-Framework wurde in der ATOM/PlatformIO-IDE entwickelt.  
 Prinzipiell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/PlatformIO-IDE. Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewährt. Mit ihm wird das Handling der Branches und Repositories deutlich übersichtlicher.
 
-<img src="./1_overview/QuickStart/_pics/Atom.JPG" width="10%"/> &nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO.JPG" width="10%"/> &nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/GitKraken.JPG" width="11%"/>  
+<img src="./1_overview/QuickStart/pics/Atom.JPG" width="10%"/> &nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO.JPG" width="10%"/> &nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/GitKraken.JPG" width="11%"/>  
 
 Download und Installation der notwendigen Softwarepakete.
 
@@ -58,13 +58,13 @@ Im GitKraken kann jetzt unter `File/Clone Repo` das OmniESP-Repositorie auf eine
 
 URL: https://github.com/Pfannex/OmniESP
 
-<a href="./1_overview/QuickStart/_pics/GitKraken_Clone.PNG">
-<img src="./1_overview/QuickStart/_pics/GitKraken_Clone.PNG" width="80%"/></a>
+<a href="./1_overview/QuickStart/pics/GitKraken_Clone.PNG">
+<img src="./1_overview/QuickStart/pics/GitKraken_Clone.PNG" width="80%"/></a>
 
 Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
 
-<a href="./1_overview/QuickStart/_pics/GitKraken_Uebersicht.PNG">
-<img src="./1_overview/QuickStart/_pics/GitKraken_Uebersicht.PNG" width="80%"/></a>
+<a href="./1_overview/QuickStart/pics/GitKraken_Uebersicht.PNG">
+<img src="./1_overview/QuickStart/pics/GitKraken_Uebersicht.PNG" width="80%"/></a>
 
 Im GitKraken kann jetzt der entsprechende tag oder der aktuelle branch ausgewählt werden. Hier empfiehlt es sich einen versionierten tag zu nutzen.
 
@@ -78,8 +78,8 @@ Im GitKraken kann jetzt der entsprechende tag oder der aktuelle branch ausgewäh
 Nach dem Clonen des OmniESP-Repositories kann das Verzeichnis in ATOM geöffnet werden.  
 Mit `File/Open Folder..` kann das geklonte OmniESP-Repositorie geöffnet werden.  
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_repo.PNG">
-<img src="./1_overview/QuickStart/_pics/PlatformIO_repo.PNG" width="20%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_repo.PNG">
+<img src="./1_overview/QuickStart/pics/PlatformIO_repo.PNG" width="20%"/></a>
 
 OmniESP wurde für die modulare Nutzung von unterschiedlichen Devices konzipiert.
 Im Auslieferungszustand befindet sich noch kein Device im Source-Ordner (src)
@@ -97,12 +97,12 @@ OmniESP\\_customDevice\\_DeviceName_\\**data**\customDevice\\\*.* | OmniESP\\**d
 OmniESP\\_customDevice\omniESP.json | OmniESP\\**data**\omniESP.json
 
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_customDevice.PNG">
-<img src="./1_overview/QuickStart/_pics/PlatformIO_customDevice.PNG" width="20%"/></a>
-<a href="./1_overview/QuickStart/_pics/PlatformIO_customDevice1.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_customDevice1.PNG" width="20%"/></a>
-<a href="./1_overview/QuickStart/_pics/PlatformIO_customDevice2.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_customDevice2.PNG" width="20%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_customDevice.PNG">
+<img src="./1_overview/QuickStart/pics/PlatformIO_customDevice.PNG" width="20%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_customDevice1.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_customDevice1.PNG" width="20%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_customDevice2.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_customDevice2.PNG" width="20%"/></a>
 
 Im Ordner `\doc` befindet sich ggf. weiterführende Dokumentation.  
 
@@ -215,10 +215,10 @@ ADC  A0     2     Analog
 Nach dem Plug-In des Devices und der Konfiguration des WLAN-Zuganges kann jetzt der Erste Kompilationsdurchlauf gestartet werden.  
 Die Kompilierung wird über den Buildbefehl `ATL+CMD+B` gestartet.  
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_compile.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_compile.PNG" width="10%"/></a>
-<a href="./1_overview/QuickStart/_pics/PlatformIO_compile1.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_compile1.PNG" width="80%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_compile.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_compile.PNG" width="10%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_compile1.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_compile1.PNG" width="80%"/></a>
 
 **Der kompilierte Code ist jetzt bereit zum Flashen!**
 
@@ -233,23 +233,23 @@ Das Flashen des Devices erfolgt in ATOM in zwei Schritten.
 Im Ersten Schritt muss das **S**erial-**P**eripheral-**I**nterface-**F**lash-**F**ile-**S**ystem  oder kurz SPIFFS mit den Konfigurationsfiles und den Files für das Web-Interface beschrieben werden.  
 Der Upload des `\data` Verzeichnisses geschieht über den Befehl `Alt+Cmd-T \ PIO Upload SPIFFS image`.  
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_spiffs.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_spiffs.PNG" width="10%"/></a>
-<a href="./1_overview/QuickStart/_pics/PlatformIO_spiffs1.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_spiffs1.PNG" width="60%"/></a>  
+<a href="./1_overview/QuickStart/pics/PlatformIO_spiffs.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_spiffs.PNG" width="10%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_spiffs1.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_spiffs1.PNG" width="60%"/></a>  
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_spiffs2.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_spiffs2.PNG" width="80%"/></a>  
-<a href="./1_overview/QuickStart/_pics/PlatformIO_spiffs3.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_spiffs3.PNG" width="81%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_spiffs2.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_spiffs2.PNG" width="80%"/></a>  
+<a href="./1_overview/QuickStart/pics/PlatformIO_spiffs3.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_spiffs3.PNG" width="81%"/></a>
 
 Im zweiten Schritt muss jetzt die Firmware in den Flashspeicher des ESP8266 übertragen werden.  
 Der Upload der Firmware erfolgt über den Befehl `Alt+Cmd+U`.  
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_fw.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_fw.PNG" width="10%"/></a>
-<a href="./1_overview/QuickStart/_pics/PlatformIO_fw1.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_fw1.PNG" width="80%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_fw.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_fw.PNG" width="10%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_fw1.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_fw1.PNG" width="80%"/></a>
 
 **Das SPIFFS und die Firmware sind fertig geladen!**  
 **Glückwunsch, das Device SimpleSwitch ist jetzt voll einsatzbereit!**  
@@ -265,15 +265,15 @@ Der Upload der Firmware erfolgt über den Befehl `Alt+Cmd+U`.
 
 In PlatformIO ist ein Serial-Monitor integriert. Der serielle Monitor wird mit dem Befehl `SHIFT+CMD+M` gestartet. Bei angeschlossenem USB/RS232-Adapter oder eines WEMOS-D1-mini sollte der serielle Monitor den seriellen COM-Port anzeigen.
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_monitor.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_monitor.PNG" width="10%"/></a>
-<a href="./1_overview/QuickStart/_pics/PlatformIO_monitor1.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_monitor1.PNG" width="80%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_monitor.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_monitor.PNG" width="10%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_monitor1.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_monitor1.PNG" width="80%"/></a>
 
 Um den vollständigen Startvorgang zu sehen muss das Device durch ein Reset neu gestartet werden.
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_monitor2.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_monitor2.PNG" width="80%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_monitor2.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_monitor2.PNG" width="80%"/></a>
 
 Zum Debuggen kann in der `src\Setup.h` noch der Compilerschalter DEBUG auf 1 gesetzt werden. Danach plaudert das OmniESP munter vor sich hin.
 
@@ -292,10 +292,10 @@ Zum Debuggen kann in der `src\Setup.h` noch der Compilerschalter DEBUG auf 1 ges
 #endif
 ```
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_monitor3.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_monitor3.PNG" width="80%"/></a>  
-<a href="./1_overview/QuickStart/_pics/PlatformIO_monitor4.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_monitor4.PNG" width="80%"/></a>
+<a href="./1_overview/QuickStart/pics/PlatformIO_monitor3.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_monitor3.PNG" width="80%"/></a>  
+<a href="./1_overview/QuickStart/pics/PlatformIO_monitor4.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_monitor4.PNG" width="80%"/></a>
 
 
 [TOP](quickStart#quickstart)
@@ -309,18 +309,18 @@ Das Web-Interface ist sehr vielseitig.
 
 Unter dem Reiter **Configuration** Konfigurationsmöglichkeit können die notwendigen Grundeinstellungen des Devices vorgenommen werden.  
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_webif1.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_webif1.PNG" width="80%"/></a>  
+<a href="./1_overview/QuickStart/pics/PlatformIO_webif1.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_webif1.PNG" width="80%"/></a>  
 
 Der Reiter **Log** liefert Informationen über die den Status der Device-Readings, zusätzlich werden die Events und das Device-Log angezeigt.
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_webif2.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_webif2.PNG" width="80%"/></a>  
+<a href="./1_overview/QuickStart/pics/PlatformIO_webif2.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_webif2.PNG" width="80%"/></a>  
 
 Im **Dashboard** können API-Calls abgesetzt werden und devicespezifische Funktionen dargestellt und gesteuert werden.
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_webif.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_webif.PNG" width="80%"/></a>  
+<a href="./1_overview/QuickStart/pics/PlatformIO_webif.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_webif.PNG" width="80%"/></a>  
 
 Das Dashboard kann im File `data\customDevice\dashboard.json` frei Konfiguriert werden!  
 
@@ -465,8 +465,8 @@ MQTT ist die Standardschnittstelle zur Außenwelt.
 
 Screenshots MQTT-Spy:  
 
-<a href="./1_overview/QuickStart/_pics/PlatformIO_mqtt.PNG">&nbsp;&nbsp;
-<img src="./1_overview/QuickStart/_pics/PlatformIO_mqtt.PNG" width="80%"/></a>  
+<a href="./1_overview/QuickStart/pics/PlatformIO_mqtt.PNG">&nbsp;&nbsp;
+<img src="./1_overview/QuickStart/pics/PlatformIO_mqtt.PNG" width="80%"/></a>  
 
 [TOP](quickStart#quickstart)
 

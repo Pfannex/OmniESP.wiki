@@ -5,7 +5,7 @@
 1. [Bestandteile der Software][1]  
 2. [Zusätzlich benötigte Tools][2]
 3. [Entwicklung eines Devices][3]
-4. [Erstinstallation und Update][4]
+4. [Erstinstallation, Release und Update][4]
 5. [Ein neues Device zu OmniESP beitragen][5]
 
 ***
@@ -21,12 +21,12 @@ Ordner/Dateien | Inhalt | Entwickler-Level
 -- | -- | --
 `data/` | Finale Ordnerstruktur im SPIFFS, wird automatisch erzeugt. | nicht verändern
 `data/customDevice/config.json`, `data/customDevice/dashboard.json`  | Gerätespezifische Dateien für das Webinterface | Device-Entwickler
-`data/version.json` | Versionsinformation, wird durch `guip builfs` erzeugt, nicht im Repository | nicht verändern
-`data/OmniESP.json` | OmniESP-Konfigurationsdatei, nicht im Repository | kann für die lokale Verwendung mit Konfigurationsparametern vorbelegt werden
+`data/version.json` | OmniESPßVersionsinformation (Framework), wird durch `guip builfs` erzeugt | nicht verändern
+`data/OmniESP.json` | OmniESP-Konfigurationsdatei (Framework), nicht im Repository | kann für die lokale Verwendung mit Konfigurationsparametern vorbelegt werden
 `doc/` | Dokumentation zu OmniESP | Core-Entwickler
-`html/` | Die Dateien des Webinterface. Aus diesen Dateien werden beim Bau des SPIFFS die Dateien in data erzeugt. Es werden die Javascript-Dateien zu einer einzigen Datei `omniesp.js` zusammengefasst und die HTML-Dateien werden komprimiert.  | Core-Entwickler (Web)
+`html/` | Die Dateien des Webinterface. Aus diesen Dateien werden beim Bau des SPIFFS die Dateien in `data` erzeugt. Es werden die Javascript-Dateien zu einer einzigen Datei `omniesp.js` zusammengefasst und die HTML-Dateien werden komprimiert.  | Core-Entwickler (Web)
 `lib/` | OmniESP-Libraries | Modul-Entwickler
-`node_modules/` | Hier landen die Pakete aus dem node.js-Framework, die für die Benutzung von gulp beim Bau des SPIFFS benötigt werden. Die Dateien hierin sind nicht im Repository, da sie immer lokal vom Entwickler installiert werden. | alle Entwickler
+`node_modules/` | Hier landen die Pakete aus dem node.js-Framework, die für die Benutzung von gulp beim Bau des SPIFFS benötigt werden. Die Dateien hierin sind nicht im Repository, da sie immer lokal vom Entwickler installiert werden. |
 `src/customDevice/` | Gerätespezifischer Quellkode | Device-Entwickler
 `src/framework/` | Quellkode des OmniESP-Framework | Core-Entwickler
 `src/modules/` | Quellkode der Module, die für Geräte benutzt werden | Modul-Entwickler
@@ -46,7 +46,7 @@ Ordner/Dateien | Inhalt | Entwickler-Level
 
 ## gulp
 
-Um die Dateien im SPIFFS zu erzeugen, wird das auf dem Framework node.js basierende Programm `gulp` verwendet sowie eine Reihe von Node-Paketen.
+Um die Dateien im SPIFFS und den Tarball zu erzeugen, wird das auf dem Framework node.js basierende Programm `gulp` verwendet sowie eine Reihe von Node-Paketen.
 
 ### Installation
 
@@ -82,14 +82,14 @@ Target | Erläuterung
 `cleanfs` | Löscht den Inhalt des Ordners `data/web`.
 `buildfs` | Führt erst Target `cleanfs` aus, führt dann Target `versioninfo` aus, und erzeugt dann aus den Dateien im Ordner `html` die komprimierten und zusammengefassten Dateien im Ordner `data/web`.
 `default` | Ohne Angabe eines Targets wird `buildfs` ausgeführt.
-`tarball` | Zeigt die Version an, kopierte Firmware und SPIFFS in den Ordner `update`, kopiert die Firmware nach `data/firmware/firmware.bin`, erzeugt den Tarball im Ordner `update` und löscht danach `data/firmware/firmware.bin` wieder. So hat man im Ordner `update` die Firmware, das SPIFFS sowie einen Tarball für das OTA-Update. Die Firmware `data/firmware/firmware.bin` im Tarball wird beim OTA-Update allerdings nicht wie alle anderen Dateien ins Flash-Filesystem geschrieben sondern in den Programmspeicher (siehe [4]).
+`tarball` | Erzeugt aus `DEVICETYPE` in `src/customDevice/customDevice.h` und der OmniESP-Versionformation einen Dateinamen für den Tarball, kopiert Firmware und SPIFFS in den Ordner `update`, kopiert die Firmware nach `data/firmware/firmware.bin`, erzeugt den Tarball im Ordner `update` und löscht danach `data/firmware/firmware.bin` wieder. So hat man im Ordner `update` die Firmware, das SPIFFS sowie einen Tarball für das OTA-Update. Die Firmware `data/firmware/firmware.bin` im Tarball wird beim OTA-Update nicht wie alle anderen Dateien ins Flash-Filesystem geschrieben sondern für das Firmware-Update in den Programmspeicher (siehe [4]).
 `versioninfo` | Baut die Datei `data/version.json` mit der Versionsinformation für `data\web`.
 
 Bevor das SPIFFS erzeugt wird, muss `gulp buildfs` gelaufen sein. Dies geschieht automatisch, wenn in PlatformIO das Build-Target `buildfs` aufgerufen wird (entweder mit `pio run -t buildfs` auf der Kommandozeile oder durch Aufruf aus der Benutzeroberfläche heraus mit `PIO Upload SPIFFS Image`). Hierzu enthält `pio_hooks.py` einen speziellen Aufruf.
 
-Die Versionsinformation wird aus dem Namen des Geräts, dem Branch, dem zuletzt gesetzten Tag in diesem Branch, der Anzahl Commits seit diesem Tag, und dem Digest erstellt. Der Name des Geräts wird aus der Definition von `DEVICETYPE` in `src/customDevice/customDevice.h` gelesen. Beispiel: `{"version":"SimpleSwitch-master-alpha_V2-86-g06e6bd4","date":"2018-08-26T15:13:24.808Z","devicetype":"SimpleSwitch","branch":"master","description":"alpha_V2-86-g06e6bd4"}`.
+Die Versionsinformation für das OmniESP-Framework wird aus dem Branch, dem zuletzt gesetzten Tag in diesem Branch, der Anzahl Commits seit diesem Tag, und dem Digest des aktuellen Commits erstellt.  Beispiel: `{"version":"master-alpha_V2-86-g06e6bd4","date":"2018-08-26T19:29:20.797Z","branch":"master","description":"alpha_V2-86-g06e6bd4"}`.
 
-**Hinweis**: die Versionsnummer entsteht aus dem letzten Commit, das Flash-Filesystem ist aber auf dem Stand, der sich aus den lokalen Änderungen seit dem letzten Commit ergibt.
+**Hinweis**: die Versionsnummer entsteht aus dem letzten Commit, das Flash-Filesystem ist aber auf dem Stand, der sich aus den lokalen Änderungen seit dem letzten Commit ergibt. Um eine Firmware für einen Release zu erzeugen, sind daher die Schritte unter [4] zu beachten.
 
 [TOP](devicedevelopment#device-dokumentation)
 
@@ -156,7 +156,7 @@ Flag | Bedeutung
 
 ***
 
-# 4. Erstinstallation und Update
+# 4. Erstinstallation, Release und Update
 [4]: #4-erstinstallation-und-update
 
 ## Firmware erzeugen
@@ -182,6 +182,12 @@ Datei | Beschreibung
 `<devicename>-<branchname>-<tag>-<commits>-<gist>.tar` | tarball für das OTA-Update
 `firmware.bin` | Firmware (Programm)
 `spiffs.bin` | Flash-Filesystem
+
+## Release
+
+Nachdem eine Firmware erfolgreich getestet wurde, wird sie ins Repository committet und getaggt. 
+Danach wird mit `gulp buildfs` nochmal ein SPIFFS erzeugt, welches die Versionsnummer des aktuellen OmniESP beinhaltet, und mit `gulp tarball` daraus der Tarball.  Dadurch ist sicher gestellt, dass die Version in den erzeugten Dateien mit der Version im
+Repository übereinstimmt. Die fertigen Dateien liegen im Ordner `update`.
 
 ## OmniESP auf das Gerät bringen
 

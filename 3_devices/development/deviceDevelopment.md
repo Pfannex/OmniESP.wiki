@@ -155,7 +155,7 @@ Man kann die Bordmittel von PlatformIO benutzen, um eine Firmware erstmalig auf 
 
 Wenn eine OmniESP-Firmware erst einmal auf einem Gerät läuft, geht das Update über das Webinterface (OTA-Update). In der Lasche _Configuration_ wird bei _OTA Update_ der Tarball im Ordner `update` ausgewählt und durch Klick auf den Knopf _Update_ hochgeladen.
 
-<img src="3_devices/development/OTA-update.png" width="60%" align="right"/>  
+<img src="3_devices/development/pics/OTA-update.png" width="60%" align="right"/>  
 
 Beim OTA-Update wird der Tarball im SPIFFS des Geräts abgelegt. Dann werden die Dateien im SPIFFS ausgepackt und überschreiben oder ergänzen die dort bestehenden Dateien bis auf die Firmware, die nicht ausgepackt sondern in den Programmspeicher geschrieben wird. Damit dies funktioniert, müssen folgende Bedingungen erfüllt sein:
 1. Das SPIFFS hat noch ausreichend Platz für den Tarball.

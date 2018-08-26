@@ -1,4 +1,4 @@
-<img src="pics/OmniESP.png" width="60%" align="right"/>
+
 
 # **Entwicklung von eigenen Devices**
 
@@ -21,6 +21,8 @@ Ordner/Dateien | Inhalt | Entwickler-Level
 -- | -- | --
 `data/` | Finale Ordnerstruktur im SPIFFS, wird automatisch erzeugt. | nicht verändern
 `data/customDevice/config.json`, `data/customDevice/dashboard.json`  | Gerätespezifische Dateien für das Webinterface | Device-Entwickler
+`data/version.json` | Versionsinformation, wird durch `guip builfs` erzeugt, nicht im Repository | nicht verändern
+`data/OmniESP.json` | OmniESP-Konfigurationsdatei, nicht im Repository | kann für die lokale Verwendung mit Konfigurationsparametern vorbelegt werden
 `doc/` | Dokumentation zu OmniESP | Core-Entwickler
 `html/` | Die Dateien des Webinterface. Aus diesen Dateien werden beim Bau des SPIFFS die Dateien in data erzeugt. Es werden die Javascript-Dateien zu einer einzigen Datei `omniesp.js` zusammengefasst und die HTML-Dateien werden komprimiert.  | Core-Entwickler (Web)
 `lib/` | OmniESP-Libraries | Modul-Entwickler
@@ -32,6 +34,7 @@ Ordner/Dateien | Inhalt | Entwickler-Level
 `tools/` | Tools für das Debugging, siehe README.txt dort | alle Entwickler
 `update/` | Hier liegt die fertige Firmware. | alle Entwickler
 `gulpfile.js` | Skript zum Bau des SPIFFS | Core-Entwickler
+`pio_hooks.py` | Enthält den Befehl, `gulp buildfs` aufzurufen, bevor das SPIFFS gebaut und hochgeladen wird. | Core-Entwickler
 `platformio.ini` | Im letzten gut dokumentierten Abschnitt werden die gerätespezifischen Einstellungen vorgenommen. | Device-Entwickler
 
 [TOP](devicedevelopment#device-dokumentation)
@@ -41,9 +44,13 @@ Ordner/Dateien | Inhalt | Entwickler-Level
 # 2. Zusätzlich benötigte Tools
 [2]: #2-zusätzlich-benötigte-tools
 
-Um die Dateien im SPIFFS zu erzeugen, wird das auf dem Framework node.js basierende Programm gulp verwendet sowie eine Reihe von Paketen.
+## gulp
 
-## Installation unter Windows
+Um die Dateien im SPIFFS zu erzeugen, wird das auf dem Framework node.js basierende Programm `gulp` verwendet sowie eine Reihe von Node-Paketen.
+
+### Installation
+
+#### Installation unter Windows
 
 1. Von https://nodejs.org die aktuelle Version von NodeJS herunterladen (10.2.1) und mit Vorgabewerten installieren.
 2. Kontrolle der Einträge in der Systemvariable PATH.  
@@ -54,16 +61,35 @@ Folgende Pfade sind zu kontrollieren bzw. zu ergänzen:
 3. Powershell oder CMD-Fenster im Wurzelverzeichnis von OmniESP öffnen.
 4. Ausführen von `npm install -g gulp-cli`.
 5. Ausführen von `npm install del gulp@4 gulp-clean-css gulp-gzip gulp-htmlmin gulp-if gulp-inline gulp-plumber gulp-uglify gulp-useref gulp-util yargs git-tools gulp-tar-path gulp-rename` zum Installieren aller erforderlichen Module in den Ordner `node_modules`. Das Verzeichnis `node_modules` wird von git ignoriert.
+6. `gulp -v` sollte eine CLI-Version >= 2.0.1 und eine lokale Version >= 4.0.0 ausgeben.
+7. Ausführen von `gulp versioninfo` zum Testen der Funktion.
+
+#### Installation unter Linux
+
+1. NodeJS mit dem Paketmanager der Linux-Distribution installieren. Da viele Distributionen zu alte Versionen der Node-Pakete mitliefern, sollten keine Node-Pakete mit dem Paketmanager der Linux-Distribution installiert werden. Stattdessen wird der der Node-Paketmanager `npm` verwendet.
+2. Terminal öffnen und ins Wurzelverzeichnis von OmniESP gehen. Alternativ das Terminalfenster in PlatformIO öffnen.
+3. Ausführen von `sudo npm install -g gulp-cli`, damit `gulp` global im Pfad installiert wird.
+4. Ausführen von `npm install del gulp@4 gulp-clean-css gulp-gzip gulp-htmlmin gulp-if gulp-inline gulp-plumber gulp-uglify gulp-useref gulp-util yargs git-tools gulp-tar-path gulp-rename` zum Installieren aller erforderlichen Module in den Ordner `node_modules`. Das Verzeichnis `node_modules` wird von git ignoriert.
+5. `gulp -v` sollte eine CLI-Version >= 2.0.1 und eine lokale Version >= 4.0.0 ausgeben.
 6. Ausführen von `gulp versioninfo` zum Testen der Funktion.
 
-## Installation unter Linux
+### Verwendung von gulp auf der Kommandozeile.
 
-1. NodeJS mit dem Paketmanager der Linux-Distribution installieren.
-2. Terminal öffnen und ins Wurzelverzeichnis von OmniESP gehen. Alternativ das Terminalfenster in PlatformIO öffnen.
-3. Ausführen von `npm install -g gulp-cli`.
-4. Ausführen von `npm install del gulp@4 gulp-clean-css gulp-gzip gulp-htmlmin gulp-if gulp-inline gulp-plumber gulp-uglify gulp-useref gulp-util yargs git-tools gulp-tar-path gulp-rename` zum Installieren aller erforderlichen Module in den Ordner `node_modules`. Das Verzeichnis `node_modules` wird von git ignoriert.
-5. Ausführen von `gulp versioninfo` zum Testen der Funktion.
+gulp dient dazu, Schritte in der Entwicklung zu automatisieren. Ähnlich einem Makefile wird gulp mit `gulpfile.js` verwendet. Darin definiert sind u.a. die folgenden Targets, die mit `gulp <target>` aufgerufen werden:
 
+Target | Erläuterung
+-- | --
+`cleanfs` | Löscht den Inhalt des Ordners `data/web`.
+`buildfs` | Führt erst Target `cleanfs` aus, führt dann Target `versioninfo` aus, und erzeugt dann aus den Dateien im Ordner `html` die komprimierten und zusammengefassten Dateien im Ordner `data/web`.
+`default` | Ohne Angabe eines Targets wird `buildfs` ausgeführt.
+`tarball` | Zeigt die Version an, kopierte Firmware und SPIFFS in den Ordner `update`, kopiert die Firmware nach `data/firmware/firmware.bin`, erzeugt den Tarball im Ordner `update` und löscht danach `data/firmware/firmware.bin` wieder. So hat man im Ordner `update` die Firmware, das SPIFFS sowie einen Tarball für das OTA-Update. Die Firmware `data/firmware/firmware.bin` im Tarball wird beim OTA-Update allerdings nicht wie alle anderen Dateien ins Flash-Filesystem geschrieben sondern in den Programmspeicher (siehe [4]).
+`versioninfo` | Baut die Datei `data/version.json` mit der Versionsinformation für `data\web`.
+
+Bevor das SPIFFS erzeugt wird, muss `gulp buildfs` gelaufen sein. Dies geschieht automatisch, wenn in PlatformIO das Build-Target `buildfs` aufgerufen wird (entweder mit `pio run -t buildfs` auf der Kommandozeile oder durch Aufruf aus der Benutzeroberfläche heraus mit `PIO Upload SPIFFS Image`). Hierzu enthält `pio_hooks.py` einen speziellen Aufruf.
+
+Die Versionsinformation wird aus dem Namen des Geräts, dem Branch, dem zuletzt gesetzten Tag in diesem Branch, der Anzahl Commits seit diesem Tag, und dem Digest erstellt. Der Name des Geräts wird aus der Definition von `DEVICETYPE` in `src/customDevice/customDevice.h` gelesen. Beispiel: `{"version":"SimpleSwitch-master-alpha_V2-86-g06e6bd4","date":"2018-08-26T15:13:24.808Z","devicetype":"SimpleSwitch","branch":"master","description":"alpha_V2-86-g06e6bd4"}`.
+
+**Hinweis**: die Versionsnummer entsteht aus dem letzten Commit, das Flash-Filesystem ist aber auf dem Stand, der sich aus den lokalen Änderungen seit dem letzten Commit ergibt.
 
 [TOP](devicedevelopment#device-dokumentation)
 
@@ -105,7 +131,6 @@ Das Dashboard im Webinterface wird über diese JSON-Datei konfiguriert:
 
 Näheres unter [Dashboard-Entwicklung](dashboardDevelopment).
 
-`_customDevices/simpleSwitch/data/customDevice/dashboard.json` enthält so ziehmlich alle Widgets zum Nachschlagen.
 
 ## Einstellungen in platformio.ini
 

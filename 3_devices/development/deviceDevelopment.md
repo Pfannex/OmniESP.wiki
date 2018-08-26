@@ -103,7 +103,7 @@ https://omniesp.4nv.eu/classFFS.html
 Das Dashboard im Webinterface wird über diese JSON-Datei konfiguriert:
 `data/customDevice/dashboard.json`. Diese enthält ein Array von Widget-Objekten.
 
-Ein Beispiel ist in `_customDevices/SWA1/data/customDevice/dashboard.json`.
+Näheres unter [Dashboard-Entwicklung](dashboardDevelopment).
 
 `_customDevices/simpleSwitch/data/customDevice/dashboard.json` enthält so ziehmlich alle Widgets zum Nachschlagen.
 

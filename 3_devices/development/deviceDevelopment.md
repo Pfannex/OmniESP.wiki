@@ -52,14 +52,18 @@ Folgende Pfade sind zu kontrollieren bzw. zu ergänzen:
 `C:\Program Files\nodejs\`  
 `C:\Users\yourUsername\AppData\Roaming\npm`
 3. Powershell oder CMD-Fenster im Wurzelverzeichnis von OmniESP öffnen.
-4. Ausführen von `npm install del gulp@4 gulp-clean-css gulp-gzip gulp-htmlmin gulp-if gulp-inline gulp-plumber gulp-uglify gulp-useref gulp-util yargs git-tools gulp-tar-path gulp-rename` zum Installieren aller erforderlichen Module in den Ordner `node_modules`. Das Verzeichnis `node_modules` wird von git ignoriert.
-5. Ausführen von `gulp tarball` zum Testen der Funktion.
+4. Ausführen von `npm install -g gulp-cli`.
+5. Ausführen von `npm install del gulp@4 gulp-clean-css gulp-gzip gulp-htmlmin gulp-if gulp-inline gulp-plumber gulp-uglify gulp-useref gulp-util yargs git-tools gulp-tar-path gulp-rename` zum Installieren aller erforderlichen Module in den Ordner `node_modules`. Das Verzeichnis `node_modules` wird von git ignoriert.
+6. Ausführen von `gulp versioninfo` zum Testen der Funktion.
 
 ## Installation unter Linux
 
-1. NodeJS mit dem Paketmanager des Systems installieren.
-2. Terminal öffnen und ins Wurzelverzeichnis von OmniESP gehen.
-3. Weiter wie unter Windows.
+1. NodeJS mit dem Paketmanager der Linux-Distribution installieren.
+2. Terminal öffnen und ins Wurzelverzeichnis von OmniESP gehen. Alternativ das Terminalfenster in PlatformIO öffnen.
+3. Ausführen von `npm install -g gulp-cli`.
+4. Ausführen von `npm install del gulp@4 gulp-clean-css gulp-gzip gulp-htmlmin gulp-if gulp-inline gulp-plumber gulp-uglify gulp-useref gulp-util yargs git-tools gulp-tar-path gulp-rename` zum Installieren aller erforderlichen Module in den Ordner `node_modules`. Das Verzeichnis `node_modules` wird von git ignoriert.
+5. Ausführen von `gulp versioninfo` zum Testen der Funktion.
+
 
 [TOP](devicedevelopment#device-dokumentation)
 
@@ -128,7 +132,7 @@ Flag | Bedeutung
 ***
 
 # 4. Erstinstallation und Update
-[4]: #4-update
+[4]: #4-erstinstallation-und-update
 
 ## Firmware erzeugen
 

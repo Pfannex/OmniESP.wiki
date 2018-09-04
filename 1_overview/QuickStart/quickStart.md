@@ -42,6 +42,8 @@ Download und Installation der notwendigen Softwarepakete.
   - [Install ATOM / PlatformIO](http://docs.platformio.org/en/latest/ide/atom.html#installation)
   - [Download GitKraken](https://www.gitkraken.com/download)
 
+Hinweis: PlatformIO lässt sich unter Windows nicht installieren mit build 0.70.0 - die Installation hängt beim Holen der Atom-Dependencies. Daher bitte erst Atom installieren, dann von der Kommandozeile aus mit `apm install build@0.69.0` eine ältere Version von build installieren, dann platformio-ide installieren, dann build auf Version 0.70.0 aktualisieren.
+
 Zusätzliche Informationen und Hinweise:
   - [PlatformIO Home](http://docs.platformio.org/en/latest/home/index.html)
   - [PlatformIO IDE](http://docs.platformio.org/en/latest/ide/pioide.html#pioide)

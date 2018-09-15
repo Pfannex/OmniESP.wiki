@@ -98,8 +98,22 @@ Die unter Punkt 6. generierten Files werden unter `_customDevices` im Firmware-V
 
 Unter Windows kann der Rapidloader direkt im PlatformIO-Terminalfenster genutzt werden. Aufgerufen wird der Rapidloader mit `.\rl`.  
 
-Unter Linux muss hierfür [Wine](https://wiki.winehq.org/Download) installiert werden. Wer Wine nicht installieren möchte kann unter Linux das Bashscript `rl.sh` nutzen. Dies stellt jedoch nur einen vereinfachten Funktionsumfang für das Laden bzw. das Sichern eines Devices zur Verfügung.
+Unter Linux muss hierfür [Wine](https://wiki.winehq.org/Download) installiert werden.
 
+Unter Linux mit Wine wird der Kommandointerpreter mit `wine cmd.exe` gestartet. Man erhält dann eine Windows Command Shell und ein DOS-Prompt:
+
+```
+Microsoft Windows 6.1.7601 (3.6)  
+H:\Development\OmniESP>
+```
+
+An diesem DOS-Prompt kann dann RapidLoader wie unter Windows benutzt werden. Beendet wird Wine durch Eingabe von `exit`.
+
+Wer Wine nicht installieren möchte kann unter Linux das Bashscript `tools/copy-device.sh` nutzen. Aufgerufen wird das Script mit `copy-device.sh in|out devicename`.  
+
+Bei Angabe von `in` wird das Device vom Archive ins Framework kopiert, bei Angabe von `out` vom Framework ins Archive. Ein fehlendes Archiv/Verzeichnis unter `_customDevices` wird beim Einkopieren als Fehler behandelt, beim Auskopieren aber automatisch angelegt.
+
+Dies stellt jedoch nur einen vereinfachten Funktionsumfang für das Laden bzw. das Sichern eines Devices zur Verfügung.
 
 [TOP](userManual#user-manual)
 

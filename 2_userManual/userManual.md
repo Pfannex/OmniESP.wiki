@@ -94,9 +94,28 @@ Die unter Punkt 6. generierten Files werden unter `_customDevices` im Firmware-V
 
 ***
 
-#### Ausführen des RapidLoaders
+#### Ausführen des RapidLoaders unter WINDOWS
 
 Unter Windows kann der Rapidloader direkt im PlatformIO-Terminalfenster genutzt werden. Aufgerufen wird der Rapidloader mit `.\rl`.  
+
+```
+what to do?
+-------------------------------------------------------------
+  [1] load device from archive into framework (overwriting!)
+  [2] save device from framework to archive   (overwriting!)
+  [3] copy new clean OmniESP.json             (overwriting!)
+  [4] create NEW Device and load
+  [5] create NEW Module
+-------------------------------------------------------------
+  [6] build bin-files and tarball
+  [7] save build to archive                   (overwriting!)
+-------------------------------------------------------------
+  [8] EXIT
+```
+
+***
+
+#### Ausführen des RapidLoaders unter LINUX
 
 Unter Linux muss hierfür [Wine](https://wiki.winehq.org/Download) installiert werden.
 

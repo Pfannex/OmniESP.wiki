@@ -96,7 +96,8 @@ Die unter Punkt 6. generierten Files werden unter `_customDevices` im Firmware-V
 
 #### Ausführen des RapidLoaders
 
-Unter Windows kann der Rapidloader direkt im PlatformIO-Terminalfenster genutzt werden. Aufgerufen wird der Rapidloader mit `.\rl`.
+Unter Windows kann der Rapidloader direkt im PlatformIO-Terminalfenster genutzt werden. Aufgerufen wird der Rapidloader mit `.\rl`.  
+
 Unter Linux muss hierfür [Wine](https://wiki.winehq.org/Download) installiert werden. Wer Wine nicht installieren möchte kann unter Linux das Bashscript `rl.sh` nutzen. Dies stellt jedoch nur einen vereinfachten Funktionsumfang für das Laden bzw. das Sichern eines Devices zur Verfügung.
 
 

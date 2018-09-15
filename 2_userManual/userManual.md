@@ -13,7 +13,8 @@ Bedienung, Web, Web-API, MQTT, event-Topics, set/get-topics
 ***
 
 1. [Einleitung][1]  
- 
+  1.1 [Rapidloader][1.1]  
+
 2. [framework/OmniESP][2]  
   2.1 [API][2.1]  
   2.2 [Controller][2.2]  
@@ -45,6 +46,51 @@ Bedienung, Web, Web-API, MQTT, event-Topics, set/get-topics
 
 Das user Manual soll als Nachschlagewerk für die in OmniESP integrierten Funktionen und Abläufe dienen.  
 Ein vollständiger Überblick über die Klassen des OmniESP-Framewoks ist hier zu finden: [CodeStruktur](https://omniesp.4nv.eu/index.html)
+
+[TOP](userManual#user-manual)
+
+***
+
+### 1.1 Rapidloader
+[1.1]: #11-rapidloader
+
+Der Rapidloader (`rl.bat`) ist ein DOS-Batch-File mit folgenden Funktionen:
+
+#### \[1\] load device from archive into framework (overwriting!) (Plug-In-Device)
+Ein unter `_customDevices` abgelegtes Device wird aus dem Archiv in das Framework geladen.  
+**ACHTUNG!** Das aktuelle Device in `src\customDevice` / `data\customDevice` wird überschrieben.
+
+#### \[2\] save device from framework to archive (overwriting!)  
+Der aktuelle Device in `src\customDevice` / `data\customDevice` wird in das Archive zurückgeschrieben.  
+**ACHTUNG!** Das im Archive gesicherte Device wird überschrieben.
+
+#### \[3\] copy new clean OmniESP.json (overwriting!)
+Eine leere Konfigurationsdatei `OmniESP.json` wird in das Framework kopiert.  
+**ACHTUNG!** Die aktuelle Konfiguration wird überschrieben.
+
+***
+
+#### \[4\] create NEW Device and load  
+Unter `_customDevices` wird ein neues Device angelegt und automatisch in das Framework geladen.
+
+#### \[5\] create NEW Module
+Unter `src\modules` wird ein neues Modul angelegt.
+
+***
+
+#### \[6\] build bin-files and tarball  
+Nach Abschluss der Devicebearbeitung können mit diesem Befehl:  
+
+  - die \*.bin-Files  
+  - der Tarball für das OTA-Update 
+  - und die `version.json`  
+generiert werden.  
+
+Die generierten Files werden im Ordner `update` abgelegt.
+
+#### \[7\] save build to archive (overwriting!)  
+Die unter Punkt 6. generierten Files werden unter `_customDevices` im Firmware-Verzeichnis des entsprechenden Devices abgelegt. Diese dienen dann der späteren Verwendung für das serielle- (\*.bin) bzw. das OTA-Update (\*.tar).
+**ACHTUNG!** Die im Archive gesicherte Firmware wird überschrieben.
 
 [TOP](userManual#user-manual)
 

@@ -96,7 +96,9 @@ Quelle | Ziel
 -- | --  
 OmniESP\\_customDevice\\_DeviceName_\\**src**\customDevice\\\*.* | OmniESP\\**src**\customDevice  
 OmniESP\\_customDevice\\_DeviceName_\\**data**\customDevice\\\*.* | OmniESP\\**data**\customDevice
+OmniESP\\_customDevice\\_DeviceName_\\**firmware**\version.json | OmniESP\\**data**\version.json
 OmniESP\\_customDevice\omniESP.json | OmniESP\\**data**\omniESP.json
+
 
 
 <a href="./1_overview/QuickStart/pics/PlatformIO_customDevice.PNG">
@@ -110,6 +112,8 @@ Im Ordner `\doc` befindet sich ggf. weiterführende Dokumentation.
 
 Alle notwenigen Files befinden sich jetzt im Projekt und können genutzt werden.  
 **The Device is plugged in!**
+
+Zum schnellen Wechsel (laden/sichern) der Devices kann auch der [Rapidloader]() genutzt werden. 
 
 [TOP](quickStart#quickstart)
 

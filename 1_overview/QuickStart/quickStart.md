@@ -113,7 +113,7 @@ Im Ordner `\doc` befindet sich ggf. weiterführende Dokumentation.
 Alle notwenigen Files befinden sich jetzt im Projekt und können genutzt werden.  
 **The Device is plugged in!**
 
-Zum schnellen Wechsel (laden/sichern) der Devices kann auch der [Rapidloader]() genutzt werden. 
+Zum schnellen Wechsel (laden/sichern) der Devices kann auch der [Rapidloader](userManual#11-rapidloader) genutzt werden. 
 
 [TOP](quickStart#quickstart)
 

@@ -13,6 +13,7 @@
    1.2 [QuickStart](quickStart)  
 
 2. [User Manual](userManual)  
+   2.1 [Rapidloader](userManual#11-rapidloader)
 
 3. [Devices](devices)  
    3.1 [Übersicht der Devices](deviceOverview)  

@@ -92,6 +92,10 @@ Die generierten Files werden im Ordner `update` abgelegt.
 Die unter Punkt 6. generierten Files werden unter `_customDevices` im Firmware-Verzeichnis des entsprechenden Devices abgelegt. Diese dienen dann der späteren Verwendung für das serielle- (\*.bin) bzw. das OTA-Update (\*.tar).  
 **ACHTUNG!** Die im Archive gesicherte Firmware wird überschrieben.
 
+***
+
+#### Ausführen des RapidLoaders
+
 Unter Windows kann der Rapidloader direkt im PlatformIO-Terminalfenster genutzt werden. Aufgerufen wird der Rapidloader mit `.\rl`.
 Unter Linux muss hierfür [Wine](https://wiki.winehq.org/Download) installiert werden. Wer Wine nicht installieren möchte kann unter Linux das Bashscript `rl.sh` nutzen. Dies stellt jedoch nur einen vereinfachten Funktionsumfang für das Laden bzw. das Sichern eines Devices zur Verfügung.
 

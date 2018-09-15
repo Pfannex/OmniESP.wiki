@@ -61,7 +61,7 @@ Ein unter `_customDevices` abgelegtes Device wird aus dem Archiv in das Framewor
 **ACHTUNG!** Das aktuelle Device in `src\customDevice` / `data\customDevice` wird überschrieben.
 
 #### \[2\] save device from framework to archive (overwriting!)  
-Der aktuelle Device in `src\customDevice` / `data\customDevice` wird in das Archive zurückgeschrieben.  
+Das aktuelle Device in `src\customDevice` / `data\customDevice` wird in das Archive zurückgeschrieben.  
 **ACHTUNG!** Das im Archive gesicherte Device wird überschrieben.
 
 #### \[3\] copy new clean OmniESP.json (overwriting!)
@@ -82,15 +82,19 @@ Unter `src\modules` wird ein neues Modul angelegt.
 Nach Abschluss der Devicebearbeitung können mit diesem Befehl:  
 
   - die \*.bin-Files  
-  - der Tarball für das OTA-Update 
+  - der Tarball für das OTA-Update
   - und die `version.json`  
 generiert werden.  
 
 Die generierten Files werden im Ordner `update` abgelegt.
 
 #### \[7\] save build to archive (overwriting!)  
-Die unter Punkt 6. generierten Files werden unter `_customDevices` im Firmware-Verzeichnis des entsprechenden Devices abgelegt. Diese dienen dann der späteren Verwendung für das serielle- (\*.bin) bzw. das OTA-Update (\*.tar).
+Die unter Punkt 6. generierten Files werden unter `_customDevices` im Firmware-Verzeichnis des entsprechenden Devices abgelegt. Diese dienen dann der späteren Verwendung für das serielle- (\*.bin) bzw. das OTA-Update (\*.tar).  
 **ACHTUNG!** Die im Archive gesicherte Firmware wird überschrieben.
+
+Unter Windows kann der Rapidloader direkt im PlatformIO-Terminalfenster genutzt werden. Aufgerufen wird der Rapidloader mit `.\rl`.
+Unter Linux muss hierfür [Wine](https://wiki.winehq.org/Download) installiert werden. Wer Wine nicht installieren möchte kann unter Linux das Bashscript `rl.sh` nutzen. Dies stellt jedoch nur einen vereinfachten Funktionsumfang für das Laden bzw. das Sichern eines Devices zur Verfügung.
+
 
 [TOP](userManual#user-manual)
 

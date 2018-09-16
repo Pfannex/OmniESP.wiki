@@ -4,7 +4,7 @@
 
 ## SWA1
 
-<img src="3_devices/pics/SWA1.jpg" width="50%" align="left"/>
+<img src="3_devices/overview/pics/SWA1.jpg" width="50%" align="left"/>
 Der WiFi Smart Socket mit der Typenbezeichnung SWA1 wird immer mal wieder unter verschiedenen Marken von ostasiatischen Händlern zu Schnäppchenpreisen von unter 10 EUR vertrieben. Ab Werk ist das Gerät mit einer Firmware vorbelegt, die zwingend eine Registrierung beim Hersteller und die Nutzung von dessen Dienst erfordert. Das geht natürlich gar nicht.
 
 Uns sind Varianten mit 1 MB und 2 MB Flash-Speicher bekannt (die 1-MB-Variante lässt sich mangels Speicher leider nicht per OmniESP-OTA aktualisieren). Das Gerät lässt sich leicht zerlegen und nach Auflöten einer Stiftleiste auf OmniESP flashen.
@@ -33,7 +33,7 @@ Konfiguration...
 
 ## lightSensor
 
-<img src="3_devices/pics/BH1750.jpg" width="50%" align="left"/>
+<img src="3_devices/overview/pics/BH1750.jpg" width="50%" align="left"/>
 
 lightSensor ist eine Firmware, um damit die Beleuchtungsstärke in lux zu messen und zu übertragen. Dazu muss ein Sensor vom Typ BH1750 per I2C-Bus an den ESP8266 angeschlossen werden.
 
@@ -45,7 +45,7 @@ Konfiguration...
 
 ## pressureSensor
 
-<img src="3_devices/pics/BPM280.jpg" width="50%" align="left"/>
+<img src="3_devices/overview/pics/BPM280.jpg" width="50%" align="left"/>
 
 pressureSensor ist eine Firmware, um damit den Luftdruck und die Temperatur zu messen und zu übertragen. Dazu muss ein Sensor vom Typ BPM280 per I2C-Bus an den ESP8266 angeschlossen werden.
 

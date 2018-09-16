@@ -33,7 +33,7 @@ Konfiguration...
 
 ## lightSensor
 
-<img src="3_devices/overview/pics/BH1750.jpg" width="50%" align="left"/>
+<img src="3_devices/overview/pics/BH1750.jpg" width="40%" align="left"/>
 
 lightSensor ist eine Firmware, um damit die Beleuchtungsstärke in lux zu messen und zu übertragen. Dazu muss ein Sensor vom Typ BH1750 per I2C-Bus an den ESP8266 angeschlossen werden.
 
@@ -45,7 +45,7 @@ Konfiguration...
 
 ## pressureSensor
 
-<img src="3_devices/overview/pics/BPM280.jpg" width="50%" align="left"/>
+<img src="3_devices/overview/pics/BPM280.jpg" width="30%" align="left"/>
 
 pressureSensor ist eine Firmware, um damit den Luftdruck und die Temperatur zu messen und zu übertragen. Dazu muss ein Sensor vom Typ BPM280 per I2C-Bus an den ESP8266 angeschlossen werden.
 

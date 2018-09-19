@@ -70,10 +70,10 @@ Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
 
 Im GitKraken kann jetzt der entsprechende tag oder der aktuelle branch ausgewählt werden. Hier empfiehlt es sich einen versionierten tag zu nutzen.
 
-Fork
-cd child
-git remote add parent <parent-url>
-git pull parent
+**Fork**  
+cd child  
+git remote add parent <parent-url>  
+git pull parent  
 
 
 [TOP](quickStart#quickstart)

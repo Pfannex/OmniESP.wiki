@@ -7,32 +7,38 @@
 [HOME](home)   
 
 0. [Über diese Dokumentation](aboutDoc)  
-
 1. [Übersicht und Einleitung](overview)  
    1.1 [Out of the Box](outOfTheBox)  
    1.2 [QuickStart](quickStart)  
-
-2. [User Manual](userManual)  
-   2.1 [Rapidloader](userManual#11-rapidloader)
-
-3. [Devices](devices)  
-   3.1 [Übersicht der Devices](deviceOverview)  
-   3.2 [Device-Entwicklung](deviceDevelopment)  
-
-4. [Modules](modules)  
-   4.1 [Übersicht der Module](moduleOverview)  
-   4.2 [Module-Entwicklung](moduleDevelopment)  
-
-5. [Core-Entwicklung](developer)  
-
-x. [template](main_page)
+2. [Benötigte Softwarepakete](software)  
+   2.1 [ATOM / PlatformIO](software#21-atom)  
+   2.2 [Node.js / Gulp](software#23-nodejs)  
+   2.3 [GitKraken](software#24gitkraken)  
+3. [User Manual](userManual)  
+   3.1 [RapidLoader](rapidloader)  
+   3.2 [User-Interface (UI)](ui)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Authentifizierung](ui#authentifizierung)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Dashboard](ui#dashboard)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Configuration](ui#configuration)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Events](ui#events)  
+   3.3 [Application-Interface (API)](api)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Topics](api#topics)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [MQTT](api#mqtt)  
+   3.4 [OmniESP Funktionen/Klassen](omniesp)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [OmniESP Kommunikationsstruktur](omniesp#structure)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [WiFi StateMachine](omniesp#statemachine)  
+   3.5 [Devices](devices)  
+   3.6 [Modules](modules)  
+   3.7 [Entwicklung](development)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Device](devicedevelopment)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Module](moduledevelopment)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Core](coredevelopment)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Dashboard](dashboarddevelopment)
+4. [FAQ](faq)  
 
 ***
-
-
 
 [CodeStruktur](https://omniesp.4nv.eu/index.html)
 
 ***
-[ToDo](ToDo)  
 [changeLOG](changeLOG)

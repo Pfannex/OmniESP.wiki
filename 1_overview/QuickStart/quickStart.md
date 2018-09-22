@@ -11,7 +11,7 @@
 Der schnelle Weg zum Erfolg....
 ***
 
-1. [Installation von ATOM und PlatformIO][1]  
+1. [Installation der benötigten Softwarepakete][1]  
 2. [Clonen des OmniESP GitHub Repositories][2]    
 3. [Vorbereitung des Devices][3]  
 4. [OmniESP Setup (omniESP.json)][4]  
@@ -27,27 +27,10 @@ Der schnelle Weg zum Erfolg....
 
 ***
 
-## **1. Installation von ATOM, PlatformIO und GitKraken**
-[1]: #1-installation-von-atom-platformio_und_gitkraken
+## **1. Installation der benötigten Softwarepakete**
+[1]: #1-installation-der-benötigten-softwarepakete
 
-Das OmniESP-Framework wurde in der ATOM/PlatformIO-IDE entwickelt.  
-Prinzipiell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/PlatformIO-IDE. Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewährt. Mit ihm wird das Handling der Branches und Repositories deutlich übersichtlicher.
-
-<img src="./1_overview/QuickStart/pics/Atom.JPG" width="10%"/> &nbsp;&nbsp;
-<img src="./1_overview/QuickStart/pics/PlatformIO.JPG" width="10%"/> &nbsp;&nbsp;
-<img src="./1_overview/QuickStart/pics/GitKraken.JPG" width="11%"/>  
-
-Download und Installation der notwendigen Softwarepakete.
-
-  - [Install ATOM / PlatformIO](http://docs.platformio.org/en/latest/ide/atom.html#installation)
-  - [Download GitKraken](https://www.gitkraken.com/download)
-
-Hinweis: PlatformIO lässt sich unter Windows nicht installieren mit build 0.70.0 - die Installation hängt beim Holen der Atom-Dependencies. Daher bitte erst Atom installieren, dann von der Kommandozeile aus mit `apm install build@0.69.0` eine ältere Version von build installieren, dann platformio-ide installieren, dann build auf Version 0.70.0 aktualisieren.
-
-Zusätzliche Informationen und Hinweise:
-  - [PlatformIO Home](http://docs.platformio.org/en/latest/home/index.html)
-  - [PlatformIO IDE](http://docs.platformio.org/en/latest/ide/pioide.html#pioide)
-  - [Installationshinweise](http://www.s6z.de/cms/index.php/homeautomation-homecontrol/hardwareplattformen/esp8266/140-platformio-installation)  
+Die Installation der benötigten Software ist im Kapitel [2. Installation der benötigten Softwarepakete](2_software) beschrieben.
 
 [TOP](quickStart#quickstart)
 
@@ -70,11 +53,14 @@ Im GitKraken ist jetzt der gesamte Verlauf des OmniESP-Projektes zu sehen.
 
 Im GitKraken kann jetzt der entsprechende tag oder der aktuelle branch ausgewählt werden. Hier empfiehlt es sich einen versionierten tag zu nutzen.
 
-**Fork**  
-cd child  
-git remote add parent <parent-url>  
-git pull parent  
+Wer später auch eigene Programmierungen verwirklichen möchte sollte sich einen Fork des OmniESP-Repositories anlegen.
+Um weiterhin auf dem Laufenden zu bleiben kann im eigenen Fork-Repositorie ein Remote-Clone des original OmniESP-Repositories angelegt werden.
+Jetzt können Teile des original OmniESP-Repositories in den eigen Fork "gemerged" werden.
 
+**Fork**  
+cd [Verzeichnis des Forks]  
+git remote add parent https://github.com/Pfannex/OmniESP  
+git pull parent  
 
 [TOP](quickStart#quickstart)
 
@@ -119,7 +105,7 @@ Im Ordner `\doc` befindet sich ggf. weiterführende Dokumentation.
 Alle notwenigen Files befinden sich jetzt im Projekt und können genutzt werden.  
 **The Device is plugged in!**
 
-Zum schnellen Wechsel (laden/sichern) der Devices kann auch der [Rapidloader](userManual#11-rapidloader) genutzt werden. 
+Zum schnellen Wechsel (laden/sichern) der Devices kann auch der [Rapidloader](userManual#11-rapidloader) genutzt werden.
 
 [TOP](quickStart#quickstart)
 

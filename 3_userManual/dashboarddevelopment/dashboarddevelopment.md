@@ -7,8 +7,6 @@
 <br />
 <br />
 
-<img src="pics/OmniESP.png" width="60%" align="right"/>
-
 # **Entwicklung eines Dashboards**
 
 Die erste Seite im Webinterface enthält neben Header, Footer und Frontend für API-Aufrufe einen frei konfigurierbaren Dashboard-Bereich.

@@ -39,7 +39,7 @@ Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewäh
 ***
 
 ## 2.2 Node.js / Gulp
-[2.2]: software#22-node-js-Gulp
+[2.2]: software#22-nodejs--gulp
 <img src="./2_software/pics/nodejs.png" width="10%"/> &nbsp;&nbsp;<img src="./2_software/pics/gulp.png" width="10%"/>  
 
 #### Installation unter Windows

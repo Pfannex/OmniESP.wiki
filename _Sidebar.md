@@ -11,7 +11,7 @@
    1.1 [Out of the Box](outOfTheBox)  
    1.2 [QuickStart](quickStart)  
 2. [Benötigte Softwarepakete](software)  
-   2.1 [ATOM / PlatformIO](#software#21-atom--platformio)  
+   2.1 [ATOM / PlatformIO](/software#21-atom--platformio)  
    2.2 [Node.js / Gulp](software#22-nodejs--gulp)  
    2.3 [GitKraken](software#23-gitkraken)  
 3. [User Manual](userManual)  

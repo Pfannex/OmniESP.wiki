@@ -35,7 +35,7 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Modul](moduledevelopment)  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Core](coredevelopment)  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Dashboard](dashboarddevelopment)
-4. [FAQ](faq)  
+4. [Q&A](qaa)  
 
 ***
 

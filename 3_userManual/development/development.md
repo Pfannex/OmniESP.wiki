@@ -16,4 +16,10 @@ Modul-Entwickler entwickeln solche Module.
 
 Die einzelnen Bausteine sind in das OmniESP-Framework integriert. Entwickler, die am Framework selbst entwickeln, heißen Core-Entwickler.
 
-[TOP](new#Entwicklung)
+***
+
+3.7 Entwicklung  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Device](devicedevelopment)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Modul](moduledevelopment)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Core](coredevelopment)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Dashboard](dashboarddevelopment)  

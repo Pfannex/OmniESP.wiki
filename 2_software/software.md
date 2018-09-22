@@ -22,7 +22,7 @@ Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewäh
 ***
 
 ## 2.1 ATOM / PlatformIO
-[2.1]: #21-atom-platformio
+[2.1]: software#21-atom--platformio
 <img src="./2_software/pics/Atom.JPG" width="10%"/> &nbsp;&nbsp;<img src="./2_software/pics/PlatformIO.JPG" width="10%"/>  
 
 1. Von http://docs.platformio.org/en/latest/ide/atom.html#installation die aktuelle Version von ATOM herunterladen und im weiteren Verlauf das PlatformIO-Paket sowie Clang gemäß Anleitung installieren.  
@@ -34,12 +34,12 @@ Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewäh
   - [PlatformIO IDE](http://docs.platformio.org/en/latest/ide/pioide.html#pioide)
   - [Installationshinweise](http://www.s6z.de/cms/index.php/homeautomation-homecontrol/hardwareplattformen/esp8266/140-platformio-installation)  
 
-  [TOP](userManual#user-manual)
+  [TOP](software#software)
 
 ***
 
 ## 2.2 Node.js / Gulp
-[2.2]: #22-node-js-Gulp
+[2.2]: software#22-node-js-Gulp
 <img src="./2_software/pics/nodejs.png" width="10%"/> &nbsp;&nbsp;<img src="./2_software/pics/gulp.png" width="10%"/>  
 
 #### Installation unter Windows
@@ -83,15 +83,15 @@ Die Versionsinformation für das OmniESP-Framework wird aus dem Branch, dem zule
 
 **Hinweis**: die Versionsnummer entsteht aus dem letzten Commit, das Flash-Filesystem ist aber auf dem Stand, der sich aus den lokalen Änderungen seit dem letzten Commit ergibt. Um eine Firmware für einen Release zu erzeugen, sind daher die Schritte unter [4] zu beachten.
 
-[TOP](userManual#user-manual)
+[TOP](software#software)
 
 ***
 
 ## 2.3 GitKraken
-[2.3]: #23-gitkraken
+[2.3]: software#23-gitkraken
 <img src="./2_software/pics/GitKraken.JPG" width="10%"/>  
 
 1. Von https://www.gitkraken.com/download die aktuelle Version von GitKraken herunterladen und installieren.  
 
 
-  [TOP](userManual#user-manual)
+[TOP](software#software)

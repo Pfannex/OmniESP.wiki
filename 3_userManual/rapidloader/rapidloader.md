@@ -17,13 +17,13 @@ Der Rapidloader `rl.bat` ist ein DOS-Batch-File mit folgenden Funktionen:
 
 what to do?  
 -------------------------------------------------------------  
-  [1] [load device from archive into framework (overwriting!)](1)  
-  [2] [save device from framework to archive   (overwriting!)](2)  
-  [3] [copy new clean OmniESP.json             (overwriting!)](3)  
-  [4] [create NEW Device and load](4)  
-  [5] [create NEW Module](5)  
-  [6] [build bin-files and tarball](6)  
-  [7] [save build to archive                   (overwriting!)](7)  
+  [1] [load device from archive into framework (overwriting!)][1]  
+  [2] [save device from framework to archive   (overwriting!)][2]  
+  [3] [copy new clean OmniESP.json             (overwriting!)][3]  
+  [4] [create NEW Device and load][4]  
+  [5] [create NEW Module][5]  
+  [6] [build bin-files and tarball][6]  
+  [7] [save build to archive                   (overwriting!)][7]  
   [8] [EXIT]  
 
 [Ausführen des RapidLoaders unter LINUX](rapidloader#ausführen-des-rapidloaders-unter-linux)

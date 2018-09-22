@@ -20,7 +20,7 @@
 ***
 
 ## Authentifizierung
-[1]: #1-authentifizierung
+[1]: #authentifizierung
 
 xx
 
@@ -29,7 +29,7 @@ xx
 ***
 
 ## Dashboard
-[2]: #2-dashboard
+[2]: #dashboard
 
 xx
 
@@ -38,7 +38,7 @@ xx
 ***
 
 ## Configuration
-[3]: #3-configuration
+[3]: #configuration
 
 xx
 
@@ -47,7 +47,7 @@ xx
 ***
 
 ## Events
-[4]: #4-events
+[4]: #events
 
 xx
 

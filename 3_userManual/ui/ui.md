@@ -33,7 +33,7 @@ Ein Klick auf den Knopf `Info` oder auf das Logo führen in dieses Wiki. Angemel
 Über die Navigationsleiste kann zwischen den drei Seiten **[Dashboard](ui#dashboard)**, **[Configuration](ui#configuration)** und **[Log](ui#events)** umgeschaltet werden, die weiter unten beschrieben sind.
 
 
-Das Webinterface zeigt in der Fußzeile den auf der Seite **[Configuration](ui#configuration)** konfigurierten Gerätenamen, die MAC-Adresse des WLAN-Adapters des ESP8266, die Versionsbezeichnung des Device und die Firmware-Version des OmniESP-Frameworks an. Diese ist aus dem Namen des Branch, dem jüngsten Tag, der Anzahl der Commits seit dem jüngsten Tag und dem Digest des Commits der Firmware aufgebaut, aus der OmniESP gebaut wurde. Das Webinterface zeigt im Titel der Webseite auch den konfigurierten Gerätenamen an.
+Das Webinterface zeigt in der Fußzeile den auf der Seite **[Configuration](ui#configuration)** konfigurierten Gerätenamen, die MAC-Adresse des WLAN-Adapters des ESP8266, die Versionsbezeichnung des Device und die Firmware-Version des OmniESP-Frameworks an. Diese ist aus dem Namen des Branchs, dem jüngsten Tag, der Anzahl der Commits seit dem jüngsten Tag und dem Digest des Commits der Firmware aufgebaut, aus der OmniESP gebaut wurde. Das Webinterface zeigt im Titel der Webseite auch den konfigurierten Gerätenamen an.
 
 [TOP](ui#user-interface)
 
@@ -56,7 +56,7 @@ Es verbietet sich also von selbst, sicherheitskritische Infrastrukturen mit Omni
 
 Erfolgt einige Minuten lang keine Interaktion des Anwenders mit dem Webinterface, so wird er automatisch ausgeloggt.
 
-
+Die Session-ID wird in einem Cookie im Browser gespeichert.
 
 [TOP](ui#user-interface)
 
@@ -71,7 +71,9 @@ Die Maske für API-Kommandos besteht aus einem Eingabefeld und dem Ergebnisfeld:
 
 <img src="3_userManual/ui/pics/dashboard_api.png"/>
 
-Es wird ein Topic im Eingabefeld hinter `API Call` eingegeben und dann die Eingabetaste betätigt, um es ans Gerät zu senden. Der Rückgabewert wird in dem darunter liegenden Textfeld ausgegeben. Meist sind es die Werte `OK` oder `no such topic`. Auf get-Befehle wird entweder mit einem Event reagiert, welches in der Seite **[Log](ui#events)** ausgegeben wird, oder es wird in tatsächlicher Rückgabewert angezeigt, wie z.B. auf `~/get/wifi/scanResult`, nachdem vorher ein `~/set/wifi/scan` abgesetzt wurde.
+Es wird ein Topic im Eingabefeld hinter `API Call` eingegeben und dann die Eingabetaste betätigt, um es ans Gerät zu senden. Der Rückgabewert wird in dem darunter liegenden Textfeld ausgegeben. Meist sind es die Werte `ok` oder `no such topic`.
+
+Auf get-Befehle wird entweder mit einem Event reagiert, welches in der Seite **[Log](ui#events)** ausgegeben wird und eine Veränderung im Dashboard erzeugt (z.B. Aktualisierung des Zustands einer Anzeige), oder es wird ein tatsächlicher Rückgabewert angezeigt, wie z.B. auf `~/get/wifi/scanResult`, nachdem vorher ein `~/set/wifi/scan` abgesetzt wurde.
 
 Das eigentliche Dashboard wird vom Geräteentwickler definiert:
 
@@ -121,7 +123,7 @@ Mit `Durchsuchen` wird ein Tarball auf dem lokalen Rechner ausgewählt. Dieser h
 Durch Klick auf den Knopf `Update` wird das Update gestartet. Dieses läuft in den folgenden Schritten ab:
 - Der Tarball wird auf das Gerät hochgeladen.
 - Der Tarball wird ausgepackt. Dabei werden die Dateien für das Webinterface entpackt und die Firmware an den oberen Rand des Programmspeichers geschrieben.
-- Das Gerät wird neu gebootet und die Firmware an den Anfang des Programmspeichers kopiert.
+- Das Gerät wird neu gebootet und die Firmware an den Anfang des Programmspeichers kopiert und gestartet.
 
 OTA-Updates funktionieren nicht, wenn der Device-Entwickler dieses ausgeschlossen hat. Dies ist in der Regel der Fall für Chips, die weniger als 2 MB Flash-Speicher beinhalten.
 
@@ -133,7 +135,7 @@ Unter `URL` wird die URL eines Tarballs angegeben. Das kann z.B. ein Verweis auf
 
 Wird im Automatik-Modus eine neue Gerätesoftware erkannt oder wenn der `Update`-Knopf betätigt wird, wird ein Tarball auf das Gerät heruntergeladen. Der restliche Vorgang folgt dem Ablauf wie bei einem lokalen Update.
 
-#### Access Point
+### Access Point
 
 <img src="3_userManual/ui/pics/accesspoint.png"/>
 
@@ -145,9 +147,11 @@ Einstellung | Bedeutung
 `SSID` | SSID des WLAN-Netzwerks, dass der Access-Point aufspannt.
 `Password` | Kennwort, um sich mit dem WLAN-Netzwerk zu verbinden, dass der Access-Point aufspannt.
 
-Im Automatik-Modus schaltet das Gerät automatisch den Access-Point ein, wenn kein WLAN konfiguriert ist oder wenn die Verbindung zum WLAN verloren gegangen ist. Wenn die Verbindung zum WLAN verloren gegangen ist, wenn schon ein WLAN konfiguriert wurde, fällt das Gerät nach einer gewissen Zeit wieder in den Station-Mode zurück und prüft, ob es sich wieder verbinden kann, es sei denn, dass man sich mit dem Access-Point verbunden hat. Einige Geräte signalisieren dies durch ein Blinken der LED (SWA1 und SimpleSwitch: schnelles Blinken, wenn Access-Point an ist, langsames Blinken, wenn sich ein jemand mit diesem verbunden hat).
+Im Automatik-Modus schaltet das Gerät automatisch den Access-Point ein, wenn kein WLAN konfiguriert ist oder wenn die Verbindung zum WLAN verloren gegangen ist. Wenn die Verbindung zum WLAN verloren gegangen ist, nachdem schon ein WLAN konfiguriert wurde, fällt das Gerät nach einer gewissen Zeit wieder in den Station-Mode zurück und prüft, ob es sich wieder mit dem konfigurierten WLAN verbinden kann, es sei denn, dass man gerade mit dem Access-Point verbunden ist. Einige Geräte signalisieren dies durch ein Blinken der LED (SWA1 und SimpleSwitch: schnelles Blinken, wenn Access-Point an ist, langsames Blinken, wenn sich ein jemand mit diesem verbunden hat).
 
-#### WiFi
+Die Erstkonfiguration kann so bequem von einem Smartphone oder Tablet aus erfolgen.
+
+### WiFi
 
 <img src="3_userManual/ui/pics/wifi.png"/>
 
@@ -162,7 +166,7 @@ Einstellung | Bedeutung
 `DNS Server` | DNS-Server zur Auflösung der Hostnamen in den weiteren Rubriken
 
 
-#### LAN
+### LAN
 
 Diese Funktion ist noch nicht implementiert.
 
@@ -177,7 +181,7 @@ Einstellung | Bedeutung
 `DNS Server` | DNS-Server zur Auflösung der Hostnamen in den weiteren Rubriken
 
 
-#### Network Time
+### Network Time
 
 <img src="3_userManual/ui/pics/networktime.png"/>
 
@@ -192,7 +196,7 @@ Wenn keine Netzwerkzeit verwendet wird, läuft die innere Uhr des Geräts beim N
 
 Die Zeitzone ist auf Mitteleuropäische Zeit fest eingestellt. Die Umschaltung zwischen Sommerzeit und Winterzeit wird automatisch berücksichtigt.
 
-#### FTP Server
+### FTP Server
 
 <img src="3_userManual/ui/pics/ftpserver.png"/>
 
@@ -204,8 +208,7 @@ Die Anmeldedaten für den FTP-Server sind dieselben wie für das Webinterface un
 
 Man kann über den FTP-Server Dateien auf dem Flash-Filesystem des Geräts lesen und schreiben. Es gibt auf dem Flash-Filesystem keine Ordner. Die Schrägstriche `/` in Dateilistings sind also als Teil des Dateinamens zu lesen!
 
-
-#### MQTT
+## MQTT
 
 <img src="3_userManual/ui/pics/mqtt.png"/>
 

@@ -19,8 +19,6 @@
 # 1. Bestandteile der Software
 [1]: #1-bestandteile-der-software
 
-Wer die Firmware für ein Gerät entwickeln will, ist ein Device-Entwickler. Devices bedienen sich einzelner Module, welche vordefinierte wiederverwendbare Klassen für immer wieder anzutreffende Hardwarekomponenten sind. Modul-Entwickler entwickeln solche Module. Die einzelnen Bausteine sind in das OmniESP-Framework integriert. Entwickler, die am Framework selbst entwickeln, heißen Core-Entwickler.
-
 Der OmniESP-Projektordner hat folgendes Layout, das danach strukturiert ist, ob ein Device, ein Modul oder der Core von OmniESP weiterentwickelt werden soll. Device-Entwickler brauchen lediglich eine Geräteklasse im Ordner `src/customDevice` zu entwickeln.
 
 Ordner/Dateien | Inhalt | Entwickler-Level

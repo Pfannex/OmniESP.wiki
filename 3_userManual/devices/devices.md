@@ -57,7 +57,8 @@ Topic | Argumente | Bedeutung
 
 Die Dokumentation zum Umbau befindet sich [bei den Quellen](https://github.com/Pfannex/OmniESP/tree/master/_customDevices/SWA1/doc).
 
-[TOP](devices#Übersicht-der-fertigen-devices)
+[TOP](devices#Übersicht-über-die-fertigen-devices)
+
 ***
 
 ## simpleSwitch
@@ -88,7 +89,8 @@ Konfiguration in `src/customDevice/customDeviceSetup.h`:
 `PIN_LED` | `15` | Arduino-Pin, an dem die LED angeschlossen ist
 `PIN_RELAY` | `14` | Arduino-Pin, an dem das Relais angeschlossen ist
 
-[TOP](devices#Übersicht-der-fertigen-devices)
+[TOP](devices#Übersicht-über-die-fertigen-devices)
+
 ***
 
 ## lightSensor
@@ -112,7 +114,8 @@ Konfiguration in `src/customDevice/customDeviceSetup.h`:
 `RESOLUTION` | `RESOLUTION_AUTO_HIGH` | Genauigkeit
 `POLL_IVL_DEF` | `5000` | standardmäßiges Polling-Intervall in Millisekunden
 
-[TOP](devices#Übersicht-der-fertigen-devices)
+[TOP](devices#Übersicht-über-die-fertigen-devices)
+
 ***
 
 ## pressureSensor
@@ -138,7 +141,8 @@ Konfiguration in `src/customDevice/customDeviceSetup.h`:
 
 
 
-[TOP](devices#Übersicht-der-fertigen-devices)
+[TOP](devices#Übersicht-über-die-fertigen-devices)
+
 ***
 
 ## flora2
@@ -146,7 +150,8 @@ Konfiguration in `src/customDevice/customDeviceSetup.h`:
 
 flora2 ist noch in Arbeit. Sie wird die Beleuchtungsstärke, den Luftdruck, die UV-A-Strahlung, den Füllstand einer Zisterne und die Bodenfeuchte messen und bis zu 8 Relais schalten können.
 
-[TOP](devices#Übersicht-der-fertigen-devices)
+[TOP](devices#Übersicht-über-die-fertigen-devices)
+
 ***
 
 ## drawerLight
@@ -154,7 +159,8 @@ flora2 ist noch in Arbeit. Sie wird die Beleuchtungsstärke, den Luftdruck, die 
 
 drawerLight ist noch in Arbeit. Damit sollen Schubladen mit einer smarten Beleuchtung ausgestattet werden können.
 
-[TOP](devices#Übersicht-der-fertigen-devices)
+[TOP](devices#Übersicht-über-die-fertigen-devices)
+
 ***
 
 ## smartMeter
@@ -162,4 +168,4 @@ drawerLight ist noch in Arbeit. Damit sollen Schubladen mit einer smarten Beleuc
 
 smartMeter ist nocht nicht entwickelt. Es ist die Firmware für eine smarte Steckdose analog zum SWA1, welche jedoch zusätzlich über eine hochpräzise Messung von Spannung, Strom, Wirk- und Blindleistung, Netzfrequenz, kumulierten Stromverbrauch und Kurvenform der Netzspannung verfügt. Dayu wird der Chip ADE7953 eingesetzt und das Gehäuse von einem SWA1 verwendet. Ein Vorläufer ist das [ADE7953_Breakoutboard](https://github.com/Pfannex/ADE7953_Breakoutboard).
 
-[TOP](devices#Übersicht-der-fertigen-devices)
+[TOP](devices#Übersicht-über-die-fertigen-devices)

@@ -12,13 +12,13 @@
 In den Topics ist die Tilde `~` ein Platzhalter für den Namen, den man dem Device in dessen Einstellungen verpasst hat. Bei Zugriffen über das API kann an dieser Stelle jeder Name verwendet werden, auch die Tilde, da ein Device einen über das API an es gerichteten Befehl immer auf sich bezieht.
 
 ***
-[SWA1](1)  
-[simpleSwitch](2)  
-[lightSensor](3)  
-[pressureSensor](4)  
-[flora2](5)  
-[drawerLight](6)  
-[smartMeter](7)  
+[SWA1][1]  
+[simpleSwitch][2]  
+[lightSensor][3]  
+[pressureSensor][4]  
+[flora2][5]  
+[drawerLight][6]  
+[smartMeter][7]  
 ***
 
 ## SWA1

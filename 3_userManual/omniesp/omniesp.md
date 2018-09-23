@@ -100,6 +100,39 @@ Topic|Funktion
 ## WiFi StateMachine
 [2]: #wifi-statemachine
 
+Die WiFi-StateMachine ist im Grunde recht simpel....  
+Ist eine WLAN-Verbindung möglich wird diese genutzt, wenn nicht wird ein Accesspoint aufgespannt. Zusätzlich kann das Aufspannen des Accesspoints auch durch den ConfigMode erzwungen werden.  
+
+Daraus ergeben sich diverse Konfigurationsmöglichkeiten:
+
+Restriktionen:
+Der STA-Mode und der AP-Mode können nicht parallel betrieben werden.
+Ist der AP-Mode auf ON geschaltet hat dieser Vorrang vor dem STA-Mode.
+Der STA-Mode kann dann nicht mehr genutzt werden und ist defacto disabled.
+
+Mode | apMode | staMode | Funktionen
+:--|:--|:--|:--
+ 1 |   OFF  |   OFF   |   AP-Mode und STA-Mode sind disabled !ACHTUNG! WiFi kann dann nur über das manuelle Flashen der OmniESP.json wieder aktiviert werden!
+ 2 |   OFF  |   DHCP  |   WiFi-Verbindung im STA-Mode wird aufgebaut(IP wird von DHCP-Server zugewiesen), apMode ist disabled
+ 3 |   OFF  |   Manual|   WiFi-Verbindung im STA-Mode wird aufgebaut(statische IP aus OmniESP.json), apMode ist disabled
+ 4 |   ON   |   OFF   |   AP-Mode ist dauerhaft enabled, Beenden nur über Reboot, STA-Mode ist disabled
+ 5 |   ON   |   DHCP  |   AP-Mode ist dauerhaft enabled, Beenden nur über Reboot, STA-Mode wird verhindert
+ 6 |   ON   |   Manual|   AP-Mode ist dauerhaft enabled, Beenden nur über Reboot, STA-Mode wird verhindert
+ 7 |   AUTO |   OFF   |   set apMode=ON, AP-Mode ist dauerhaft enabled, Beenden nur über Reboot, STA-Mode ist disabled
+ 8 |   AUTO |   DHCP  |   WiFi-Verbindung im STA-Mode wird aufgebaut(IP wird von DHCP-Server zugewiesen), AP-Mode startet wenn STA-Mode nicht aufgebaut werden kann oder die Verbindung verliert
+ 9 |   AUTO  |  Manual  | WiFi-Verbindung im STA-Mode wird aufgebaut(statische IP aus OmniESP.json), AP-Mode startet wenn STA-Mode nicht aufgebaut werden kann oder die Verbindung verliert
+
+TimeOut-Handling:
+
+ - staTimeout
+   Kann im STA-Mode keine Verbindung aufgebaut werden(WL-CONNECT_FAILED, WL_NO_SSID_AVAIL) wir nach staTimeout der STA-Mode verlassen und der AP-Mode gestartet.
+   Ist in der OmniESP.json keine SSID konfiguriert wir der AP OHNE Verzögerung gestartet.
+
+ - apTimeout
+   Ist eine Station mit dem AP verbunden (AP_OPEN_WITH_STATION), kann der apMode nur durch ein Reboot durch den User beendet werden.
+   Ohne verbundene Station (AP_OPEN_WITHOUT_STATION), wenn apMode = AUTO wird der apMode nach eingestelltem apTimeout beendet und ein staReconnect versucht .
+   Ist in der OmniESP.json keine SSID konfiguriert wir der apMode nicht beendet.
+
 <a href="3_userManual/omniesp/pics/stateMachine.png">
 <img src="3_userManual/omniesp/pics/stateMachine.png" width="80%"/></a>
 

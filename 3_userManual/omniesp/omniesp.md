@@ -11,7 +11,7 @@
 
 ***
 
-3.4 OmniESP Funktionen  
+3.3 OmniESP Funktionen  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Kommunikationsstruktur][1]  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [WiFi StateMachine][2]  
 

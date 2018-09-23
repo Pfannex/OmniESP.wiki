@@ -31,23 +31,23 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
 
 ### events
 
-Class|Topic|Argument|Beschreibung
-:--|:--|:--|
-clock|~/event/clock/time|strDateTime(now())|Zeit im Sekundentakt
-controller|~/event/wifi/start||start der WiFi-Klasse
-|~/event/wifi/wl_connected||WiFi STA-Mode Verbindung aufgebaut
-|~/event/wifi/wl_connect_failed||WiFi STA-Mode Verbindung fehlgeschlagen
-|~/event/wifi/no_ssid_avail||WiFi STA-Mode SSID nicht erreichbar oder vorhanden
-|~/event/wifi/on_ap_no_stations_connected||WiFi AP-Mode kein Client vebunden
-|~/event/wifi/ap_stations_connected||WiFi AP-Mode >1 Client verbunden
-|~/event/wifi/scanResult|ScanResult|Result von ~/set/wifi/scan
-|~/event/lan/connected| 0,1|LAN Verbindung getrennt, verbunden
-|~/event/net/connected| 0,1|Netzwerkverbindung (WiFi or LAN) getrennt, verbunden
-|~/event/device/led/setmode|0,1,2,3|Steuern der StatusLED on,off,blink1,blink2, wenn im Device vorhanden
-|~/event/mqtt/reconnect||MQTT erneuter Verbindungsaufbau wird versucht
-|~/event/timer/1sUpdate||interner Timer 1s (ist auskommentiert)
-|~/event/timer/shortUpdate||interner Timer 5s (ist auskommentiert)
-|~/event/timer/longUpdate||interner Timer 1h (ist auskommentiert)
+Class|Topic|Argument|Beschreibung  
+:--|:--|:--|  
+clock|~/event/clock/time|strDateTime(now())|Zeit im Sekundentakt  
+controller|~/event/wifi/start||start der WiFi-Klasse  
+|~/event/wifi/wl_connected||WiFi STA-Mode Verbindung aufgebaut  
+|~/event/wifi/wl_connect_failed||WiFi STA-Mode Verbindung fehlgeschlagen  
+|~/event/wifi/no_ssid_avail||WiFi STA-Mode SSID nicht erreichbar oder vorhanden  
+|~/event/wifi/on_ap_no_stations_connected||WiFi AP-Mode kein Client vebunden  
+|~/event/wifi/ap_stations_connected||WiFi AP-Mode >1 Client verbunden  
+|~/event/wifi/scanResult|ScanResult|Result von ~/set/wifi/scan  
+|~/event/lan/connected| 0,1|LAN Verbindung getrennt, verbunden  
+|~/event/net/connected| 0,1|Netzwerkverbindung (WiFi or LAN) getrennt, verbunden  
+|~/event/device/led/setmode|0,1,2,3|Steuern der StatusLED on,off,blink1,blink2, wenn im Device vorhanden  
+|~/event/mqtt/reconnect||MQTT erneuter Verbindungsaufbau wird versucht  
+|~/event/timer/1sUpdate||interner Timer 1s (ist auskommentiert)  
+|~/event/timer/shortUpdate||interner Timer 5s (ist auskommentiert)  
+|~/event/timer/longUpdate||interner Timer 1h (ist auskommentiert)  
 
 ***
 

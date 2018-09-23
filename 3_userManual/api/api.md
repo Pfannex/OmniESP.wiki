@@ -21,34 +21,37 @@
 ## Topics
 [1]: #topics
 
-Das OmniESP-Framework stellt standardmäßg folgende Topics zur Verfügung:
+Im Kapitel [Kommunikationsstruktur](omniesp#kommunikationsstruktur) wurde die Funktionsweise der Kommunikations-Topics bereits erklärt.
 
+Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende Topics zur Verfügung:
 
-clock
-topicQueue.put("~/event/clock/time " + SysUtils::strDateTime(now()));
+### set
 
-controller
-topicQueue.put("~/event/wifi/start"); //web server will start here
-topicQueue.put("~/event/wifi/wl_connected");
-topicQueue.put("~/event/wifi/wl_connect_failed");
-topicQueue.put("~/event/wifi/no_ssid_avail");
-topicQueue.put("~/event/wifi/ap_stations_connected");
-topicQueue.put("~/event/wifi/on_ap_no_stations_connected");
-topicQueue.put("~/event/wifi/scanResult " + result);
-topicQueue.put("~/event/lan/connected", 1);
-topicQueue.put("~/event/lan/connected", 0);
-topicQueue.put("~/event/net/connected", 1);
-topicQueue.put("~/event/net/connected", 0);
-topicQueue.put("~/event/device/led/setmode", 2);
-topicQueue.put("~/event/device/led/setmode", 3);
-topicQueue.put("~/event/mqtt/reconnect");
-//topicQueue.put("~/event/timer/1sUpdate");
-//topicQueue.put("~/event/timer/shortUpdate");
-//topicQueue.put("~/event/timer/longUpdate");
+### get
+
+### events
+
+Class|Topic|Argument|Beschreibung
+:--|:--|:--|
+clock|~/event/clock/time|strDateTime(now())|Zeit im Sekundentakt
+controller|~/event/wifi/start||start der WiFi-Klasse
+|~/event/wifi/wl_connected||WiFi STA-Mode Verbindung aufgebaut
+|~/event/wifi/wl_connect_failed||WiFi STA-Mode Verbindung fehlgeschlagen
+|~/event/wifi/no_ssid_avail||WiFi STA-Mode SSID nicht erreichbar oder vorhanden
+|~/event/wifi/on_ap_no_stations_connected||WiFi AP-Mode kein Client vebunden
+|~/event/wifi/ap_stations_connected||WiFi AP-Mode >1 Client verbunden
+|~/event/wifi/scanResult|ScanResult|Result von ~/set/wifi/scan
+|~/event/lan/connected| 0,1|LAN Verbindung getrennt, verbunden
+|~/event/net/connected| 0,1|Netzwerkverbindung (WiFi or LAN) getrennt, verbunden
+|~/event/device/led/setmode|0,1,2,3|Steuern der StatusLED on,off,blink1,blink2, wenn im Device vorhanden
+|~/event/mqtt/reconnect||MQTT erneuter Verbindungsaufbau wird versucht
+|~/event/timer/1sUpdate||interner Timer 1s (ist auskommentiert)
+|~/event/timer/shortUpdate||interner Timer 5s (ist auskommentiert)
+|~/event/timer/longUpdate||interner Timer 1h (ist auskommentiert)
 
 ***
 
-```
+```c++
 //...............................................................................
 //  Clock SET
 //...............................................................................
@@ -105,7 +108,7 @@ String Clock::get(Topic &topic) {
 
 ***
 
-```
+```c++
 //...............................................................................
 //  ESP_Tools SET
 //...............................................................................
@@ -160,7 +163,7 @@ String ESP_Tools::get(Topic &topic) {
 
 ***
 
-```
+```c++
 //...............................................................................
 //  API SET
 //...............................................................................
@@ -292,7 +295,7 @@ String FFS::get(Topic &topic) {
 
 ***
 
-```
+```c++
 //...............................................................................
 //  WiFi Set
 //...............................................................................
@@ -335,7 +338,7 @@ String WIFI::get(Topic &topic) {
 
 ***
 
-```
+```c++
 //...............................................................................
 //  API
 //...............................................................................

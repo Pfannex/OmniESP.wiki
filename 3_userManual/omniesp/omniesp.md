@@ -132,7 +132,8 @@ TimeOut-Handling:
  - apTimeout
    Ist eine Station mit dem AP verbunden (AP_OPEN_WITH_STATION), kann der apMode nur durch ein Reboot durch den User beendet werden.
    Ohne verbundene Station (AP_OPEN_WITHOUT_STATION), wenn apMode = AUTO wird der apMode nach eingestelltem apTimeout beendet und ein staReconnect versucht .
-   Ist in der OmniESP.json keine SSID konfiguriert wir der apMode nicht beendet.
+   Ist in der OmniESP.json keine SSID konfiguriert wir der apMode nicht beendet.  
+
 
 <a href="3_userManual/omniesp/pics/stateMachine.png">
 <img src="3_userManual/omniesp/pics/stateMachine.png" width="80%"/></a>

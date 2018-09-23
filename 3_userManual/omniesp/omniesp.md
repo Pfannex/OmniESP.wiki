@@ -82,7 +82,7 @@ Topic|Funktion
 
 Alle Arten von Ereignissen innerhalb des Frameworks und innerhalb des Devices können über das event-Topic der Umwelt mitgeteilt werden. So kann innerhalb und außerhalb des Frameworks eine event-getriggerte Kommunikationsstruktur aufgebaut werden. Alle publizierten Events werden auch an die View-Objekte MQTT und WebIf weitergereicht.  
 
-Die entsprechenden event-infomations für das Device müssen vom Entwickler des Devices ausprogrammiert werden.
+Die entsprechenden event-infomations für das Device müssen vom Entwickler des Devices ausprogrammiert werden.  
 `void customDevice::on_events(Topic &topic) {  }`
 
 

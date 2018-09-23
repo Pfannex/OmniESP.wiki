@@ -32,7 +32,7 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
 ### events
 
 Class|Topic|Argument|Beschreibung  
-:--|:--|:--|  
+:--|:--|:--|:--  
 clock|~/event/clock/time|strDateTime(now())|Zeit im Sekundentakt  
 controller|~/event/wifi/start||start der WiFi-Klasse  
 |~/event/wifi/wl_connected||WiFi STA-Mode Verbindung aufgebaut  

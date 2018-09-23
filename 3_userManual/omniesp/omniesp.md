@@ -38,6 +38,7 @@ Die Kommunikationsstruktur basiert auf drei Arten von Topis:
 2. [get][1.2]
 3. [event][1.3]
 
+[TOP](omniesp#omniesp-funktionen)
 ***
 
 ### set-command - "~/set/.."

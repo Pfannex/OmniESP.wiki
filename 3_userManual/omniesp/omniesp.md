@@ -97,6 +97,6 @@ Topic|Funktion
 ## WiFi StateMachine
 [2]: #wifi-statemachine
 
-<img src="./pics/stateMachine.png" width="60%"/>
+<img src="3_userManual/omniesp/pics/stateMachine.png" width="60%"/>
 
 [TOP](omniesp#omniesp-funktionen)

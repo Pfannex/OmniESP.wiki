@@ -99,4 +99,7 @@ Topic|Funktion
 
 <img src="3_userManual/omniesp/pics/stateMachine.png" width="60%"/>
 
+<a href="3_userManual/omniesp/pics/stateMachine.png">
+<img src="3_userManual/omniesp/pics/stateMachine.png" width="80%"/></a>
+
 [TOP](omniesp#omniesp-funktionen)

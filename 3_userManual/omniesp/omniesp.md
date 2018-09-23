@@ -112,7 +112,7 @@ Der STA-Mode kann dann nicht mehr genutzt werden und ist defacto disabled.
 
 Mode | apMode | staMode | Funktionen
 :--|:--|:--|:--
- 1 |   OFF  |   OFF   |   AP-Mode und STA-Mode sind disabled !ACHTUNG! WiFi kann dann nur über das manuelle Flashen der OmniESP.json wieder aktiviert werden!
+ 1 |   OFF  |   OFF   |   AP-Mode und STA-Mode sind disabled **!ACHTUNG! WiFi kann dann nur über das manuelle Flashen der OmniESP.json wieder aktiviert werden!**
  2 |   OFF  |   DHCP  |   WiFi-Verbindung im STA-Mode wird aufgebaut(IP wird von DHCP-Server zugewiesen), apMode ist disabled
  3 |   OFF  |   Manual|   WiFi-Verbindung im STA-Mode wird aufgebaut(statische IP aus OmniESP.json), apMode ist disabled
  4 |   ON   |   OFF   |   AP-Mode ist dauerhaft enabled, Beenden nur über Reboot, STA-Mode ist disabled

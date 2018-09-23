@@ -12,15 +12,83 @@
 ***
 
 3.4 OmniESP Funktionen  
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Struktur][1]  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Kommunikationsstruktur][1]  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [WiFi StateMachine][2]  
 
 ***
 
-## Struktur
-[1]: #struktur
+## Kommunikationsstruktur
+[1]: #kommunikationsstruktur
 
-xx
+Wesentlicher Bestandteil des OmniESP-Frameworks ist die universelle Kommunikationsstruktur. Unser Ziel war es sowohl die interne als auch die externe Kommunikation nach dem gleichen Schema anzuarbeiten. Hieraus ist die auf Topics basierende Kommunikationsstruktur entstanden.  
+Bei der externe Kommunikation haben wir uns für MQTT entschieden. Daher lag es nah die MQTT-Topics hierfür als Standardinformationsträger sowohl für die externe als auch für die interne Kommunikation zu nutzen.  
+
+Ein Topic ist immer eine Hierarchiestruktur nach folgender Syntax:  
+`[Topic] [Argument]`  wobei das Argument optional ist.
+
+Beispiele:  
+
+Topic|Funktion
+:--|:--
+"Node52/get/ffs/cfg/root" | Liefert als Antwort den root-String der OmniESP.json, ein Argument ist nicht notwendig.
+"Node52/set/ffs/cfg/item/wifi_ssid MySSID"| Schreibt eine neue WiFi-SSID in die OmniESP.json  
+
+Die Kommunikationsstruktur basiert auf drei Arten von Topis:  
+1. [set][1.1]
+2. [get][1.2]
+3. [event][1.3]
+
+***
+
+### set-command - "~/set/.."
+[1.1]:set-command  
+
+Mit dem set-command werden aktiv Funktionen innerhalb des Frameworks aufgerufen. Die ankommenden set-Topics werden zerlegt und dem Empfänger über den Controller zugestellt.  
+
+Die entsprechenden set-commands für das Device müssen vom Entwickler des Devices ausprogrammiert werden.  
+`String customDevice::set(Topic &topic) {  }`
+
+Beispiel:  
+
+Topic|Funktion
+:--|:--
+"~/**set**/ffs/cfg/item/wifi_ssid MySSID" | Wird an die Klasse ffs zur weiteren Bearbeitung durchgereicht und ausgeführt.
+"~/**set**/device/relay 1" | Wird an die Klasse device zur weiteren Bearbeitung durchgereicht und ausgeführt.
+
+***
+
+### get-command - "~/get/.."
+[1.2]:get-command  
+
+Mit dem get-command werden aktiv Informationsanfragen innerhalb des Frameworks gestellt. Die ankommenden set-Topics werden zerlegt und dem Empfänger über den Controller zugestellt.  
+
+Die entsprechenden get-commands für das Device müssen vom Entwickler des Devices ausprogrammiert werden.  
+`String customDevice::get(Topic &topic) {  }`
+
+Beispiel:  
+
+Topic|Funktion
+:--|:--
+"~/**get**/ffs/cfg/item/wifi_ssid" | Wird an die Klasse ffs zur weiteren Bearbeitung durchgereicht. Im return der Topicanfrage befindet sich dann die angefragte Information.
+"~/**get**/device/button" | Wird an die Klasse device zur weiteren Bearbeitung durchgereicht. Im return der Topicanfrage befindet sich dann die angefragte Information.
+
+***
+
+### event-information - "~/event/.."
+[1.2]:event-information  
+
+Alle Arten von Ereignissen innerhalb des Frameworks und innerhalb des Devices können über das event-Topic der Umwelt mitgeteilt werden. So kann innerhalb und außerhalb des Frameworks eine event-getriggerte Kommunikationsstruktur aufgebaut werden. Alle publizierten Events werden auch an die View-Objekte MQTT und WebIf weitergereicht.  
+
+Die entsprechenden event-infomations für das Device müssen vom Entwickler des Devices ausprogrammiert werden.
+`void customDevice::on_events(Topic &topic) {  }`
+
+
+Beispiel:  
+
+Topic|Funktion
+:--|:--
+"~/**event**/wifi/wl_connected" | Die WiFi-Verbindung wurde erfolgreich hergestellt.
+"~/**event**/mqtt/connected" | Der MQTT-Client hat sich erfolgreich mit dem Broker verbunden.
 
 [TOP](omniesp#omniesp-funktionen)
 
@@ -29,6 +97,6 @@ xx
 ## WiFi StateMachine
 [2]: #wifi-statemachine
 
-xx
+<img src="pics/stateMachine.png" width="60%"/>
 
 [TOP](omniesp#omniesp-funktionen)

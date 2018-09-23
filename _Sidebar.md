@@ -27,7 +27,7 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [MQTT](api#mqtt)  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [WebIF](api#webif)  
    3.4 [OmniESP Funktionen](omniesp)  
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Struktur](omniesp#struktur)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Kommunikation](omniesp#struktur)  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [WiFi StateMachine](omniesp#wifi-statemachine)  
    3.5 [Devices](devices)  
    3.6 [Modules](modules)  

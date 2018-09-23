@@ -103,12 +103,13 @@ Topic|Funktion
 Die WiFi-StateMachine ist im Grunde recht simpel....  
 Ist eine WLAN-Verbindung möglich wird diese genutzt, wenn nicht wird ein Accesspoint aufgespannt. Zusätzlich kann das Aufspannen des Accesspoints auch durch den ConfigMode erzwungen werden.  
 
-Daraus ergeben sich diverse Konfigurationsmöglichkeiten:
-
 Restriktionen:
 Der STA-Mode und der AP-Mode können nicht parallel betrieben werden.
 Ist der AP-Mode auf ON geschaltet hat dieser Vorrang vor dem STA-Mode.
 Der STA-Mode kann dann nicht mehr genutzt werden und ist defacto disabled.
+
+Daraus ergeben sich folgende Konfigurationsmöglichkeiten:
+
 
 Mode | apMode | staMode | Funktionen
 :--|:--|:--|:--

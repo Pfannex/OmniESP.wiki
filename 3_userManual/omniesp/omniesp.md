@@ -41,7 +41,7 @@ Die Kommunikationsstruktur basiert auf drei Arten von Topis:
 ***
 
 ### set-command - "~/set/.."
-[1.1]:set-command---set  
+[1.1]:#set-command---set  
 
 Mit dem set-command werden aktiv Funktionen innerhalb des Frameworks aufgerufen. Die ankommenden set-Topics werden zerlegt und dem Empfänger über den Controller zugestellt.  
 
@@ -59,7 +59,7 @@ Topic|Funktion
 ***
 
 ### get-command - "~/get/.."
-[1.2]:get-command---get  
+[1.2]:#get-command---get  
 
 Mit dem get-command werden aktiv Informationsanfragen innerhalb des Frameworks gestellt. Die ankommenden set-Topics werden zerlegt und dem Empfänger über den Controller zugestellt.  
 
@@ -77,7 +77,7 @@ Topic|Funktion
 ***
 
 ### event-information - "~/event/.."
-[1.3]:event-information---event  
+[1.3]:#event-information---event  
 
 Alle Arten von Ereignissen innerhalb des Frameworks und innerhalb des Devices können über das event-Topic der Umwelt mitgeteilt werden. So kann innerhalb und außerhalb des Frameworks eine event-getriggerte Kommunikationsstruktur aufgebaut werden. Alle publizierten Events werden auch an die View-Objekte MQTT und WebIf weitergereicht.  
 

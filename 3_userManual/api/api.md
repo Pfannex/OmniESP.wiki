@@ -27,42 +27,42 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
 
 ### set
 
-~/set
-   ├─clock
-   │  └─forceNTPUpdate
-   ├─esp
-   │  ├─restart
-   │  └─update
-   ├─ffs
-      └─<fileObject>
-          ├─loadFile
-          ├─saveFile
-          ├─root         [jsonString]    RW
-          └─item
-             └─itemName  [value]         RW
+~/set  
+   ├─clock  
+   │  └─forceNTPUpdate  
+   ├─esp  
+   │  ├─restart  
+   │  └─update  
+   ├─ffs  
+      └─<fileObject>  
+          ├─loadFile  
+          ├─saveFile  
+          ├─root         [jsonString]    RW  
+          └─item  
+             └─itemName  [value]         RW  
 
 
 ### get
 
-~/get
-   ├─clock
-   │  ├─root
-   │  ├─time
-   │  ├─date
-   │  ├─dateTime
-   │  ├─uptime
-   │  └─timezone
-   ├─esp
-   │  └─chipId
-   ├─ffs
-   │   └─<fileObject>
-   │      ├─filePath     R
-   │      ├─size         R
-   │      ├─itemsCount   R
-   │      ├─type         R
-   │      ├─root         RW
-   │      └─item
-   │         └─itemName  RW
+~/get  
+   ├─clock  
+   │  ├─root  
+   │  ├─time  
+   │  ├─date  
+   │  ├─dateTime  
+   │  ├─uptime  
+   │  └─timezone  
+   ├─esp  
+   │  └─chipId  
+   ├─ffs  
+   │   └─<fileObject>  
+   │      ├─filePath     R  
+   │      ├─size         R  
+   │      ├─itemsCount   R  
+   │      ├─type         R  
+   │      ├─root         RW  
+   │      └─item  
+   │         └─itemName  RW  
 
 ### events
 

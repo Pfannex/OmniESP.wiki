@@ -26,7 +26,7 @@ Im Kapitel [Kommunikationsstruktur](omniesp#kommunikationsstruktur) wurde die Fu
 Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende Topics zur Verfügung:
 
 ### set
-
+```
 ~/set  
    ├─clock  
    │  └─forceNTPUpdate  
@@ -41,9 +41,9 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
           └─item  
              └─itemName  [value]         RW  
 
-
+```
 ### get
-
+```
 ~/get  
    ├─clock  
    │  ├─root  
@@ -63,6 +63,7 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
    │      ├─root         RW  
    │      └─item  
    │         └─itemName  RW  
+```
 
 ### events
 

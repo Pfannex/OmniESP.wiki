@@ -34,12 +34,14 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
    │  ├─restart  
    │  └─update  
    ├─ffs  
-      └─<fileObject>  
-          ├─loadFile  
-          ├─saveFile  
-          ├─root         [jsonString]    RW  
-          └─item  
-             └─itemName  [value]         RW  
+   │  └─<fileObject>  
+   │      ├─loadFile  
+   │      ├─saveFile  
+   │      ├─root         [jsonString]    RW  
+   │      └─item  
+   │         └─itemName  [value]         RW  
+   └─wifi           
+      └─scan
 
 ```
 ### get
@@ -63,6 +65,10 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
    │      ├─root         RW  
    │      └─item  
    │         └─itemName  RW  
+   └─wifi    
+      ├─macAddress  
+      └─scanResult    
+
 ```
 
 ### events

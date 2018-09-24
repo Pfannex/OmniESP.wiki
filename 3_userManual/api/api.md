@@ -46,6 +46,7 @@ Topic-Tree              <Argument>  Funktion
    └─device  
       └─<device specific>           Aufruf Device set-Funktionen
 ```
+
 ### get
 ```
 Topic-Tree              <Argument>  Funktion
@@ -76,33 +77,33 @@ Topic-Tree              <Argument>  Funktion
 ```
 
 ### events
-
 ```
+Topic-Tree                       <Argument>    Funktion
 ~/event  
    ├─clock  
-   │  └─time                     <strDateTime(now())> [Zeit im Sekundentakt]  
+   │  └─time                     <strDateTime> Zeit im Sekundentakt  
    ├─wifi  
-   │  ├─start                    [start der WiFi-Klasse]  
-   │  ├─wl_connected             [WiFi STA-Mode Verbindung aufgebaut]  
-   │  ├─wl_connect_failed        [WiFi STA-Mode Verbindung fehlgeschlagen]  
-   │  ├─no_ssid_avail            [WiFi STA-Mode SSID nicht erreichbar oder vorhanden]  
-   │  ├─ap_no_stations_connected [WiFi AP-Mode kein Client vebunden]       
-   │  ├─ap_stations_connected    [WiFi AP-Mode >1 Client verbunden]      
-   │  └─scanResult               <result> [Result von ~/set/wifi/scan]
+   │  ├─start                                  start der WiFi-Klasse  
+   │  ├─wl_connected                           WiFi STA-Mode Verbindung aufgebaut  
+   │  ├─wl_connect_failed                      WiFi STA-Mode Verbindung fehlgeschlagen  
+   │  ├─no_ssid_avail                          WiFi STA-Mode SSID nicht erreichbar oder vorhanden  
+   │  ├─ap_no_stations_connected               WiFi AP-Mode kein Client vebunden       
+   │  ├─ap_stations_connected                  WiFi AP-Mode >1 Client verbunden      
+   │  └─scanResult               <result>      Result von ~/set/wifi/scan
    ├─lan    
-   │  └─connected                <0,1> [LAN Verbindung]  
+   │  └─connected                <0,1>         LAN Verbindung  
    ├─net    
-   │  └─connected                <0,1> [WiFi or LAN]  
+   │  └─connected                <0,1>         WiFi or LAN  
    ├─mqtt    
-   │  └─reconnected              [MQTT erneuter Verbindungsaufbau wird versucht]  
+   │  └─reconnected                            MQTT erneuter Verbindungsaufbau wird versucht  
    ├─wifi  
-   │  ├─1sUpdate                 [interner Timer 1s (ist auskommentiert)]       
-   │  ├─shortUpdate              [interner Timer 5s (ist auskommentiert)]  
-   │  └─longUpdate               [interner Timer 1h (ist auskommentiert)]  
+   │  ├─1sUpdate                               interner Timer 1s (ist auskommentiert)       
+   │  ├─shortUpdate                            interner Timer 5s (ist auskommentiert)  
+   │  └─longUpdate                             interner Timer 1h (ist auskommentiert)  
    └─device  
       ├─led  
-      │  └─setmode               <0,1,2,3> [Steuern der StatusLED]  
-      └─<device specific>        [Device generierte events]  
+      │  └─setmode               <0,1,2,3>     Steuern der StatusLED  
+      └─<device specific>                      Device generierte events  
  ```
 
 [TOP](api#application-interface)

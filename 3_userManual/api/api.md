@@ -29,49 +29,48 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
 ```
 ~/set  
    ├─clock  
-   │  └─forceNTPUpdate  
+   │  └─forceNTPUpdate      [manueller Anstoß des NTP-Updates]
    ├─esp  
-   │  ├─restart  
-   │  └─update  
+   │  ├─restart             [Softwarereset]
+   │  └─update              [start OTA-Update]
    ├─ffs  
    │  └─<fileObject>  
-   │      ├─loadFile  
-   │      ├─saveFile  
-   │      ├─root         [jsonString]    RW  
+   │      ├─loadFile        [reload FileObjet]
+   │      ├─saveFile        [save FileObject]
+   │      ├─root            [schreiben FileObject root-jsonStrings]    
    │      └─item  
-   │         └─itemName  [value]         RW  
+   │         └─itemName     [schreiben eines einzelnen Items]      
    ├─wifi           
-   │  └─scan  
+   │  └─scan                [start WiFi-Scan]
    └─device  
-      └─<device specific>  
+      └─<device specific>   [Aufruf der im Device programmierten set-Funktionen]
 ```
 ### get
 ```
 ~/get  
    ├─clock  
-   │  ├─root  
-   │  ├─time  
-   │  ├─date  
-   │  ├─dateTime  
-   │  ├─uptime  
-   │  └─timezone  
+   │  ├─root                [time root-String]  
+   │  ├─time                [Systemzeit]   
+   │  ├─date                [Systemdatum]  
+   │  ├─dateTime            [Systemdatum & Systemzeit]  
+   │  ├─uptime              [Zeit seit dem Devicestart]  
+   │  └─timezone            [aktuelle Zeitzone]  
    ├─esp  
-   │  └─chipId  
+   │  └─chipId              [ESP8266 Chip-ID]  
    ├─ffs  
    │   └─<fileObject>  
-   │      ├─filePath     R  
-   │      ├─size         R  
-   │      ├─itemsCount   R  
-   │      ├─type         R  
-   │      ├─root         RW  
-   │      └─item  
-   │         └─itemName  RW  
+   │      ├─filePath        [Pfad und Dateiname]    
+   │      ├─size            [Dateigröße]  
+   │      ├─itemsCount      [Anzahl der Elemente]  
+   │      ├─type            [Dateityp]  
+   │      ├─root            [root-String]  
+   │      └─item    
+   │         └─itemName     [lesen eines einzelnen Items]     
    ├─wifi           
-   │  ├─macAddress  
-   │  ├─scanResult      
-   │  └─scan  
-   └─device  
-      └─<device specific>  
+   │  ├─macAddress          [WiFi MAC-Adresse]  
+   │  └─scanResult          [Ergebinsstring des WiFi-Scans]  
+    └─device  
+      └─<device specific>   [Aufruf der im Device programmierten get-Funktionen]  
 ```
 
 ### events

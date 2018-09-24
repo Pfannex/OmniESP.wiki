@@ -40,9 +40,10 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
    │      ├─root         [jsonString]    RW  
    │      └─item  
    │         └─itemName  [value]         RW  
-   └─wifi           
-      └─scan
-
+   ├─wifi           
+   │  └─scan  
+   └─device  
+      └─<device specific>  
 ```
 ### get
 ```
@@ -65,13 +66,45 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
    │      ├─root         RW  
    │      └─item  
    │         └─itemName  RW  
-   └─wifi    
-      ├─macAddress  
-      └─scanResult    
-
+   ├─wifi           
+   │  ├─macAddress  
+   │  ├─scanResult      
+   │  └─scan  
+   └─device  
+      └─<device specific>  
 ```
 
 ### events
+
+```
+~/event  
+   ├─clock  
+   │  └─time  
+   ├─wifi  
+   │  ├─wl_connected    
+   │  ├─wl_connect_failed        
+   │  ├─no_ssid_avail    
+   │  ├─on_ap_no_stations_connected           
+   │  ├─ap_stations_connected           
+   │  └─scanResult  
+   ├─lan    
+   │  └─connected  
+   ├─net    
+   │  └─connected  
+   ├─mqtt    
+   │  └─reconnected  
+   ├─device    
+   │  └─led  
+   │     └─setmode  
+   ├─wifi  
+   │  ├─1sUpdate           
+   │  ├─shortUpdate           
+   │  └─longUpdate  
+   └─device  
+      ├─led  
+      │  └─setmode  
+      └─<device specific>  
+ ```
 
 
 Class|Topic|Argument|Beschreibung  

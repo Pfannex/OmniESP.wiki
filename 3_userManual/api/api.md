@@ -27,50 +27,52 @@ Das Application-Interface des OmniESP-Framework stellt standardmäßig folgende 
 
 ### set
 ```
+Topic-Tree              <Argument>  Funktion
 ~/set  
    ├─clock  
-   │  └─forceNTPUpdate      [manueller Anstoß des NTP-Updates]
+   │  └─forceNTPUpdate              manueller Anstoß des NTP-Updates
    ├─esp  
-   │  ├─restart             [Softwarereset]
-   │  └─update              [start OTA-Update]
+   │  ├─restart                     Softwarereset
+   │  └─update                      start OTA-Update
    ├─ffs  
    │  └─<fileObject>  
-   │      ├─loadFile        [reload FileObjet]
-   │      ├─saveFile        [save FileObject]
-   │      ├─root            [schreiben FileObject root-jsonStrings]    
+   │      ├─loadFile                reload FileObjet
+   │      ├─saveFile                save FileObject
+   │      ├─root                    schreiben FileObject root-jsonStrings    
    │      └─item  
-   │         └─itemName     <val> [schreiben eines einzelnen Items]      
+   │         └─itemName <val>       schreiben eines einzelnen Items      
    ├─wifi           
-   │  └─scan                [start WiFi-Scan]
+   │  └─scan                        start WiFi-Scan
    └─device  
-      └─<device specific>   [Aufruf Device set-Funktionen]
+      └─<device specific>           Aufruf Device set-Funktionen
 ```
 ### get
 ```
+Topic-Tree              <Argument>  Funktion
 ~/get  
    ├─clock  
-   │  ├─root                [time root-String]  
-   │  ├─time                [Systemzeit]   
-   │  ├─date                [Systemdatum]  
-   │  ├─dateTime            [Systemdatum & Systemzeit]  
-   │  ├─uptime              [Zeit seit dem Devicestart]  
-   │  └─timezone            [aktuelle Zeitzone]  
+   │  ├─root                        time root-String  
+   │  ├─time                        Systemzeit   
+   │  ├─date                        Systemdatum  
+   │  ├─dateTime                    Systemdatum & Systemzeit  
+   │  ├─uptime                      Zeit seit dem Devicestart  
+   │  └─timezone                    aktuelle Zeitzone  
    ├─esp  
-   │  └─chipId              [ESP8266 Chip-ID]  
+   │  └─chipId                      ESP8266 Chip-ID  
    ├─ffs  
    │   └─<fileObject>  
-   │      ├─filePath        [Pfad und Dateiname]    
-   │      ├─size            [Dateigröße]  
-   │      ├─itemsCount      [Anzahl der Elemente]  
-   │      ├─type            [Dateityp]  
-   │      ├─root            [root-String]  
+   │      ├─filePath                Pfad und Dateiname    
+   │      ├─size                    Dateigröße]  
+   │      ├─itemsCount              Anzahl der Elemente  
+   │      ├─type                    Dateityp]  
+   │      ├─root                    root-String]  
    │      └─item    
-   │         └─itemName     [lesen eines einzelnen Items]     
+   │         └─itemName             lesen eines einzelnen Items     
    ├─wifi           
-   │  ├─macAddress          [WiFi MAC-Adresse]  
-   │  └─scanResult          [Ergebinsstring des WiFi-Scans]  
+   │  ├─macAddress                  WiFi MAC-Adresse  
+   │  └─scanResult                  Ergebinsstring des WiFi-Scans  
     └─device  
-      └─<device specific>   [Aufruf Device get-Funktionen]  
+      └─<device specific>           Aufruf Device get-Funktionen  
 ```
 
 ### events

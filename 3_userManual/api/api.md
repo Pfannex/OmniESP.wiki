@@ -113,7 +113,10 @@ Topic-Tree                       <Argument>    Funktion
 ## MQTT
 [2]: #mqtt
 
-xx
+Da das OmniESP-Framework für MQTT-Topics entwickelt wurde wird es an dieser Stelle einfach....
+Die unter Topics aufgeführten Topics können direkt über einen MQTT-Client genutzt werden.
+
+Das Device abonniert neben seinem Devicenamen `<Devicename>/#` auch die in der Konfiguration angegebenen Aliases `<Alias1>/#`.  So fungieren die Aliases als eine Gruppenfunktion.
 
 [TOP](api#application-interface)
 
@@ -122,6 +125,10 @@ xx
 ## WebIF
 [3]: #webif
 
-xx
+Das Web-Interface verfügt über eine direkte [Topic Eingabemöglichkeit](ui#dashboard).  
+
+Die Topics können aber auch als API.call direkt in das URL-Feld des Browsers eingegeben werden. Hier muss nur auf die richtige Syntax geachtet werden. So sind z.B. Leerzeichen mit `%20` zu maskieren.
+
+`http://192.168.1.99/api.html?call=Foo/bar%201,2,3`
 
 [TOP](api#application-interface)

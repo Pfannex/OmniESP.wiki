@@ -44,7 +44,7 @@ Topic-Tree              <Argument>  Funktion
    ├─wifi           
    │  └─scan                        start WiFi-Scan
    └─device  
-      └─<device specific>           Aufruf Device set-Funktionen
+       └─<device specific>           Aufruf Device set-Funktionen
 ```
 
 ### get
@@ -72,8 +72,8 @@ Topic-Tree              <Argument>  Funktion
    ├─wifi           
    │  ├─macAddress                  WiFi MAC-Adresse  
    │  └─scanResult                  Ergebinsstring des WiFi-Scans  
-    └─device  
-      └─<device specific>           Aufruf Device get-Funktionen  
+   └─device  
+       └─<device specific>           Aufruf Device get-Funktionen  
 ```
 
 ### events
@@ -103,7 +103,7 @@ Topic-Tree                       <Argument>    Funktion
    └─device  
       ├─led  
       │  └─setmode               <0,1,2,3>     Steuern der StatusLED  
-      └─<device specific>                      Device generierte events  
+      └─<device specific>                       Device generierte events  
  ```
 
 [TOP](api#application-interface)

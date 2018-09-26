@@ -127,7 +127,7 @@ Das Device abonniert neben seinem Devicenamen `<Devicename>/#` auch die in der K
 
 Das Web-Interface verfügt über eine direkte [Topic Eingabemöglichkeit](ui#dashboard).  
 
-Die Topics können aber auch als API.call direkt in das URL-Feld des Browsers eingegeben werden. Hier muss nur auf die richtige Syntax geachtet werden. So sind z.B. Leerzeichen mit `%20` zu maskieren.
+Die Topics können aber auch als API.call direkt in das URL-Feld des Browsers eingegeben werden. Hier muss nur auf die richtige Syntax geachtet werden. So ist z.B. für das Leerzeichen das Ascii-Zeichen `%20` zu verwenden.
 
 `http://192.168.1.99/api.html?call=Foo/bar%201,2,3`
 

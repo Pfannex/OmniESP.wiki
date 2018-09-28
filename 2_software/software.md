@@ -12,7 +12,7 @@ Installation der benötigten Softwarepakete
 ***
 
 Das OmniESP-Framework wurde in der ATOM/PlatformIO-IDE entwickelt.  
-Prinzipiell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler übersichtlicher und bunter geht es aber in der ATOM/PlatformIO-IDE. Um die Dateien im SPIFFS und den Tarball zu erzeugen, wird das auf dem Framework node.js basierende Programm gulp verwendet sowie eine Reihe von Node-Paketen.
+Prinzipiell könnte man das OmniESP-Framework auch in der Arduino-IDE bearbeiten und kompilieren. Komfortabler, übersichtlicher und bunter geht es aber in der ATOM/PlatformIO-IDE. Um die Dateien im SPIFFS und den Tarball zu erzeugen, wird das auf dem Framework `node.js` basierende Programm `gulp` verwendet sowie eine Reihe von Node-Paketen.
 Zum besseren Handling der GitHub-Funktionalitäten hat sich der GitKraken bewährt. Mit ihm wird das Handling der Branches und Repositories deutlich übersichtlicher.  
 
 2.1 [ATOM / PlatformIO][2.1]  

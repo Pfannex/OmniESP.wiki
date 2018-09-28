@@ -273,22 +273,13 @@ Um den vollständigen Startvorgang zu sehen muss das Device durch ein Reset neu 
 <a href="./1_overview/QuickStart/pics/PlatformIO_monitor2.PNG">&nbsp;&nbsp;
 <img src="./1_overview/QuickStart/pics/PlatformIO_monitor2.PNG" width="80%"/></a>
 
-Zum Debuggen kann in der `src\Setup.h` noch der Compilerschalter DEBUG auf 1 gesetzt werden. Danach plaudert das OmniESP munter vor sich hin.
+Zum Debuggen kann der Compilerschalter `DEBUG` in der `platformio.ini` gesetzt werden. 
 
-```c++
-//###############################################################################
-// Debugging
-//###############################################################################
+`build_flags = -Wl,-Teagle.flash.4m2m.ld -O2 -DDEBUG -DMQTT_MAX_PACKET_SIZE=2048`
 
-#define DEBUG 1
-#ifdef DEBUG
-//  #define DEBUG_UPDATER Serial
-//  #define NO_AUTH 1
-  #define NO_AUTH 0
-#else
-  #define NO_AUTH 0
-#endif
-```
+
+Danach plaudert das OmniESP munter vor sich hin.
+
 
 <a href="./1_overview/QuickStart/pics/PlatformIO_monitor3.PNG">&nbsp;&nbsp;
 <img src="./1_overview/QuickStart/pics/PlatformIO_monitor3.PNG" width="80%"/></a>  

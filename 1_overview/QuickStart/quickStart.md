@@ -169,9 +169,9 @@ Alle Einstellungen in der `omniESP.json` können aber auch später aus dem Web-I
 [5]: #5-device-setup-config.json-customDeviceSetup-h
 
 Neben der allgemeinen Konfiguration in der `omniESP.json` besitzt jedes Device noch zwei weitere Konfigurationsfiles `config.json` und `customDeviceSetup.h`.  
-Die `config.json` bietet die Möglichkeit Device eigene Konfigurationseinstellungen im SPIFFS abzulegen.  
-In der `customDeviceSetup.h` werden Codespezifische Zuweisungen abgelegt.  
-Im Wesentlichen sind dies die Zuordnung der GPIOs oder aber auch Devicespezifische `#define` Zuweisungen z.B. von Timern oder Zeitkonstanten.
+Die `config.json` bietet die Möglichkeit, eigene Konfigurationseinstellungen im SPIFFS abzulegen.  
+In der `customDeviceSetup.h` werden Einstellungen für die jeweilige Geräteklasse hart kodiert.
+Im Wesentlichen sind dies die Zuordnung der GPIO-PINs oder aber auch devicespezifische `#define` Zuweisungen z.B. von Timern oder Zeitkonstanten.
 
 ```c++
 //###############################################################################

@@ -21,18 +21,22 @@ In den Topics ist die Tilde `~` ein Platzhalter für den Namen, den man dem Devi
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [flora2][5]  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [drawerLight][6]  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [smartMeter][7]  
-   
+
 ***
 
 ## SWA1
 [1]: #swa1
+
+### Allgemeines
 
 <img src="3_userManual/devices/pics/SWA1.jpg" width="50%" align="left"/>  
 Der WiFi Smart Socket mit der Typenbezeichnung SWA1 wird immer mal wieder unter verschiedenen Marken von ostasiatischen Händlern zu Schnäppchenpreisen von unter 10 EUR vertrieben. Ab Werk ist das Gerät mit einer Firmware vorbelegt, die zwingend eine Registrierung beim Hersteller und die Nutzung von dessen Dienst erfordert. Das geht natürlich gar nicht.
 
 Uns sind Varianten mit 1 MB und 2 MB Flash-Speicher bekannt (die 1-MB-Variante lässt sich mangels Speicher leider nicht per OmniESP-OTA aktualisieren). Das Gerät lässt sich leicht zerlegen und nach Auflöten einer Stiftleiste auf OmniESP flashen.
 
-Der Schalter am Gerät schaltet es ein oder aus. Der Schalter kann auch verwendet werden, um das Gerät in den Konfigurationsmodus zu versetzen, d.h. um einen Access-Point zu öffnen und die Weboberfläche unter der IP-Adresse 192.168.4.1 verfügbar zu machen.
+Der Schalter am Gerät schaltet es ein oder aus. Der Schalter kann auch verwendet werden, um das Gerät in den Konfigurationsmodus zu versetzen, d.h. um einen Access-Point zu öffnen und die Weboberfläche unter der IP-Adresse 192.168.4.1 verfügbar zu machen. Dazu muss er lange gedrückt werden. Nochmaliges Drücken oder eine Weile ohne Eingabe schaltet den Konfigurationsmodus wieder aus.
+
+### Topics
 
 SWA1 kennt neben den standardmäßigen Topics folgende gerätespezifischen Topics:
 
@@ -49,6 +53,11 @@ Topic | Argumente | Bedeutung
 `~/event/device/button/click` | `short` `long` `double` | Ereignis gibt an, ob Knopf kurz, lang oder doppelt gedrückt wurde
  `~/event/device/button/idle` | `0` `1` | `0`, wenn Knopf gerade gedrückt wurde; `1`, wenn Knopf eine Weile nicht mehr gedrückt wurde
 
+
+### Hardwarekonfiguration
+
+Die Dokumentation zum Umbau befindet sich [bei den Quellen](https://github.com/Pfannex/OmniESP/tree/master/_customDevices/SWA1/doc).
+
  Konfiguration in `src/customDevice/customDeviceSetup.h`:
 
  #define | Wert | Bedeutung
@@ -57,8 +66,64 @@ Topic | Argumente | Bedeutung
  `PIN_LED` | `4` | Arduino-Pin, an dem die Benutzer-LED angeschlossen ist
  `PIN_RELAY` | `5` | Arduino-Pin, an dem das Relais und die EIN/AUS-LED angeschlossen sind
 
+### Einbindung in FHEM
 
-Die Dokumentation zum Umbau befindet sich [bei den Quellen](https://github.com/Pfannex/OmniESP/tree/master/_customDevices/SWA1/doc).
+#### SWA1.template
+
+```
+#####################################################
+#
+# FHEM Sample Configuration for OmniESP SWA1
+#
+# mqtt device name %mqtt%
+# device names %name%, %name%_log
+# aliases based on %alias%
+# all devices are in room %room% or %room_hidden%
+# all devices are in group %group%
+#
+# example:
+#       template use /opt/fhem/conf/Templates/SWA1.template \
+#               mqtt=MQTT node=dose53 name=switch alias=Light1 \
+#               room=office group=lights
+#
+#####################################################
+
+# ---------------------------------------------------
+# ESP8266+Relay
+# MQTT name: %node%
+# FHEM name: %name%
+# ---------------------------------------------------
+
+# define
+define %name% MQTT_DEVICE
+attr %name% IODev %mqtt%
+attr %name% room %room%
+attr %name% group %group%
+attr %name% sortby 30
+attr %name% alias %alias%
+attr %name% devStateIcon off:taster_ch_aus_rot:on on:taster_ch_an_gruen:off set_.*:taster_ch:on
+attr %name% eventMap { dev=>{"1" => "on", "0" => "off"}, usr=>{"on"=>"1", "off"=>"0"} }
+attr %name% publishSet on off %node%/set/device/power
+attr %name% publishSet_getStatus %node%/get/device/power
+# the last device state will be remembered
+attr %name% retain 1     
+attr %name% room %room%
+attr %name% stateFormat state
+attr %name% subscribeReading_state %node%/event/device/power
+attr %name% webCmd on:off
+
+# get initial state
+define %name%_onInitialized_notify notify global:INITIALIZED set %name% getStatus
+attr %name%_onInitialized_notify room %room_hidden%
+```
+
+#### Definition
+
+Es ist ein FHEM-Device namens `MQTT` für den MQTT-Broker definiert.
+
+Die smarte Steckdose heißt `dose53` und wird in FHEM unter dem Namen `switch` mit alias `Light1` geführt im Raum `office` in der Gruppe `lights` definiert:
+
+`template use /opt/fhem/conf/Templates/SWA1.template                mqtt=MQTT node=dose53 name=switch alias=Light1                room=office group=lights`
 
 [TOP](devices#Übersicht-über-die-fertigen-devices)
 

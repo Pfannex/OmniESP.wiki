@@ -122,10 +122,10 @@ Das Device abonniert neben seinem Devicenamen `<Devicename>/#` auch alle in der 
 
 ***
 
-## WebIF
-[3]: #webif
+## Webinterface
+[3]: #webinterface
 
-Das Web-Interface verfügt über eine direkte [Topic-Eingabemöglichkeit](ui#dashboard).  
+Das Webinterface verfügt über eine direkte [Topic-Eingabemöglichkeit](ui#dashboard).  
 
 Die Topics können aber auch als API-Call direkt in das URL-Feld des Browsers eingegeben werden. Hier muss nur auf die richtige Syntax geachtet werden. So ist z.B. für das Leerzeichen das Ascii-Zeichen `%20` zu verwenden.
 

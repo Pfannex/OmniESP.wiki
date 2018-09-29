@@ -43,12 +43,11 @@ SWA1 kennt neben den standardmäßigen Topics folgende gerätespezifischen Topic
 Topic | Argumente | Bedeutung
 -- | -- | --
 `~/set/device/power` | `0`  `1` | Strom aus-/einschalten
-`~/set/device/togger` |  | Strom ausschalten, wenn er eingeschaltet ist, und ausschalten, wenn er eingeschaltet ist
-`~/set/device/led`| `0` `1`  `2` `3` | LED ausschalten, einschalten, schnell blinken lassen, langsam blinken lassen
-`~/get/device/power` | | Zustand aus/ein abfragen
+`~/set/device/toggle` |  | Strom ausschalten, wenn er eingeschaltet ist, und ausschalten, wenn er eingeschaltet ist
+`~/set/device/signal`| `0` `1` | blaue LED ausschalten, einschalten; dient dazu, den smarten Schalter zu identifizieren`~/get/device/power` | | Zustand aus/ein abfragen
 `~/event/device/power` | `0` `1` | Ereignis gibt an, ob Strom an oder aus ist
 `~/event/device/relay` | `0` `1` | Ereignis gibt an, ob Relais an oder aus
-`~/event/device/led` | `0` `1` | Ereignis gibt an, ob LED an oder aus
+`~/event/device/led` | `0` `1` | Ereignis gibt an, ob blaue LED an oder aus
 `~/event/device/button/state` | `0` `1` | Ereignis gibt an, ob Knopf gedrückt ist oder nicht
 `~/event/device/button/click` | `short` `long` `double` | Ereignis gibt an, ob Knopf kurz, lang oder doppelt gedrückt wurde
  `~/event/device/button/idle` | `0` `1` | `0`, wenn Knopf gerade gedrückt wurde; `1`, wenn Knopf eine Weile nicht mehr gedrückt wurde
@@ -139,8 +138,8 @@ simpleSwitch kennt neben den standardmäßigen Topics folgende gerätespezifisch
 Topic | Argumente | Bedeutung
 -- | -- | --
 `~/set/device/power` | `0`  `1` | Strom aus-/einschalten
-`~/set/device/toggle` |  | Strom ausschalten, wenn er eingeschaltet ist, und ausschalten, wenn er eingeschaltet ist
-`~/set/device/signal`| `0` `1` | blaue LED ausschalten, einschalten; dient dazu, den smarten Schalter zu identifizieren
+`~/set/device/togger` |  | Strom ausschalten, wenn er eingeschaltet ist, und ausschalten, wenn er eingeschaltet ist
+`~/set/device/led/blink`| `0` `1`  `2` `3` | LED ausschalten, einschalten, schnell blinken lassen, langsam blinken lassen
 `~/get/device/power` | | Zustand aus/ein abfragen
 `~/event/device/power` | `0` `1` | Ereignis gibt an, ob Strom an oder aus ist
 `~/event/device/relay` | `0` `1` | Ereignis gibt an, ob Relais an oder aus

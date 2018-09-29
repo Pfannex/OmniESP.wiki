@@ -139,8 +139,8 @@ simpleSwitch kennt neben den standardmäßigen Topics folgende gerätespezifisch
 Topic | Argumente | Bedeutung
 -- | -- | --
 `~/set/device/power` | `0`  `1` | Strom aus-/einschalten
-`~/set/device/togger` |  | Strom ausschalten, wenn er eingeschaltet ist, und ausschalten, wenn er eingeschaltet ist
-`~/set/device/led/blink`| `0` `1`  `2` `3` | LED ausschalten, einschalten, schnell blinken lassen, langsam blinken lassen
+`~/set/device/toggle` |  | Strom ausschalten, wenn er eingeschaltet ist, und ausschalten, wenn er eingeschaltet ist
+`~/set/device/signal`| `0` `1` | blaue LED ausschalten, einschalten; dient dazu, den smarten Schalter zu identifizieren
 `~/get/device/power` | | Zustand aus/ein abfragen
 `~/event/device/power` | `0` `1` | Ereignis gibt an, ob Strom an oder aus ist
 `~/event/device/relay` | `0` `1` | Ereignis gibt an, ob Relais an oder aus

@@ -166,7 +166,7 @@ Alle Einstellungen in der `omniESP.json` können aber auch später aus dem Web-I
 ***
 
 ## **5. Device Setup (config.json / customDeviceSetup.h)**
-[5]: #5-device-setup-config.json-customDeviceSetup-h
+[5]: ##5-device-setup-configjson--customdevicesetuph
 
 Neben der allgemeinen Konfiguration in der `omniESP.json` besitzt jedes Device noch zwei weitere Konfigurationsfiles `config.json` und `customDeviceSetup.h`.  
 Die `config.json` bietet die Möglichkeit, eigene Konfigurationseinstellungen im SPIFFS abzulegen.  

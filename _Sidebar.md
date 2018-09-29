@@ -28,7 +28,7 @@
    3.4 [Application-Interface](api)  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Topics](api#topics)  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [MQTT](api#mqtt)  
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [WebIF](api#webif)  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Webinterface](api#webif)  
    3.5 [Devices](devices)  
    3.6 [Modules](modules)  
    3.7 [Entwicklung](development)  

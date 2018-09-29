@@ -9,6 +9,8 @@
 
 # **Entwicklung eines Dashboards**
 
+## Übersicht und Einleitung
+
 Die erste Seite im Webinterface enthält neben Header, Footer und Frontend für API-Aufrufe einen frei konfigurierbaren Dashboard-Bereich.
 
 Das Dashboard besteht aus Widgets, die sich auch gruppieren lassen. Jedes Widget kann einen API-Call erzeugen oder auf ein Event-Topic reagieren.
@@ -146,4 +148,121 @@ Hier ein Beispiel für ein so definiertes Dashboard:
 ]
 
 ```
+[TOP](dashboarddevelopment#entwicklung-eines-dashboards)
+
+## Widgets
+
+### Aufbau eines Widgets
+
+Widgets werden als Objekte `{ ... }` im JSON-Format notiert. Beispiel:
+
+```json
+    {
+        "type": "text",
+        "name": "clock",
+        "caption": "Time",
+        "readonly": 1,
+        "event": "~/event/clock/time",
+        "inputtype": "datetime"
+    }
+```
+
+Das Dashboard ist ein JSON-Array `[ ... ]` von Widget-Objekten. Aus dieser Beschreibung generiert die Funktion `dashboardBuild()` in `html/dashboard.js` den HTML-Code des Widgets und hängt diesen an das HTML-Element mit der ID `dashboard` auf der Webseite in `html/ui.html` ein.
+
+Die einzelnen Widgets werden durch die Funktion `dashboardGetWidget()` in HTML-Code gewandelt. Widgets haben im allgemeinen die folgenden Properties:
+
+Property | Bedeutung
+--|--
+`type`|Typ des Widgets, z.B. `text` oder `slider`
+`name`|beliebiger Name für das erzeugte HTML-Element
+`id`|ID für das erzeugte HTML-Element, muss eindeutig im Dashboard sein
+`action`|Topic für das set- oder get-Command, das bei Betätigung des Steuerelements ausgelöst wird (nur Widgets, die das unterstützen)
+`event`|Topic des Events, auf welches das Steuerelement reagiert (nur Widgets, die das unterstützen)
+
+### Liste aller Widgets
+
+Es folgt eine Liste aller Widgets mit ihren speziellen Properties.
+
+#### group
+
+Gruppiert Widgets in eine Rubrik, die ein- und ausgeklappt werden kann. Verschachtelung möglich.
+
+Property | Bedeutung
+--|--
+`type`|`group`
+`caption`|Überschrift der Rubrik
+`data`|Array `[ ... ]` der Widgets in der Gruppe
+
+Keine `action`, kein `event`.
+
+#### grid
+
+Formiert ein Raster von Widgets in Zeilen und Spalten. Verschachtelung möglich.
+
+Property | Bedeutung
+--|--
+`type`|`grid`
+`data`|Array von Arrays `[ [ ... ], [ ... ], ... ]` von Widgets im Raster. Jedes innere Array stellt eine Zeile dar.
+
+Keine `action`, kein `event`.
+
+#### controlgroup
+
+Eine Gruppe von Radioknöpfen, von denen jeweils genau einer angeschaltet sein kann.
+
+Property | Bedeutung
+--|--
+`type`|`controlgroup`
+`direction`| Anordnung: `horizontal` (Vorgabe) oder `vertical`
+`data`|Array von `[ { ... }, ... ]` von Objekten. Jedes Objekt ist stellt eine auswählbare Option mit den Properties `label` für die Beschriftung und `value` für den zurückgelieferten Wert dar.
+
+Unterstützt `action` und `event`. Die Zuordnung zwischen Radioknopf und Argument von `action` bzw. `event` erfolgt über die Property `value`.
+
+#### text
+
+Textfeld für Anzeigen und/oder Eingaben.
+
+Property | Bedeutung
+--|--
+`type`|`text`
+`inputtype`|HTML-Eingabetyp, z.B. `text` oder `datetime`
+`readonly`| `0` oder `1`, gibt an, ob das Textfeld nur Events anzeigt oder auch Eingaben erlaubt.
+
+Unterstützt `action`, falls `readonly` auf `0` gesetzt ist; der eingegebene Wert wird als Argument des get- oder set-Commands versendet. Unterstützt `event`; das Argument des Events wird im Textfeld angezeigt.
+
+#### button
+
+Ein Taster zum Auslösen von Kommandos.
+
+Property | Bedeutung
+--|--
+`type`|`button`
+
+Löst bei Betätigung eine `action` aus. Benötigt das get- oder set-Command ein Argument, kann dieses in der `action`-Property mitgegeben werden. Kein `event`.
+
+#### checkbox
+
+Eine Checkbox, die entweder ein oder aus sein kann.
+
+Property | Bedeutung
+--|--
+`type`|`checkbox`
+`readonly`| `0` oder `1`, gibt an, ob die Checkbox nur Events anzeigt oder auch Ein- und Ausschalten erlaubt.
+
+Unterstützt `action`, falls `readonly` auf `0` gesetzt ist; als Argument des get- oder set-Commands wird `0` oder `1` versendet, je nachdem, ob die Checkbox aus- oder eingeschaltet wurde. Unterstützt `event`; die Checkbox wird aus- oder eingeschaltet, je nachdem, ob das Event `0` oder `1` als Argument enthält.
+
+#### slider
+
+Schieberegler zum Setzen und/oder Anzeigen von Werten.
+
+Property | Bedeutung
+--|--
+`type`|`slider`
+`min`|Untere Grenze für die Einstellung/Anzeige
+`max`|Obere Grenze für die Einstellung/Anzeige
+
+Unterstützt `action` und `event`. Der eingestellte Wert wird als Argument empfangen bzw. versendet.
+
+
+
 [TOP](dashboarddevelopment#entwicklung-eines-dashboards)

@@ -336,12 +336,19 @@ Screenshots MQTT-Spy:
 ## **11. Einrichten des FHEM-Devices**
 [11]: #11-einrichten-des-fhem-devices
 
+Für einige Devices wird unter `_customDevice\<deviceName>\fhem\` eine Vorlage für die FHEM-Konfiguration mitgeliefert.  
+Die Beschreibung hierzu ist in den bereits fertigen Devices abgelegt.  
+
+Beispiel: [SWA1](devices#einbindung-in-fhem) 
+
 [TOP](quickStart#quickstart)
 
 ***
 
 ## **12. Update der Firmware über das Web-Interface**
 [12]: #12-update-der-firmware-über-das-web-interface
+
+Das Firmwareupdate über das Webinterface ist [hier](ui#ota-update) beschrieben.
 
 [TOP](quickStart#quickstart)
 

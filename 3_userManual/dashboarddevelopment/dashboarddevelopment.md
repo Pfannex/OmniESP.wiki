@@ -18,7 +18,7 @@ Das Dashboard besteht aus Widgets, die sich auch gruppieren lassen. Jedes Widget
 Die Widgets werden über JSON-notierte Objekte in `data/customDevice/dashboard.json` definiert.
 
 ***
-Dashboard Widgets  
+### Dashboard Widgets  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Aufbau][1]  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [group][2]  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [grid][3]  

@@ -17,6 +17,19 @@ Das Dashboard besteht aus Widgets, die sich auch gruppieren lassen. Jedes Widget
 
 Die Widgets werden über JSON-notierte Objekte in `data/customDevice/dashboard.json` definiert.
 
+***
+Dashboard Widgets  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Aufbau][1]  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [group][2]  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [grid][3]  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [controlgroup][4]  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [text][5]  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [button][6]  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [checkbox][7]  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [slider][8]  
+
+***
+
 Hier ein Beispiel für ein so definiertes Dashboard:
 
 ```
@@ -150,9 +163,10 @@ Hier ein Beispiel für ein so definiertes Dashboard:
 ```
 [TOP](dashboarddevelopment#entwicklung-eines-dashboards)
 
-## Widgets
+***
 
-### Aufbau eines Widgets
+## Aufbau eines Widgets
+[1]: #aufbau-eines-widgets
 
 Widgets werden als Objekte `{ ... }` im JSON-Format notiert. Beispiel:
 
@@ -179,11 +193,14 @@ Property | Bedeutung
 `action`|Topic für das set- oder get-Command, das bei Betätigung des Steuerelements ausgelöst wird (nur Widgets, die das unterstützen)
 `event`|Topic des Events, auf welches das Steuerelement reagiert (nur Widgets, die das unterstützen)
 
+***
+
 ### Liste aller Widgets
 
 Es folgt eine Liste aller Widgets mit ihren speziellen Properties.
 
-#### group
+## group
+[2]: #group
 
 Gruppiert Widgets in eine Rubrik, die ein- und ausgeklappt werden kann. Verschachtelung möglich.
 
@@ -195,7 +212,9 @@ Property | Bedeutung
 
 Keine `action`, kein `event`.
 
-#### grid
+***
+## grid
+[3]: #grid
 
 Formiert ein Raster von Widgets in Zeilen und Spalten. Verschachtelung möglich.
 
@@ -206,7 +225,9 @@ Property | Bedeutung
 
 Keine `action`, kein `event`.
 
-#### controlgroup
+***
+## controlgroup
+[4]: #controlgroup
 
 Eine Gruppe von Radioknöpfen, von denen jeweils genau einer angeschaltet sein kann.
 
@@ -218,7 +239,9 @@ Property | Bedeutung
 
 Unterstützt `action` und `event`. Die Zuordnung zwischen Radioknopf und Argument von `action` bzw. `event` erfolgt über die Property `value`.
 
-#### text
+***
+## text
+[5]: #text
 
 Textfeld für Anzeigen und/oder Eingaben.
 
@@ -230,7 +253,9 @@ Property | Bedeutung
 
 Unterstützt `action`, falls `readonly` auf `0` gesetzt ist; der eingegebene Wert wird als Argument des get- oder set-Commands versendet. Unterstützt `event`; das Argument des Events wird im Textfeld angezeigt.
 
-#### button
+***
+## button
+[6]: #button
 
 Ein Taster zum Auslösen von Kommandos.
 
@@ -240,7 +265,9 @@ Property | Bedeutung
 
 Löst bei Betätigung eine `action` aus. Benötigt das get- oder set-Command ein Argument, kann dieses in der `action`-Property mitgegeben werden. Kein `event`.
 
-#### checkbox
+***
+## checkbox
+[7]: #checkbox
 
 Eine Checkbox, die entweder ein oder aus sein kann.
 
@@ -251,7 +278,10 @@ Property | Bedeutung
 
 Unterstützt `action`, falls `readonly` auf `0` gesetzt ist; als Argument des get- oder set-Commands wird `0` oder `1` versendet, je nachdem, ob die Checkbox aus- oder eingeschaltet wurde. Unterstützt `event`; die Checkbox wird aus- oder eingeschaltet, je nachdem, ob das Event `0` oder `1` als Argument enthält.
 
-#### slider
+***
+## slider
+[8]: #slider
+
 
 Schieberegler zum Setzen und/oder Anzeigen von Werten.
 

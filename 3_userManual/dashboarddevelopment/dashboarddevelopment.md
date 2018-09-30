@@ -193,9 +193,11 @@ Property | Bedeutung
 `action`|Topic für das set- oder get-Command, das bei Betätigung des Steuerelements ausgelöst wird (nur Widgets, die das unterstützen)
 `event`|Topic des Events, auf welches das Steuerelement reagiert (nur Widgets, die das unterstützen)
 
+[TOP](dashboarddevelopment#entwicklung-eines-dashboards)
+
 ***
 
-### Liste aller Widgets
+# Liste aller Widgets
 
 Es folgt eine Liste aller Widgets mit ihren speziellen Properties.
 
@@ -212,6 +214,8 @@ Property | Bedeutung
 
 Keine `action`, kein `event`.
 
+[TOP](dashboarddevelopment#entwicklung-eines-dashboards)
+
 ***
 ## grid
 [3]: #grid
@@ -224,6 +228,8 @@ Property | Bedeutung
 `data`|Array von Arrays `[ [ ... ], [ ... ], ... ]` von Widgets im Raster. Jedes innere Array stellt eine Zeile dar.
 
 Keine `action`, kein `event`.
+
+[TOP](dashboarddevelopment#entwicklung-eines-dashboards)
 
 ***
 ## controlgroup
@@ -239,6 +245,8 @@ Property | Bedeutung
 
 Unterstützt `action` und `event`. Die Zuordnung zwischen Radioknopf und Argument von `action` bzw. `event` erfolgt über die Property `value`.
 
+[TOP](dashboarddevelopment#entwicklung-eines-dashboards)
+
 ***
 ## text
 [5]: #text
@@ -253,6 +261,8 @@ Property | Bedeutung
 
 Unterstützt `action`, falls `readonly` auf `0` gesetzt ist; der eingegebene Wert wird als Argument des get- oder set-Commands versendet. Unterstützt `event`; das Argument des Events wird im Textfeld angezeigt.
 
+[TOP](dashboarddevelopment#entwicklung-eines-dashboards)
+
 ***
 ## button
 [6]: #button
@@ -264,6 +274,8 @@ Property | Bedeutung
 `type`|`button`
 
 Löst bei Betätigung eine `action` aus. Benötigt das get- oder set-Command ein Argument, kann dieses in der `action`-Property mitgegeben werden. Kein `event`.
+
+[TOP](dashboarddevelopment#entwicklung-eines-dashboards)
 
 ***
 ## checkbox
@@ -277,6 +289,8 @@ Property | Bedeutung
 `readonly`| `0` oder `1`, gibt an, ob die Checkbox nur Events anzeigt oder auch Ein- und Ausschalten erlaubt.
 
 Unterstützt `action`, falls `readonly` auf `0` gesetzt ist; als Argument des get- oder set-Commands wird `0` oder `1` versendet, je nachdem, ob die Checkbox aus- oder eingeschaltet wurde. Unterstützt `event`; die Checkbox wird aus- oder eingeschaltet, je nachdem, ob das Event `0` oder `1` als Argument enthält.
+
+[TOP](dashboarddevelopment#entwicklung-eines-dashboards)
 
 ***
 ## slider
@@ -292,7 +306,5 @@ Property | Bedeutung
 `max`|Obere Grenze für die Einstellung/Anzeige
 
 Unterstützt `action` und `event`. Der eingestellte Wert wird als Argument empfangen bzw. versendet.
-
-
 
 [TOP](dashboarddevelopment#entwicklung-eines-dashboards)

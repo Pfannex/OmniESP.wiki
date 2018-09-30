@@ -36,6 +36,8 @@ Uns sind Varianten mit 1 MB und 2 MB Flash-Speicher bekannt (die 1-MB-Variante l
 
 Der Schalter am Gerät schaltet es ein oder aus. Der Schalter kann auch verwendet werden, um das Gerät in den Konfigurationsmodus zu versetzen, d.h. um einen Access-Point zu öffnen und die Weboberfläche unter der IP-Adresse 192.168.4.1 verfügbar zu machen. Dazu muss er lange gedrückt werden. Nochmaliges Drücken oder eine Weile ohne Eingabe schaltet den Konfigurationsmodus wieder aus.
 
+Im Konfigurationsmodus blinkt die blaue LED schnell, wenn niemand mit dem Access-Point verbunden ist, und langsam, wenn mindestens eine Verbindung mit dem Access-Point besteht.
+
 ### Topics
 
 SWA1 kennt neben den standardmäßigen Topics folgende gerätespezifischen Topics:
@@ -43,15 +45,15 @@ SWA1 kennt neben den standardmäßigen Topics folgende gerätespezifischen Topic
 Topic | Argumente | Bedeutung
 -- | -- | --
 `~/set/device/power` | `0`  `1` | Strom aus-/einschalten
-`~/set/device/toggle` |  | Strom ausschalten, wenn er eingeschaltet ist, und ausschalten, wenn er eingeschaltet ist
-`~/set/device/signal`| `0` `1` | blaue LED ausschalten, einschalten; dient dazu, den smarten Schalter zu identifizieren`~/get/device/power` | | Zustand aus/ein abfragen
+`~/set/device/togger` |  | Strom ausschalten, wenn er eingeschaltet ist, und ausschalten, wenn er eingeschaltet ist
+`~/set/device/signal`| `0` `1`   | blaue LED aus- oder einschalten; nützlich, um eine Steckdose zu identifizieren
+`~/get/device/power` | | Zustand aus/ein abfragen
 `~/event/device/power` | `0` `1` | Ereignis gibt an, ob Strom an oder aus ist
 `~/event/device/relay` | `0` `1` | Ereignis gibt an, ob Relais an oder aus
-`~/event/device/led` | `0` `1` | Ereignis gibt an, ob blaue LED an oder aus
+`~/event/device/led` | `0` `1` | Ereignis gibt an, ob die blaue LED an oder aus
 `~/event/device/button/state` | `0` `1` | Ereignis gibt an, ob Knopf gedrückt ist oder nicht
 `~/event/device/button/click` | `short` `long` `double` | Ereignis gibt an, ob Knopf kurz, lang oder doppelt gedrückt wurde
  `~/event/device/button/idle` | `0` `1` | `0`, wenn Knopf gerade gedrückt wurde; `1`, wenn Knopf eine Weile nicht mehr gedrückt wurde
-
 
 ### Hardwarekonfiguration
 

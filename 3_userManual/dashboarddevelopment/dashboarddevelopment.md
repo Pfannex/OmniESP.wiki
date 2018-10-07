@@ -188,10 +188,11 @@ Die einzelnen Widgets werden durch die Funktion `dashboardGetWidget()` in HTML-C
 Property | Bedeutung
 --|--
 `type`|Typ des Widgets, z.B. `text` oder `slider`
-`name`|beliebiger Name für das erzeugte HTML-Element
-`id`|ID für das erzeugte HTML-Element, muss eindeutig im Dashboard sein
+`name`|beliebiger Name für das erzeugte HTML-Element, muss eindeutig im Dashboard sein
 `action`|Topic für das set- oder get-Command, das bei Betätigung des Steuerelements ausgelöst wird (nur Widgets, die das unterstützen)
 `event`|Topic des Events, auf welches das Steuerelement reagiert (nur Widgets, die das unterstützen)
+
+Die ID oder IDs für das erzeugte HTML-Element wird bzw. werden aus dem `name`erzeugt.
 
 [TOP](dashboarddevelopment#entwicklung-eines-dashboards)
 

@@ -19,11 +19,11 @@ what to do?
 -------------------------------------------------------------  
   \[1\] [Load Device                   (overwriting!)][1]  
   \[2\] [Save Device                   (overwriting!)][2]  
-  \[3\] [Save Device As...]                           [3]  
+  \[3\] [Save Device As...][3]  
   \[4\] [Copy new clean OmniESP.json   (overwriting!)][4]  
-  \[5\] [Create NEW Device and Load]                  [5]
-  \[6\] [Create NEW Module]                           [6]  
-  \[7\] [Build bin-files and tarball]                 [7]  
+  \[5\] [Create NEW Device and Load][5]
+  \[6\] [Create NEW Module][6]  
+  \[7\] [Build bin-files and tarball][7]  
   \[8\] [Save Build to Archive         (overwriting!)][8]  
   \[9\] [EXIT]  
 

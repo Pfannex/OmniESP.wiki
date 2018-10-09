@@ -17,64 +17,73 @@ Der Rapidloader `rl.bat` ist ein DOS-Batch-File mit folgenden Funktionen:
 
 what to do?  
 -------------------------------------------------------------  
-  \[1\] [load device from archive into framework (overwriting!)][1]  
-  \[2\] [save device from framework to archive   (overwriting!)][2]  
-  \[3\] [copy new clean OmniESP.json             (overwriting!)][3]  
-  \[4\] [create NEW Device and load][4]  
-  \[5\] [create NEW Module][5]  
-  \[6\] [build bin-files and tarball][6]  
-  \[7\] [save build to archive                   (overwriting!)][7]  
-  \[8\] [EXIT]  
+  \[1\] [Load Device                   (overwriting!)][1]  
+  \[2\] [Save Device                   (overwriting!)][2]  
+  \[3\] [Save Device As...]                           [3]  
+  \[4\] [Copy new clean OmniESP.json   (overwriting!)][4]  
+  \[5\] [Create NEW Device and Load]                  [5]
+  \[6\] [Create NEW Module]                           [6]  
+  \[7\] [Build bin-files and tarball]                 [7]  
+  \[8\] [Save Build to Archive         (overwriting!)][8]  
+  \[9\] [EXIT]  
 
 [Ausführen des RapidLoaders unter LINUX](rapidloader#ausführen-des-rapidloaders-unter-linux)
 
 ***
 
-### 1. load Device
+### 1. Load Device
 [1]: #1-load-device
-*load device from archive into framework (overwriting!)*  
+*Load Device (overwriting!)*  
 
 Ein unter `_customDevices` abgelegtes Device wird aus dem Archiv in das Framework geladen.  
 **ACHTUNG!** Das aktuelle Device in `src\customDevice` / `data\customDevice` wird überschrieben.
 
 ***
 
-### 2. save Device
+### 2. Save Device
 [2]: #2-save-device
-*save device from framework to archive (overwriting!)*  
+*Save Device (overwriting!)*  
 
 Das aktuelle Device in `src\customDevice` / `data\customDevice` wird in das Archive zurückgeschrieben.  
 **ACHTUNG!** Das im Archive gesicherte Device wird überschrieben.
 
 ***
 
-### 3. copy new OmniESP.json
-[3]: #3-copy-new-omniespjson
-*copy new clean OmniESP.json (overwriting!)*
+### 3. Save Device As
+[3]: #3-save-device as
+*Save Device As..*  
+
+Das aktuelle Device in `src\customDevice` / `data\customDevice` wird unter neuem Namen in das Archive geschrieben.  
+
+***
+
+### 4. Copy New OmniESP.json
+[4]: #4-copy-new-omniespjson
+*Copy new clean OmniESP.json (overwriting!)*
 
 Eine leere Konfigurationsdatei `OmniESP.json` wird in das Framework kopiert.  
 **ACHTUNG!** Die aktuelle Konfiguration wird überschrieben.
 
 ***
 
-### 4. create new Device
-[4]: #4-create-new-device
-*create NEW Device and load*  
+### 5. Create new Device
+[5]: #5-create-new-device
+*Create NEW Device and Load*  
 
 Unter `_customDevices` wird ein neues Device angelegt und automatisch in das Framework geladen.
 
 ***
 
-### 5. create new Module
-[5]: #5-create-new-module
-*create NEW Module*  
+### 6. Create new Module
+[6]: #6-create-new-module
+*Create NEW Module*  
 
 Unter `src\modules` wird ein neues Modul angelegt.
 
 ***
 
-### 6. build \*.bin and Tarball
-[6]: #6-build-bin-and-tarball
+### 7. build \*.bin and Tarball
+[7]: #7-build-bin-and-tarball
 *build bin-files and tarball*  
 
 Nach Abschluss der Devicebearbeitung können mit diesem Befehl:  
@@ -88,9 +97,9 @@ Die generierten Files werden im Ordner `update` abgelegt.
 
 ***
 
-### 7. save build to archive
-[7]: #7-save-build-to-archive
-*save build to archive (overwriting!)*  
+### 8. Save Build to Archive
+[8]: #8-save-build-to-archive
+*Save Build to Archive (overwriting!)*  
 
 Die unter Punkt 6. generierten Files werden unter `_customDevices` im Firmware-Verzeichnis des entsprechenden Devices abgelegt. Diese dienen dann der späteren Verwendung für das serielle- (\*.bin) bzw. das OTA-Update (\*.tar).  
 **ACHTUNG!** Die im Archive gesicherte Firmware wird überschrieben.

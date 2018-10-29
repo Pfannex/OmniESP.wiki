@@ -237,4 +237,4 @@ drawerLight ist noch in Arbeit. Damit sollen Schubladen mit einer smarten Beleuc
 
 smartMeter ist nocht nicht entwickelt. Es ist die Firmware für eine smarte Steckdose analog zum SWA1, welche jedoch zusätzlich über eine hochpräzise Messung von Spannung, Strom, Wirk- und Blindleistung, Netzfrequenz, kumulierten Stromverbrauch und Kurvenform der Netzspannung verfügt. Dayu wird der Chip ADE7953 eingesetzt und das Gehäuse von einem SWA1 verwendet. Ein Vorläufer ist das [ADE7953_Breakoutboard](https://github.com/Pfannex/ADE7953_Breakoutboard).
 
-[TOP](devices#Übersicht-über-die-fertigen-devices)
+[TOP](devices)

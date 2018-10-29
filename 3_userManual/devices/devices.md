@@ -126,7 +126,7 @@ Die smarte Steckdose heißt `dose53` und wird in FHEM unter dem Namen `switch` m
 
 `template use /opt/fhem/conf/Templates/SWA1.template                mqtt=MQTT node=dose53 name=switch alias=Light1                room=office group=lights`
 
-[TOP](devices#Übersicht-über-die-fertigen-devices)
+[TOP](devices)
 
 ***
 
@@ -158,7 +158,7 @@ Konfiguration in `src/customDevice/customDeviceSetup.h`:
 `PIN_LED` | `15` | Arduino-Pin, an dem die LED angeschlossen ist
 `PIN_RELAY` | `14` | Arduino-Pin, an dem das Relais angeschlossen ist
 
-[TOP](devices#Übersicht-über-die-fertigen-devices)
+[TOP](devices)
 
 ***
 
@@ -183,7 +183,7 @@ Konfiguration in `src/customDevice/customDeviceSetup.h`:
 `RESOLUTION` | `RESOLUTION_AUTO_HIGH` | Genauigkeit
 `POLL_IVL_DEF` | `5000` | standardmäßiges Polling-Intervall in Millisekunden
 
-[TOP](devices#Übersicht-über-die-fertigen-devices)
+[TOP](devices)
 
 ***
 
@@ -208,9 +208,7 @@ Konfiguration in `src/customDevice/customDeviceSetup.h`:
 `ADDRESS` | `(0x76)` | I2C-Busadresse des BPM280
 `POLL_IVL_DEF` | `5000` | standardmäßiges Polling-Intervall in Millisekunden
 
-
-
-[TOP](devices#Übersicht-über-die-fertigen-devices)
+[TOP](devices)
 
 ***
 
@@ -219,7 +217,7 @@ Konfiguration in `src/customDevice/customDeviceSetup.h`:
 
 flora2 ist noch in Arbeit. Sie wird die Beleuchtungsstärke, den Luftdruck, die UV-A-Strahlung, den Füllstand einer Zisterne und die Bodenfeuchte messen und bis zu 8 Relais schalten können.
 
-[TOP](devices#Übersicht-über-die-fertigen-devices)
+[TOP](devices)
 
 ***
 
@@ -228,7 +226,7 @@ flora2 ist noch in Arbeit. Sie wird die Beleuchtungsstärke, den Luftdruck, die 
 
 drawerLight ist noch in Arbeit. Damit sollen Schubladen mit einer smarten Beleuchtung ausgestattet werden können.
 
-[TOP](devices#Übersicht-über-die-fertigen-devices)
+[TOP](devices)
 
 ***
 

@@ -259,6 +259,8 @@ Property | Bedeutung
 `type`|`text`
 `inputtype`|HTML-Eingabetyp, z.B. `text` oder `datetime`
 `readonly`| `0` oder `1`, gibt an, ob das Textfeld nur Events anzeigt oder auch Eingaben erlaubt.
+`prefix`| Text, der der Ausgabe vorangestellt wird
+`suffix`| Text, der der Ausgabe angefügt wird
 
 Unterstützt `action`, falls `readonly` auf `0` gesetzt ist; der eingegebene Wert wird als Argument des get- oder set-Commands versendet. Unterstützt `event`; das Argument des Events wird im Textfeld angezeigt.
 

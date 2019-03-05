@@ -30,7 +30,7 @@ Der schnelle Weg zum Erfolg....
 ## **1. Installation der benötigten Softwarepakete**
 [1]: #1-installation-der-benötigten-softwarepakete
 
-Die Installation der benötigten Software ist im Kapitel [2. Installation der benötigten Softwarepakete](2_software) beschrieben.
+Die Installation der benötigten Software ist im Kapitel [2. Installation der benötigten Softwarepakete](software#software) beschrieben.
 
 [TOP](quickStart#quickstart)
 

@@ -55,6 +55,11 @@ Folgende Pfade sind zu kontrollieren bzw. zu ergänzen:
 5. Ausführen von `npm install del gulp@4 gulp-clean-css gulp-gzip gulp-htmlmin gulp-if gulp-inline gulp-plumber gulp-uglify gulp-useref gulp-util yargs git-tools gulp-tar-path gulp-rename` zum Installieren aller erforderlichen Module in den Ordner `node_modules`. Das Verzeichnis `node_modules` wird von git ignoriert.
 6. `gulp -v` sollte eine CLI-Version >= 2.0.1 und eine lokale Version >= 4.0.0 ausgeben.
 7. Ausführen von `gulp versioninfo` zum Testen der Funktion.
+8. Ggf. muss das Ausführen von Scripten unter Win10 noch freigegeben werden:  
+Möchten Sie ein Powershell-Script unter Windows ausführen, müssen Sie die Blockierung zunächst aufheben:
+Klicken Sie mit der rechten Maustaste auf die Powershell-Verknüpfung und wählen Sie "Als Administrator ausführen". Möglicherweise müssen Sie diesen Schritt bestätigen.
+Führen Sie hier den Befehl "Set-ExecutionPolicy RemoteSigned" aus, damit die Scripts ausgeführt werden.
+Hinweis: Durch diesen Befehl werden alle Scrips ausgeführt, wodurch ein Sicherheitsrisiko entstehen kann.
 
 #### Installation unter Linux
 

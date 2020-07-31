@@ -58,7 +58,7 @@ Folgende Pfade sind zu kontrollieren bzw. zu ergänzen:
 8. Ggf. muss das Ausführen von Scripten unter Win10 noch freigegeben werden:  
 Möchten Sie ein Powershell-Script unter Windows ausführen, müssen Sie die Blockierung zunächst aufheben:
 Klicken Sie mit der rechten Maustaste auf die Powershell-Verknüpfung und wählen Sie "Als Administrator ausführen". Möglicherweise müssen Sie diesen Schritt bestätigen.
-Führen Sie hier den Befehl "Set-ExecutionPolicy RemoteSigned" aus, damit die Scripts ausgeführt werden.
+Führen Sie hier den Befehl "Set-ExecutionPolicy Unrestricted" aus, damit die Scripts ausgeführt werden.
 Hinweis: Durch diesen Befehl werden alle Scrips ausgeführt, wodurch ein Sicherheitsrisiko entstehen kann.
 
 #### Installation unter Linux
